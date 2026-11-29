@@ -1,14 +1,23 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-11-28",
-  "generated_at": "2026-11-28T04:37:49.648492+00:00",
+  "captured_at": "2026-11-29",
+  "generated_at": "2026-11-29T03:36:37.090879+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
-      "name": "Autodoc",
-      "slug": "autodoc-9071",
-      "rate_text": "Jusqu’à 7% rembours",
+      "name": "Manomano",
+      "slug": "manomano-8183",
+      "rate_text": "Jusqu’à 4% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "achats-professionnels"
+    },
+    {
+      "name": "Darty",
+      "slug": "darty-846",
+      "rate_text": "Jusqu’à 9% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -33,18 +42,9 @@
       "category_seen": "achats-professionnels"
     },
     {
-      "name": "Fnac",
-      "slug": "fnac-58",
-      "rate_text": "Jusqu’à 9% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "achats-professionnels"
-    },
-    {
       "name": "Trip",
       "slug": "trip-7327",
-      "rate_text": "Jusqu’à 8,5% rembours",
+      "rate_text": "Jusqu’à 7,5% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -53,7 +53,7 @@
     {
       "name": "Hello Bank",
       "slug": "hello-bank-5785",
-      "rate_text": "Jusqu’à 115€ rembours",
+      "rate_text": "Jusqu’à 96€ rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -204,9 +204,27 @@
       "category_seen": "banque-assurances"
     },
     {
+      "name": "Nuxe",
+      "slug": "nuxe-8192",
+      "rate_text": "Jusqu’à 5,5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "beaute-sante"
+    },
+    {
       "name": "Ww Weight Watchers",
       "slug": "ww-weight-watchers-2462",
       "rate_text": "14€ rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "beaute-sante"
+    },
+    {
+      "name": "Nocibe",
+      "slug": "nocibe-925",
+      "rate_text": "Jusqu’à 5,5% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -321,15 +339,6 @@
       "category_seen": "fleurs-cadeaux"
     },
     {
-      "name": "Nordvpn",
-      "slug": "nordvpn-8981",
-      "rate_text": "40% rembours",
-      "percent": 40.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "high-tech"
-    },
-    {
       "name": "Dell",
       "slug": "dell-123",
       "rate_text": "2,5% rembours",
@@ -352,15 +361,6 @@
       "slug": "histoire-d-or-5790",
       "rate_text": "4,5% rembours",
       "percent": 4.5,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "mode-accessoires"
-    },
-    {
-      "name": "Groupon",
-      "slug": "groupon-2640",
-      "rate_text": "Jusqu’à 5% rembours",
-      "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "mode-accessoires"
@@ -433,8 +433,8 @@
     {
       "name": "Auchan",
       "slug": "auchan-307",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "4% rembours",
+      "percent": 4.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -615,7 +615,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 10% de cashback"
+      "stackable_cashback_rate_text": "Jusqu'à 5% de cashback"
     },
     {
       "name": "Playstation Store",

@@ -2,26 +2,52 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/selection/",
   "captured_at": null,
-  "generated_at": "2026-11-28T04:39:25.175507+00:00",
+  "generated_at": "2026-11-29T03:38:02.697566+00:00",
   "note": "Selection du jour d'iGraal (fr.igraal.com/selection/), taux relances/boostes pour la journee en cours, distincte du catalogue cashback general (igraal.json). Chaque offre porte 'expires_at' (ISO) : le site doit ignorer a l'affichage toute offre dont la date est depassee, meme si ce fichier n' a pas encore ete rafraichi (retour automatique au taux normal iGraal). Page publique, aucune connexion requise.",
   "offers": [
     {
-      "name": "Castorama",
-      "rate_text": "Jusqu'à 11 % de cashback",
-      "percent": 11.0,
+      "name": "Emma",
+      "rate_text": "40 % de cashback",
+      "percent": 40.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
       "category_seen": null,
       "boosted": true,
       "boost_du_jour": true,
-      "normal_rate_text": "1,5 %",
-      "expires_at": "2026-11-28T23:00:00+00:00",
+      "normal_rate_text": "1,75 %",
+      "expires_at": "2026-11-29T23:00:00+00:00",
       "highlight_category": null
     },
     {
-      "name": "Cdiscount",
-      "rate_text": "25€ BLACK FRIDAY Code promo Cdiscount : 25€ de promotion à partir de 299€ de dépense +7 % DE CASHBACK",
-      "percent": 7.0,
+      "name": "Nocibé",
+      "rate_text": "Jusqu'à 15 % de cashback",
+      "percent": 15.0,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": "4 %",
+      "expires_at": null,
+      "highlight_category": "parfumerie"
+    },
+    {
+      "name": "Electrolux",
+      "rate_text": "13 % de cashback",
+      "percent": 13.0,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": "2 %",
+      "expires_at": null,
+      "highlight_category": null
+    },
+    {
+      "name": "Darty",
+      "rate_text": "50% de remise Black Friday : 50% d'économies au maximum sur plusieurs produits +5 % DE CASHBACK",
+      "percent": 50.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
       "category_seen": null,
@@ -32,8 +58,34 @@
       "highlight_category": null
     },
     {
-      "name": "Pandora",
-      "rate_text": "30% BLACK FRIDAY Spécial Black Friday : Jusqu'à 30% offerts dès 49€ sur plusieurs bijoux +15,5 % DE CASHBACK",
+      "name": "Samsung",
+      "rate_text": "50% de remise Black Friday 2026 : Jusqu'à 50% de remise sur plusieurs produits +15 % DE CASHBACK",
+      "percent": 50.0,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": null,
+      "expires_at": null,
+      "highlight_category": null
+    },
+    {
+      "name": "ManoMano",
+      "rate_text": "50% BLACK FRIDAY Durant le Black Friday : 50% offerts maximum sur une multitude d'articles +10 % DE CASHBACK",
+      "percent": 50.0,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": null,
+      "expires_at": null,
+      "highlight_category": null
+    },
+    {
+      "name": "Lacoste",
+      "rate_text": "30% de remise Exclu Web : 30% d'économies sur la sélection Black Friday pour les Membres +10 % DE CASHBACK",
       "percent": 30.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
@@ -45,47 +97,8 @@
       "highlight_category": null
     },
     {
-      "name": "TEMU",
-      "rate_text": "80% BLACK FRIDAY Bénéficiez des réductions jusqu'à 80% à l'occasion du Black Friday +22 % DE CASHBACK",
-      "percent": 80.0,
-      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
-      "type": "direct",
-      "category_seen": null,
-      "boosted": true,
-      "boost_du_jour": false,
-      "normal_rate_text": null,
-      "expires_at": null,
-      "highlight_category": null
-    },
-    {
-      "name": "Lenovo",
-      "rate_text": "57% de remise Black Friday 2026 : Économisez 57% maximum sur une sélection d'articles via ce code promo Lenovo +10 % DE CASHBACK",
-      "percent": 57.0,
-      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
-      "type": "direct",
-      "category_seen": null,
-      "boosted": true,
-      "boost_du_jour": false,
-      "normal_rate_text": null,
-      "expires_at": null,
-      "highlight_category": null
-    },
-    {
-      "name": "Maisons du monde",
-      "rate_text": "20% de remise Black Friday : Économisez 20% sur TOUT via ce code promo Maisons du monde +5 % DE CASHBACK",
-      "percent": 20.0,
-      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
-      "type": "direct",
-      "category_seen": null,
-      "boosted": true,
-      "boost_du_jour": false,
-      "normal_rate_text": null,
-      "expires_at": null,
-      "highlight_category": null
-    },
-    {
-      "name": "Calvin Klein",
-      "rate_text": "50% BLACK FRIDAY Black Friday 2026 : Jusqu'à 50% de remise sur plusieurs produits +10 % DE CASHBACK",
+      "name": "Histoire d'Or",
+      "rate_text": "50% BLACK FRIDAY Spécial Black Friday : Économisez jusqu'à 50% sur une vaste sélection de produits + envoi offert +12,5 % DE CASHBACK",
       "percent": 50.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
@@ -97,9 +110,9 @@
       "highlight_category": null
     },
     {
-      "name": "Smartbox",
-      "rate_text": "25% remise Offre Black Friday : 25% d'économies sur vos dépenses avec ce code promo Smartbox +24 % DE CASHBACK",
-      "percent": 25.0,
+      "name": "Dreame",
+      "rate_text": "1060€ de remise Black Friday 2026 : Économisez jusqu'à 1060€ sur plusieurs produits +4 % DE CASHBACK",
+      "percent": 4.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
       "category_seen": null,
@@ -110,21 +123,8 @@
       "highlight_category": null
     },
     {
-      "name": "JD Sports",
-      "rate_text": "50% de remise Offre Black Friday : 50% de réduction au mieux sur vos achats +13 % DE CASHBACK",
-      "percent": 50.0,
-      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
-      "type": "direct",
-      "category_seen": null,
-      "boosted": true,
-      "boost_du_jour": false,
-      "normal_rate_text": null,
-      "expires_at": null,
-      "highlight_category": null
-    },
-    {
-      "name": "Sarenza.com",
-      "rate_text": "70% BLACK FRIDAY Black Friday : 70% d'économies au maximum sur plusieurs articles +5 % DE CASHBACK",
+      "name": "Luminaire.fr",
+      "rate_text": "70% BLACK FRIDAY Black Friday : Économisez 70% au plus sur une multitude de produits +13 % DE CASHBACK",
       "percent": 70.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
@@ -133,7 +133,20 @@
       "boost_du_jour": false,
       "normal_rate_text": null,
       "expires_at": null,
-      "highlight_category": "habillement"
+      "highlight_category": null
+    },
+    {
+      "name": "Philips Hue",
+      "rate_text": "30% BLACK FRIDAY Black Friday 2026 : 30% de discount à partir de 2 produits achetés +10 % DE CASHBACK",
+      "percent": 30.0,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": null,
+      "expires_at": null,
+      "highlight_category": null
     }
   ]
 }
