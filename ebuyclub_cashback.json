@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-11-29T03:36:38.689330+00:00",
+  "generated_at": "2026-11-30T04:03:20.870152+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -1727,7 +1727,7 @@
     {
       "name": "boohoo",
       "slug": "6778",
-      "rate_text": "Jusqu'à 10% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -2577,7 +2577,7 @@
     {
       "name": "Cheerz",
       "slug": "8184",
-      "rate_text": "Jusqu'à 7,5% remboursés",
+      "rate_text": "Jusqu'à 10% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -3417,8 +3417,8 @@
     {
       "name": "Deli Hemp",
       "slug": "19201",
-      "rate_text": "15% remboursés",
-      "percent": 15.0,
+      "rate_text": "12,5% remboursés",
+      "percent": 12.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Santé et Bien-être",
@@ -4815,6 +4815,16 @@
       "link": "https://www.ebuyclub.com/reduction-flunch-traiteur-17063"
     },
     {
+      "name": "Fnac",
+      "slug": "58",
+      "rate_text": "Jusqu'à 8% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Bricolage, Internet & Téléphonie, Santé et Bien-être, Déco, Mobilier, Son Vidéo & Photo, Jouets, Electromenager, Jardin et Extérieur, Coffrets Cadeaux, Informatique",
+      "link": "https://www.ebuyclub.com/reduction-fnac-58"
+    },
+    {
       "name": "Fnac Belgique",
       "slug": "9890",
       "rate_text": "Jusqu'à 5% remboursés",
@@ -5227,8 +5237,8 @@
     {
       "name": "GetYourGuide",
       "slug": "15677",
-      "rate_text": "3% remboursés",
-      "percent": 3.0,
+      "rate_text": "5% remboursés",
+      "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Location de vacances, Divertissement",
@@ -5557,7 +5567,7 @@
     {
       "name": "H&M",
       "slug": "6590",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 1,6% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -5857,8 +5867,8 @@
     {
       "name": "High Society CBD",
       "slug": "18208",
-      "rate_text": "15% remboursés",
-      "percent": 15.0,
+      "rate_text": "12,5% remboursés",
+      "percent": 12.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Santé et Bien-être",
@@ -6027,8 +6037,8 @@
     {
       "name": "Honor",
       "slug": "10294",
-      "rate_text": "8% remboursés",
-      "percent": 8.0,
+      "rate_text": "5% remboursés",
+      "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Internet & Téléphonie",
@@ -7427,7 +7437,7 @@
     {
       "name": "L'Occitane",
       "slug": "2064",
-      "rate_text": "Jusqu'à 10% remboursés",
+      "rate_text": "Jusqu'à 4,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -7673,16 +7683,6 @@
       "type": "direct",
       "category_seen": "Santé et Bien-être",
       "link": null
-    },
-    {
-      "name": "Lacoste",
-      "slug": "3680",
-      "rate_text": "Jusqu'à 10% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Luxe, Chaussures, Mode Femme, Mode Enfant, Mode Homme",
-      "link": "https://www.ebuyclub.com/reduction-lacoste-3680"
     },
     {
       "name": "Laguiole",
@@ -8697,7 +8697,7 @@
     {
       "name": "Maisons du Monde",
       "slug": "5141",
-      "rate_text": "Jusqu'à 5,5% remboursés",
+      "rate_text": "Jusqu'à 4% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -8767,8 +8767,8 @@
     {
       "name": "Mama Kana CBD",
       "slug": "18331",
-      "rate_text": "15% remboursés",
-      "percent": 15.0,
+      "rate_text": "12,5% remboursés",
+      "percent": 12.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Santé et Bien-être",
@@ -8837,7 +8837,7 @@
     {
       "name": "Marionnaud",
       "slug": "522",
-      "rate_text": "Jusqu'à 10% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -10207,8 +10207,8 @@
     {
       "name": "Norauto",
       "slug": "3445",
-      "rate_text": "0,8% remboursés",
-      "percent": 0.8,
+      "rate_text": "1,5% remboursés",
+      "percent": 1.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Pièces & Réparation, Pneu, GPS & Accessoires",
@@ -11777,7 +11777,7 @@
     {
       "name": "Ralph Lauren",
       "slug": "6695",
-      "rate_text": "Jusqu'à 13% remboursés",
+      "rate_text": "Jusqu'à 4% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -12257,7 +12257,7 @@
     {
       "name": "Samsung",
       "slug": "1288",
-      "rate_text": "Jusqu'à 7,5% remboursés",
+      "rate_text": "Jusqu'à 3,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -12557,7 +12557,7 @@
     {
       "name": "SharkNinja",
       "slug": "15725",
-      "rate_text": "Jusqu'à 2,5% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",

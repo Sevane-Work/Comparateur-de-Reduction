@@ -1,8 +1,8 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-11-29",
-  "generated_at": "2026-11-29T03:36:37.090879+00:00",
+  "captured_at": "2026-11-30",
+  "generated_at": "2026-11-30T04:03:19.349273+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
@@ -17,7 +17,7 @@
     {
       "name": "Darty",
       "slug": "darty-846",
-      "rate_text": "Jusqu’à 9% rembours",
+      "rate_text": "Jusqu’à 8% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -42,6 +42,15 @@
       "category_seen": "achats-professionnels"
     },
     {
+      "name": "Fnac",
+      "slug": "fnac-58",
+      "rate_text": "Jusqu’à 8% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "achats-professionnels"
+    },
+    {
       "name": "Trip",
       "slug": "trip-7327",
       "rate_text": "Jusqu’à 7,5% rembours",
@@ -49,15 +58,6 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "achats-professionnels"
-    },
-    {
-      "name": "Hello Bank",
-      "slug": "hello-bank-5785",
-      "rate_text": "Jusqu’à 96€ rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "alimentation-boissons"
     },
     {
       "name": "Collect Go Belgique",
@@ -73,15 +73,6 @@
       "slug": "e-17263",
       "rate_text": "Jusqu’à 2,5% rembours",
       "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "alimentation-boissons"
-    },
-    {
-      "name": "Vinatis",
-      "slug": "vinatis-6567",
-      "rate_text": "2,5% rembours",
-      "percent": 2.5,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "alimentation-boissons"
@@ -195,6 +186,15 @@
       "category_seen": "banque-assurances"
     },
     {
+      "name": "Hello Bank",
+      "slug": "hello-bank-5785",
+      "rate_text": "Jusqu’à 96€ rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "banque-assurances"
+    },
+    {
       "name": "Meilleurtaux Assurance De Pret",
       "slug": "meilleurtaux-assurance-de-pret-17848",
       "rate_text": "38,5€ rembours",
@@ -222,19 +222,19 @@
       "category_seen": "beaute-sante"
     },
     {
-      "name": "Nocibe",
-      "slug": "nocibe-925",
-      "rate_text": "Jusqu’à 5,5% rembours",
+      "name": "Printemps",
+      "slug": "printemps-7147",
+      "rate_text": "Jusqu’à 2,5% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "beaute-sante"
     },
     {
-      "name": "Printemps",
-      "slug": "printemps-7147",
-      "rate_text": "Jusqu’à 2,5% rembours",
-      "percent": null,
+      "name": "Tiktok Shop",
+      "slug": "tiktok-shop-18423",
+      "rate_text": "8% rembours",
+      "percent": 8.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "beaute-sante"
@@ -278,8 +278,8 @@
     {
       "name": "Showroomprive",
       "slug": "showroomprive-1403",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "4,5% rembours",
+      "percent": 4.5,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "enfant-puericulture"
@@ -287,7 +287,7 @@
     {
       "name": "H M",
       "slug": "h-m-6590",
-      "rate_text": "Jusqu’à 5% rembours",
+      "rate_text": "Jusqu’à 1,6% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -339,15 +339,6 @@
       "category_seen": "fleurs-cadeaux"
     },
     {
-      "name": "Dell",
-      "slug": "dell-123",
-      "rate_text": "2,5% rembours",
-      "percent": 2.5,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "high-tech"
-    },
-    {
       "name": "Swarovski",
       "slug": "swarovski-984",
       "rate_text": "8% rembours",
@@ -370,15 +361,6 @@
       "slug": "i-run-3748",
       "rate_text": "Jusqu’à 2,9% rembours",
       "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "mode-accessoires"
-    },
-    {
-      "name": "Nike",
-      "slug": "nike-1145",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "mode-accessoires"
@@ -422,8 +404,8 @@
     {
       "name": "Carrefour",
       "slug": "carrefour-10310",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "3,6% rembours",
+      "percent": 3.6,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -433,8 +415,8 @@
     {
       "name": "Auchan",
       "slug": "auchan-307",
-      "rate_text": "4% rembours",
-      "percent": 4.0,
+      "rate_text": "3% rembours",
+      "percent": 3.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -444,8 +426,8 @@
     {
       "name": "Intermarche",
       "slug": "intermarche-15102",
-      "rate_text": "3% rembours",
-      "percent": 3.0,
+      "rate_text": "2,5% rembours",
+      "percent": 2.5,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -538,7 +520,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 9% de cashback"
+      "stackable_cashback_rate_text": "Jusqu'à 8% de cashback"
     },
     {
       "name": "Zalando",
@@ -862,8 +844,8 @@
     {
       "name": "Carrefour Market",
       "slug": "carrefour-market-7155",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "3,6% rembours",
+      "percent": 3.6,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -994,8 +976,8 @@
     {
       "name": "Aubert",
       "slug": "aubert-1276",
-      "rate_text": "6% rembours",
-      "percent": 6.0,
+      "rate_text": "9% rembours",
+      "percent": 9.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -1077,7 +1059,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 7,5% de cashback"
+      "stackable_cashback_rate_text": "Jusqu'à 10% de cashback"
     },
     {
       "name": "Uber",
@@ -1303,8 +1285,8 @@
     {
       "name": "Carrefour Voyages",
       "slug": "carrefour-voyages-4988",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "3,6% rembours",
+      "percent": 3.6,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -1838,17 +1820,6 @@
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
       "stackable_cashback_rate_text": null
-    },
-    {
-      "name": "Made In Design",
-      "slug": "made-in-design-932",
-      "rate_text": "3,5% rembours",
-      "percent": 3.5,
-      "type_detail_fr": "Bon d'achat / carte cadeau",
-      "type": "carte_cadeau",
-      "category_seen": "bons-d-achat",
-      "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 3,3% de cashback"
     },
     {
       "name": "Blizzard Belgique",

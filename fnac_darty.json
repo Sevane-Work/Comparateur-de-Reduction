@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-11-29",
-  "generated_at": "2026-11-29T03:36:10.874782+00:00",
+  "captured_at": "2026-11-30",
+  "generated_at": "2026-11-30T04:02:58.051335+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -822,6 +822,15 @@
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Aubert",
+      "rate_text": null,
+      "percent": 8.7,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
       "link": null
     },
     {
@@ -1887,15 +1896,6 @@
       "link": null
     },
     {
-      "name": "Aubert",
-      "rate_text": null,
-      "percent": 5.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
-      "link": null
-    },
-    {
       "name": "Promod",
       "rate_text": null,
       "percent": 5.8,
@@ -2617,15 +2617,6 @@
     },
     {
       "name": "Beauty Success",
-      "rate_text": null,
-      "percent": 5.5,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Cyrillus",
       "rate_text": null,
       "percent": 5.5,
       "type_detail_fr": "Réduction directe",
@@ -5281,6 +5272,15 @@
     },
     {
       "name": "Bocage",
+      "rate_text": null,
+      "percent": 3.4,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Cyrillus",
       "rate_text": null,
       "percent": 3.4,
       "type_detail_fr": "Réduction directe",
