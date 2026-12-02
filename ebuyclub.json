@@ -1,24 +1,15 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-01",
-  "generated_at": "2026-12-01T11:38:21.616324+00:00",
+  "captured_at": "2026-12-02",
+  "generated_at": "2026-12-02T18:04:56.873074+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
       "name": "Jemabonne",
       "slug": "jemabonne-5479",
-      "rate_text": "6,2% rembours",
-      "percent": 6.2,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "achats-professionnels"
-    },
-    {
-      "name": "L Occitane",
-      "slug": "l-occitane-2064",
-      "rate_text": "Jusqu’à 4,5% rembours",
-      "percent": null,
+      "rate_text": "11,5% rembours",
+      "percent": 11.5,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "achats-professionnels"
@@ -26,8 +17,8 @@
     {
       "name": "Hotels",
       "slug": "hotels-498",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "4% rembours",
+      "percent": 4.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "achats-professionnels"
@@ -35,25 +26,7 @@
     {
       "name": "All Accor Live Limitless",
       "slug": "all-accor-live-limitless-296",
-      "rate_text": "Jusqu’à 9% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "achats-professionnels"
-    },
-    {
-      "name": "Manomano",
-      "slug": "manomano-8183",
-      "rate_text": "Jusqu’à 3,5% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "achats-professionnels"
-    },
-    {
-      "name": "Darty",
-      "slug": "darty-846",
-      "rate_text": "Jusqu’à 4,1% rembours",
+      "rate_text": "Jusqu’à 5% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -98,8 +71,8 @@
     {
       "name": "Bonjour Drink",
       "slug": "bonjour-drink-18551",
-      "rate_text": "6% rembours",
-      "percent": 6.0,
+      "rate_text": "1% rembours",
+      "percent": 1.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "alimentation-boissons"
@@ -204,13 +177,13 @@
       "category_seen": "banque-assurances"
     },
     {
-      "name": "Meilleurtaux Assurance De Pret",
-      "slug": "meilleurtaux-assurance-de-pret-17848",
-      "rate_text": "38,5€ rembours",
+      "name": "L Occitane",
+      "slug": "l-occitane-2064",
+      "rate_text": "Jusqu’à 4,5% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
-      "category_seen": "banque-assurances"
+      "category_seen": "beaute-sante"
     },
     {
       "name": "Printemps",
@@ -229,24 +202,6 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "beaute-sante"
-    },
-    {
-      "name": "Perfume S Club",
-      "slug": "perfume-s-club-7456",
-      "rate_text": "3% rembours",
-      "percent": 3.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "beaute-sante"
-    },
-    {
-      "name": "Ticketmaster",
-      "slug": "ticketmaster-8084",
-      "rate_text": "4% rembours",
-      "percent": 4.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "culture"
     },
     {
       "name": "Rebuy Achat",
@@ -276,15 +231,6 @@
       "category_seen": "culture"
     },
     {
-      "name": "Showroomprive",
-      "slug": "showroomprive-1403",
-      "rate_text": "4,5% rembours",
-      "percent": 4.5,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "enfant-puericulture"
-    },
-    {
       "name": "H M",
       "slug": "h-m-6590",
       "rate_text": "Jusqu’à 5% rembours",
@@ -297,15 +243,6 @@
       "name": "Sarenza",
       "slug": "sarenza-750",
       "rate_text": "Jusqu’à 5% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "enfant-puericulture"
-    },
-    {
-      "name": "Lacoste",
-      "slug": "lacoste-3680",
-      "rate_text": "Jusqu’à 2,9% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -339,13 +276,31 @@
       "category_seen": "fleurs-cadeaux"
     },
     {
-      "name": "Chateaunet",
-      "slug": "chateaunet-1022",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "name": "Bic",
+      "slug": "bic-15786",
+      "rate_text": "12% rembours",
+      "percent": 12.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "fleurs-cadeaux"
+    },
+    {
+      "name": "Inmac Wstore",
+      "slug": "inmac-wstore-2831",
+      "rate_text": "Jusqu’à 2,5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "high-tech"
+    },
+    {
+      "name": "Showroomprive",
+      "slug": "showroomprive-1403",
+      "rate_text": "4,5% rembours",
+      "percent": 4.5,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "mode-accessoires"
     },
     {
       "name": "Histoire D Or",
@@ -364,15 +319,6 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "mode-accessoires"
-    },
-    {
-      "name": "Sport 2000 Location De Ski",
-      "slug": "sport-2000-location-de-ski-869",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "sports-loisirs"
     },
     {
       "name": "Lastminute",
@@ -528,8 +474,8 @@
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
-      "usage_location": "UNIQUEMENT EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 4,1% de cashback"
+      "usage_location": "EN LIGNE + EN MAGASIN",
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Zalando",
@@ -595,7 +541,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 0,4% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Electrolux",
@@ -606,7 +552,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 5% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Playstation Store",
@@ -928,17 +874,6 @@
       "stackable_cashback_rate_text": null
     },
     {
-      "name": "Getyourguide",
-      "slug": "getyourguide-15677",
-      "rate_text": "6% rembours",
-      "percent": 6.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau",
-      "type": "carte_cadeau",
-      "category_seen": "bons-d-achat",
-      "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": null
-    },
-    {
       "name": "C A",
       "slug": "c-a-3684",
       "rate_text": "8,5% rembours",
@@ -1068,7 +1003,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 5% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Uber",
@@ -1134,7 +1069,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 6,5% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Interflora",
@@ -1167,7 +1102,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 2,5% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Quiksilver",
@@ -1200,7 +1135,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 3,3% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Monoprix Magasins",
@@ -1256,7 +1191,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 1,5% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Mademoiselle Bio",
@@ -1311,7 +1246,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 4,1% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Darjeeling",
@@ -1344,13 +1279,13 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 4% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Illicado",
       "slug": "illicado-8231",
-      "rate_text": "2,5% rembours",
-      "percent": 2.5,
+      "rate_text": "2,7% rembours",
+      "percent": 2.7,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -1421,7 +1356,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 3% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Faguo",
@@ -1432,7 +1367,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 1,5% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Sixt",
@@ -1498,7 +1433,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
-      "stackable_cashback_rate_text": "Jusqu'à 4% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Florajet",
@@ -1641,7 +1576,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 1,6% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Selency",
@@ -1674,7 +1609,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 4% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Famileat",
@@ -1718,7 +1653,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 5,8% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Google Play",
@@ -1762,7 +1697,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 3,3% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Les Raffineurs",
@@ -1828,7 +1763,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 3,3% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Blizzard Belgique",
@@ -1982,7 +1917,7 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
-      "stackable_cashback_rate_text": "Jusqu'à 8,3% de cashback"
+      "stackable_cashback_rate_text": null
     },
     {
       "name": "Theodore Maison De Peinture",

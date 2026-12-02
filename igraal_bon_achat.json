@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-01T11:39:54.772826+00:00",
+  "generated_at": "2026-12-02T18:06:46.026044+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -125,8 +125,8 @@
     {
       "name": "Illicado",
       "slug": "illicado",
-      "rate_text": "2.34%",
-      "percent": 2.34,
+      "rate_text": "2.64%",
+      "percent": 2.64,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -664,15 +664,6 @@
       "category_seen": null
     },
     {
-      "name": "Courir",
-      "slug": "courir",
-      "rate_text": "4.5%",
-      "percent": 4.5,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
       "name": "Selency",
       "slug": "selency",
       "rate_text": "6%",
@@ -1114,6 +1105,15 @@
       "category_seen": null
     },
     {
+      "name": "adidas",
+      "slug": "adidas",
+      "rate_text": "7%",
+      "percent": 7.0,
+      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
+      "type": "carte_cadeau",
+      "category_seen": null
+    },
+    {
       "name": "Yves Rocher",
       "slug": "yves-rocher",
       "rate_text": "6%",
@@ -1215,8 +1215,8 @@
     {
       "name": "Nike",
       "slug": "nike",
-      "rate_text": "5%",
-      "percent": 5.0,
+      "rate_text": "5.5%",
+      "percent": 5.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1285,6 +1285,15 @@
       "category_seen": null
     },
     {
+      "name": "La Redoute",
+      "slug": "la-redoute",
+      "rate_text": "3.5%",
+      "percent": 3.5,
+      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
+      "type": "carte_cadeau",
+      "category_seen": null
+    },
+    {
       "name": "King Jouet",
       "slug": "king-jouet",
       "rate_text": "8%",
@@ -1316,6 +1325,15 @@
       "slug": "florajet",
       "rate_text": "6%",
       "percent": 6.0,
+      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
+      "type": "carte_cadeau",
+      "category_seen": null
+    },
+    {
+      "name": "Etam",
+      "slug": "etam",
+      "rate_text": "7%",
+      "percent": 7.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null

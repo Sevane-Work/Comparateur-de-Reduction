@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-01",
-  "generated_at": "2026-12-01T11:38:05.974634+00:00",
+  "captured_at": "2026-12-02",
+  "generated_at": "2026-12-02T18:04:31.442542+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -438,6 +438,15 @@
       "link": null
     },
     {
+      "name": "Oxybul",
+      "rate_text": null,
+      "percent": 13.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
+      "link": null
+    },
+    {
       "name": "Hôtel Pour Tous",
       "rate_text": null,
       "percent": 12.0,
@@ -447,9 +456,45 @@
       "link": "https://passpartenaire.hotelpourtous.com/"
     },
     {
+      "name": "Jacadi",
+      "rate_text": null,
+      "percent": 12.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
+      "link": null
+    },
+    {
+      "name": "Spartoo",
+      "rate_text": null,
+      "percent": 11.7,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Comtesse du Barry",
       "rate_text": null,
       "percent": 11.6,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Interflora",
+      "rate_text": null,
+      "percent": 11.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "C&A",
+      "rate_text": null,
+      "percent": 11.0,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": null,
@@ -565,6 +610,15 @@
     },
     {
       "name": "adidas",
+      "rate_text": null,
+      "percent": 10.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Swarovski",
       "rate_text": null,
       "percent": 10.0,
       "type_detail_fr": "Carte cadeau",
@@ -744,15 +798,6 @@
       "link": null
     },
     {
-      "name": "Oxybul",
-      "rate_text": null,
-      "percent": 8.7,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
-      "link": null
-    },
-    {
       "name": "CLEOR",
       "rate_text": null,
       "percent": 8.7,
@@ -803,6 +848,69 @@
       "percent": 8.5,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Zalando",
+      "rate_text": null,
+      "percent": 8.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Marionnaud",
+      "rate_text": null,
+      "percent": 8.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
+      "link": null
+    },
+    {
+      "name": "Jardiland",
+      "rate_text": null,
+      "percent": 8.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Truffaut",
+      "rate_text": null,
+      "percent": 8.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
+      "link": null
+    },
+    {
+      "name": "Sergent Major",
+      "rate_text": null,
+      "percent": 8.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
+      "link": null
+    },
+    {
+      "name": "Yves Rocher",
+      "rate_text": null,
+      "percent": 8.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Selency",
+      "rate_text": null,
+      "percent": 8.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
       "cumulative_with": null,
       "link": null
     },
@@ -915,24 +1023,6 @@
       "link": null
     },
     {
-      "name": "Jacadi",
-      "rate_text": null,
-      "percent": 8.2,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "C&A",
-      "rate_text": null,
-      "percent": 8.2,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Gémo",
       "rate_text": null,
       "percent": 8.0,
@@ -942,12 +1032,12 @@
       "link": null
     },
     {
-      "name": "Spartoo",
+      "name": "Rituals Cosmetics",
       "rate_text": null,
-      "percent": 7.9,
+      "percent": 7.6,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
-      "cumulative_with": null,
+      "cumulative_with": "direct",
       "link": null
     },
     {
@@ -970,15 +1060,6 @@
     },
     {
       "name": "Clarins",
-      "rate_text": null,
-      "percent": 7.6,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Interflora",
       "rate_text": null,
       "percent": 7.6,
       "type_detail_fr": "Carte cadeau",
@@ -1041,6 +1122,15 @@
       "link": null
     },
     {
+      "name": "Maisons du Monde",
+      "rate_text": null,
+      "percent": 7.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "La Roche Posay",
       "rate_text": null,
       "percent": 7.0,
@@ -1074,15 +1164,6 @@
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "Swarovski",
-      "rate_text": null,
-      "percent": 7.0,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
       "link": null
     },
     {
@@ -1500,6 +1581,15 @@
       "link": null
     },
     {
+      "name": "Primark",
+      "rate_text": null,
+      "percent": 6.8,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Eminence",
       "rate_text": null,
       "percent": 6.7,
@@ -1518,6 +1608,15 @@
       "link": null
     },
     {
+      "name": "Vertbaudet",
+      "rate_text": null,
+      "percent": 6.7,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
+      "link": null
+    },
+    {
       "name": "Restaurant Comme Chez Toi",
       "rate_text": null,
       "percent": 6.7,
@@ -1527,16 +1626,34 @@
       "link": null
     },
     {
-      "name": "Lavinia",
+      "name": "Sarenza.com",
       "rate_text": null,
-      "percent": 6.4,
+      "percent": 6.5,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
-      "cumulative_with": "direct",
+      "cumulative_with": null,
       "link": null
     },
     {
-      "name": "Truffaut",
+      "name": "Lastminute Vacances",
+      "rate_text": null,
+      "percent": 6.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Lastminute Vols",
+      "rate_text": null,
+      "percent": 6.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Lavinia",
       "rate_text": null,
       "percent": 6.4,
       "type_detail_fr": "Carte cadeau",
@@ -1644,6 +1761,15 @@
       "link": null
     },
     {
+      "name": "H&M",
+      "rate_text": null,
+      "percent": 6.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "EPISOD",
       "rate_text": null,
       "percent": 6.0,
@@ -1698,21 +1824,12 @@
       "link": null
     },
     {
-      "name": "Zalando",
+      "name": "Castorama",
       "rate_text": null,
       "percent": 5.8,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Marionnaud",
-      "rate_text": null,
-      "percent": 5.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
       "link": null
     },
     {
@@ -1734,24 +1851,6 @@
       "link": null
     },
     {
-      "name": "Jardiland",
-      "rate_text": null,
-      "percent": 5.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "GetYourGuide",
-      "rate_text": null,
-      "percent": 5.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Cap Adrénaline",
       "rate_text": null,
       "percent": 5.8,
@@ -1767,15 +1866,6 @@
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Sergent Major",
-      "rate_text": null,
-      "percent": 5.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
       "link": null
     },
     {
@@ -1842,15 +1932,6 @@
       "link": null
     },
     {
-      "name": "Yves Rocher",
-      "rate_text": null,
-      "percent": 5.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Billabong",
       "rate_text": null,
       "percent": 5.8,
@@ -1866,15 +1947,6 @@
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "Selency",
-      "rate_text": null,
-      "percent": 5.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
       "link": null
     },
     {
@@ -2266,6 +2338,15 @@
     },
     {
       "name": "The North Face",
+      "rate_text": null,
+      "percent": 5.5,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Coolway",
       "rate_text": null,
       "percent": 5.5,
       "type_detail_fr": "Réduction directe",
@@ -2760,30 +2841,21 @@
       "link": null
     },
     {
+      "name": "La Redoute",
+      "rate_text": null,
+      "percent": 5.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Nat et Form",
       "rate_text": null,
       "percent": 5.3,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Maisons du Monde",
-      "rate_text": null,
-      "percent": 5.3,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Rituals Cosmetics",
-      "rate_text": null,
-      "percent": 5.3,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
       "link": null
     },
     {
@@ -2842,6 +2914,33 @@
     },
     {
       "name": "Carrefour",
+      "rate_text": null,
+      "percent": 5.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Ikea",
+      "rate_text": null,
+      "percent": 5.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Bricomarché",
+      "rate_text": null,
+      "percent": 5.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Brico Cash",
       "rate_text": null,
       "percent": 5.0,
       "type_detail_fr": "Carte cadeau",
@@ -3228,24 +3327,6 @@
       "link": null
     },
     {
-      "name": "Vertbaudet",
-      "rate_text": null,
-      "percent": 4.7,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "Primark",
-      "rate_text": null,
-      "percent": 4.7,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Les Raffineurs",
       "rate_text": null,
       "percent": 4.7,
@@ -3274,15 +3355,6 @@
     },
     {
       "name": "Bobbies",
-      "rate_text": null,
-      "percent": 4.7,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Sarenza.com",
       "rate_text": null,
       "percent": 4.7,
       "type_detail_fr": "Carte cadeau",
@@ -3351,24 +3423,6 @@
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "Lastminute Vacances",
-      "rate_text": null,
-      "percent": 4.7,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Lastminute Vols",
-      "rate_text": null,
-      "percent": 4.7,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
       "link": null
     },
     {
@@ -3453,29 +3507,20 @@
       "link": null
     },
     {
+      "name": "Monoprix Magasins",
+      "rate_text": null,
+      "percent": 4.5,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Café Coton",
       "rate_text": null,
       "percent": 4.4,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "H&M",
-      "rate_text": null,
-      "percent": 4.4,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "JD Sports",
-      "rate_text": null,
-      "percent": 4.4,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
       "cumulative_with": null,
       "link": null
     },
@@ -3633,6 +3678,15 @@
       "link": null
     },
     {
+      "name": "MacAlyster",
+      "rate_text": null,
+      "percent": 4.1,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Go Voyages",
       "rate_text": null,
       "percent": 4.1,
@@ -3661,6 +3715,15 @@
     },
     {
       "name": "Opodo",
+      "rate_text": null,
+      "percent": 4.1,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Sixt",
       "rate_text": null,
       "percent": 4.1,
       "type_detail_fr": "Réduction directe",
@@ -4407,15 +4470,6 @@
       "link": null
     },
     {
-      "name": "Castorama",
-      "rate_text": null,
-      "percent": 4.1,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Conforama",
       "rate_text": null,
       "percent": 4.1,
@@ -4659,6 +4713,24 @@
       "link": null
     },
     {
+      "name": "Auchan",
+      "rate_text": null,
+      "percent": 4.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
+      "link": null
+    },
+    {
+      "name": "Leroy Merlin",
+      "rate_text": null,
+      "percent": 4.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Uber Eats",
       "rate_text": null,
       "percent": 4.0,
@@ -4687,6 +4759,15 @@
     },
     {
       "name": "Magasins U",
+      "rate_text": null,
+      "percent": 4.0,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Forest Hill",
       "rate_text": null,
       "percent": 4.0,
       "type_detail_fr": "Carte cadeau",
@@ -4731,15 +4812,6 @@
       "link": null
     },
     {
-      "name": "La Redoute",
-      "rate_text": null,
-      "percent": 3.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Jennyfer",
       "rate_text": null,
       "percent": 3.8,
@@ -4773,24 +4845,6 @@
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "Bricomarché",
-      "rate_text": null,
-      "percent": 3.5,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Brico Cash",
-      "rate_text": null,
-      "percent": 3.5,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
       "link": null
     },
     {
@@ -4880,6 +4934,15 @@
       "percent": 3.5,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Besson Chaussures",
+      "rate_text": null,
+      "percent": 3.4,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
       "cumulative_with": null,
       "link": null
     },
@@ -5434,24 +5497,6 @@
       "link": null
     },
     {
-      "name": "Leroy Merlin",
-      "rate_text": null,
-      "percent": 3.2,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Monoprix Magasins",
-      "rate_text": null,
-      "percent": 3.2,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Percko",
       "rate_text": null,
       "percent": 3.1,
@@ -5488,18 +5533,9 @@
       "link": null
     },
     {
-      "name": "Ikea",
+      "name": "Decathlon",
       "rate_text": null,
-      "percent": 2.9,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Auchan",
-      "rate_text": null,
-      "percent": 2.9,
+      "percent": 3.0,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": "direct",
@@ -5965,15 +6001,6 @@
       "link": null
     },
     {
-      "name": "Asus",
-      "rate_text": null,
-      "percent": 2.8,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Bexley",
       "rate_text": null,
       "percent": 2.8,
@@ -6181,15 +6208,6 @@
       "link": null
     },
     {
-      "name": "Forest Hill",
-      "rate_text": null,
-      "percent": 2.5,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Fitness Park",
       "rate_text": null,
       "percent": 2.5,
@@ -6232,15 +6250,6 @@
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Decathlon",
-      "rate_text": null,
-      "percent": 2.4,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
       "link": null
     },
     {
@@ -6735,6 +6744,15 @@
       "percent": 1.2,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Senetic",
+      "rate_text": null,
+      "percent": 1.1,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
       "cumulative_with": null,
       "link": null
     },
