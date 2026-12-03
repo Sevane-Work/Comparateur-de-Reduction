@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-02T18:04:58.440574+00:00",
+  "generated_at": "2026-12-03T22:02:05.137729+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -1433,6 +1433,16 @@
       "type": "direct",
       "category_seen": "Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-biofloral-19247"
+    },
+    {
+      "name": "Biolane",
+      "slug": "16454",
+      "rate_text": "2,9% remboursés",
+      "percent": 2.9,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Puériculture",
+      "link": "https://www.ebuyclub.com/reduction-biolane-16454"
     },
     {
       "name": "Bionacre",
@@ -4485,6 +4495,16 @@
       "link": "https://www.ebuyclub.com/reduction-famille-mary-1448"
     },
     {
+      "name": "Famille Perrin",
+      "slug": "19394",
+      "rate_text": "2,9% remboursés",
+      "percent": 2.9,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Vins & Alcool",
+      "link": "https://www.ebuyclub.com/reduction-famille-perrin-19394"
+    },
+    {
       "name": "Fanatical",
       "slug": "12549",
       "rate_text": "Jusqu'à 2,5% remboursés",
@@ -4637,11 +4657,21 @@
     {
       "name": "Filorga",
       "slug": "18154",
-      "rate_text": "4,5% remboursés",
-      "percent": 4.5,
+      "rate_text": "2,9% remboursés",
+      "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Santé et Bien-être, Cosmétiques",
+      "link": null
+    },
+    {
+      "name": "Finom",
+      "slug": "15624",
+      "rate_text": "24€ remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Banque",
       "link": null
     },
     {
@@ -4877,7 +4907,7 @@
     {
       "name": "Franklin pet food",
       "slug": "18455",
-      "rate_text": "Jusqu'à 5,4% remboursés",
+      "rate_text": "Jusqu'à 7% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -6017,8 +6047,8 @@
     {
       "name": "Hotels.com",
       "slug": "498",
-      "rate_text": "4% remboursés",
-      "percent": 4.0,
+      "rate_text": "5% remboursés",
+      "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Location de vacances, Hotels",
@@ -6843,6 +6873,16 @@
       "type": "direct",
       "category_seen": "Articles de sport, Mode Homme, Mode Enfant, Mode Femme, Chaussures",
       "link": "https://www.ebuyclub.com/reduction-jd-sports-belgique-10344"
+    },
+    {
+      "name": "Jemabonne.fr",
+      "slug": "5479",
+      "rate_text": "11,5% remboursés",
+      "percent": 11.5,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Magazine & Presse",
+      "link": "https://www.ebuyclub.com/reduction-jemabonne-5479"
     },
     {
       "name": "Jeulia",
@@ -8577,7 +8617,7 @@
     {
       "name": "Maisons du Monde",
       "slug": "5141",
-      "rate_text": "Jusqu'à 2,5% remboursés",
+      "rate_text": "Jusqu'à 4,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -8687,7 +8727,7 @@
     {
       "name": "ManoMano",
       "slug": "8183",
-      "rate_text": "Jusqu'à 3,5% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -9213,6 +9253,16 @@
       "type": "direct",
       "category_seen": "Internet & Téléphonie, Gadgets",
       "link": "https://www.ebuyclub.com/reduction-mobile24-7894"
+    },
+    {
+      "name": "Mobili Fiver",
+      "slug": "18693",
+      "rate_text": "3,7% remboursés",
+      "percent": 3.7,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Mobilier",
+      "link": "https://www.ebuyclub.com/reduction-mobili-fiver-18693"
     },
     {
       "name": "Moda Vilona",
@@ -10815,9 +10865,19 @@
       "link": "https://www.ebuyclub.com/reduction-pcloud-15083"
     },
     {
+      "name": "Peau Douce",
+      "slug": "16886",
+      "rate_text": "2,9% remboursés",
+      "percent": 2.9,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Puériculture, Santé et Bien-être",
+      "link": null
+    },
+    {
       "name": "Percko",
       "slug": "9064",
-      "rate_text": "Jusqu'à 2% remboursés",
+      "rate_text": "Jusqu'à 4% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -11687,8 +11747,8 @@
     {
       "name": "Ralph Lauren",
       "slug": "6695",
-      "rate_text": "Jusqu'à 4% remboursés",
-      "percent": null,
+      "rate_text": "4% remboursés",
+      "percent": 4.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Luxe, Accessoires de mode, Mode Enfant, Mode Homme, Chaussures, Mode Femme, Linge de Maison",
@@ -12057,8 +12117,8 @@
     {
       "name": "Ruggable",
       "slug": "18254",
-      "rate_text": "0,4% remboursés",
-      "percent": 0.4,
+      "rate_text": "1,6% remboursés",
+      "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Déco",
@@ -12153,16 +12213,6 @@
       "type": "direct",
       "category_seen": "Livres",
       "link": null
-    },
-    {
-      "name": "Samsung",
-      "slug": "1288",
-      "rate_text": "Jusqu'à 5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Electromenager, Son Vidéo & Photo, Internet & Téléphonie",
-      "link": "https://www.ebuyclub.com/reduction-samsung-1288"
     },
     {
       "name": "Samsung Pro",

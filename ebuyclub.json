@@ -1,15 +1,33 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-02",
-  "generated_at": "2026-12-02T18:04:56.873074+00:00",
+  "captured_at": "2026-12-03",
+  "generated_at": "2026-12-03T22:02:03.320186+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
-      "name": "Jemabonne",
-      "slug": "jemabonne-5479",
-      "rate_text": "11,5% rembours",
-      "percent": 11.5,
+      "name": "Electrolux",
+      "slug": "electrolux-16361",
+      "rate_text": "Jusqu’à 5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "achats-professionnels"
+    },
+    {
+      "name": "Getyourguide",
+      "slug": "getyourguide-15677",
+      "rate_text": "5% rembours",
+      "percent": 5.0,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "achats-professionnels"
+    },
+    {
+      "name": "Asambeauty",
+      "slug": "asambeauty-14087",
+      "rate_text": "Jusqu’à 6,5% rembours",
+      "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "achats-professionnels"
@@ -17,8 +35,8 @@
     {
       "name": "Hotels",
       "slug": "hotels-498",
-      "rate_text": "4% rembours",
-      "percent": 4.0,
+      "rate_text": "5% rembours",
+      "percent": 5.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "achats-professionnels"
@@ -177,6 +195,15 @@
       "category_seen": "banque-assurances"
     },
     {
+      "name": "Meilleurtaux Assurance De Pret",
+      "slug": "meilleurtaux-assurance-de-pret-17848",
+      "rate_text": "38,5€ rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "banque-assurances"
+    },
+    {
       "name": "L Occitane",
       "slug": "l-occitane-2064",
       "rate_text": "Jusqu’à 4,5% rembours",
@@ -202,6 +229,15 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "beaute-sante"
+    },
+    {
+      "name": "Ticketac",
+      "slug": "ticketac-5842",
+      "rate_text": "6,5% rembours",
+      "percent": 6.5,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "culture"
     },
     {
       "name": "Rebuy Achat",
@@ -285,13 +321,13 @@
       "category_seen": "fleurs-cadeaux"
     },
     {
-      "name": "Inmac Wstore",
-      "slug": "inmac-wstore-2831",
-      "rate_text": "Jusqu’à 2,5% rembours",
-      "percent": null,
+      "name": "Cadeaux",
+      "slug": "cadeaux-1437",
+      "rate_text": "5% rembours",
+      "percent": 5.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
-      "category_seen": "high-tech"
+      "category_seen": "fleurs-cadeaux"
     },
     {
       "name": "Showroomprive",
@@ -788,8 +824,8 @@
     {
       "name": "Sarenza",
       "slug": "sarenza-750",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "6% rembours",
+      "percent": 6.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
