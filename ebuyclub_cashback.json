@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-03T22:02:05.137729+00:00",
+  "generated_at": "2026-12-04T11:29:10.843748+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -437,7 +437,7 @@
     {
       "name": "AliExpress",
       "slug": "6325",
-      "rate_text": "Jusqu'à 18% remboursés",
+      "rate_text": "Jusqu'à 4% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -2567,7 +2567,7 @@
     {
       "name": "Cheerz",
       "slug": "8184",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 7,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -2637,7 +2637,7 @@
     {
       "name": "Clarins",
       "slug": "3165",
-      "rate_text": "Jusqu'à 6,5% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -3985,16 +3985,6 @@
       "link": "https://www.ebuyclub.com/reduction-ecoflow-16972"
     },
     {
-      "name": "Ecomatelas",
-      "slug": "18481",
-      "rate_text": "2,5% remboursés",
-      "percent": 2.5,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Mobilier, Déco, Linge de Maison",
-      "link": null
-    },
-    {
       "name": "EDF",
       "slug": "18439",
       "rate_text": "22,50€ remboursés",
@@ -4137,7 +4127,7 @@
     {
       "name": "Emma",
       "slug": "9314",
-      "rate_text": "Jusqu'à 5,5% remboursés",
+      "rate_text": "Jusqu'à 3,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -5867,8 +5857,8 @@
     {
       "name": "HJH Office",
       "slug": "7972",
-      "rate_text": "2,5% remboursés",
-      "percent": 2.5,
+      "rate_text": "2,9% remboursés",
+      "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Fournitures & Mobilier",
@@ -6487,7 +6477,7 @@
     {
       "name": "iMobie",
       "slug": "18461",
-      "rate_text": "Jusqu'à 37,5% remboursés",
+      "rate_text": "Jusqu'à 25% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -6813,16 +6803,6 @@
       "type": "direct",
       "category_seen": "Jardin et Extérieur, Bricolage",
       "link": "https://www.ebuyclub.com/reduction-jardin-affaires-14156"
-    },
-    {
-      "name": "Jardins Loisirs",
-      "slug": "9371",
-      "rate_text": "Jusqu'à 3,3% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Jardin et Extérieur, Bricolage",
-      "link": "https://www.ebuyclub.com/reduction-jardins-loisirs-9371"
     },
     {
       "name": "Jarmino",
@@ -7413,16 +7393,6 @@
       "type": "direct",
       "category_seen": "Assurances",
       "link": "https://www.ebuyclub.com/reduction-l-olivier-assurance-habitation-13940"
-    },
-    {
-      "name": "L'Or Espresso",
-      "slug": "9420",
-      "rate_text": "5,5% remboursés",
-      "percent": 5.5,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Cafés & Thés",
-      "link": "https://www.ebuyclub.com/reduction-l-or-espresso-9420"
     },
     {
       "name": "La Banque Postale - assurance Habitation",
@@ -8433,16 +8403,6 @@
       "type": "direct",
       "category_seen": "Internet & Téléphonie",
       "link": "https://www.ebuyclub.com/reduction-lyca-mobile-8282"
-    },
-    {
-      "name": "Lytess",
-      "slug": "15490",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Mode Homme, Mode Femme, Sportwear, Accessoires de mode, Régime et Minceur",
-      "link": "https://www.ebuyclub.com/reduction-lytess-15490"
     },
     {
       "name": "Léa Nature",
@@ -12213,6 +12173,16 @@
       "type": "direct",
       "category_seen": "Livres",
       "link": null
+    },
+    {
+      "name": "Samsung",
+      "slug": "1288",
+      "rate_text": "Jusqu'à 5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Electromenager, Son Vidéo & Photo, Internet & Téléphonie",
+      "link": "https://www.ebuyclub.com/reduction-samsung-1288"
     },
     {
       "name": "Samsung Pro",

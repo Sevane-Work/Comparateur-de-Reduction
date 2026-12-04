@@ -1,10 +1,19 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-03",
-  "generated_at": "2026-12-03T22:02:03.320186+00:00",
+  "captured_at": "2026-12-04",
+  "generated_at": "2026-12-04T11:29:09.370833+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
+    {
+      "name": "Samsung",
+      "slug": "samsung-1288",
+      "rate_text": "Jusqu’à 5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "achats-professionnels"
+    },
     {
       "name": "Electrolux",
       "slug": "electrolux-16361",
@@ -15,19 +24,10 @@
       "category_seen": "achats-professionnels"
     },
     {
-      "name": "Getyourguide",
-      "slug": "getyourguide-15677",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "achats-professionnels"
-    },
-    {
-      "name": "Asambeauty",
-      "slug": "asambeauty-14087",
-      "rate_text": "Jusqu’à 6,5% rembours",
-      "percent": null,
+      "name": "L Or Espresso",
+      "slug": "l-or-espresso-9420",
+      "rate_text": "5,5% rembours",
+      "percent": 5.5,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "achats-professionnels"
@@ -73,15 +73,6 @@
       "slug": "e-17263",
       "rate_text": "Jusqu’à 2,5% rembours",
       "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "alimentation-boissons"
-    },
-    {
-      "name": "L Or Espresso",
-      "slug": "l-or-espresso-9420",
-      "rate_text": "5,5% rembours",
-      "percent": 5.5,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "alimentation-boissons"
@@ -204,6 +195,24 @@
       "category_seen": "banque-assurances"
     },
     {
+      "name": "Asambeauty",
+      "slug": "asambeauty-14087",
+      "rate_text": "Jusqu’à 6,5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "beaute-sante"
+    },
+    {
+      "name": "Ww Weight Watchers",
+      "slug": "ww-weight-watchers-2462",
+      "rate_text": "14€ rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "beaute-sante"
+    },
+    {
       "name": "L Occitane",
       "slug": "l-occitane-2064",
       "rate_text": "Jusqu’à 4,5% rembours",
@@ -235,6 +244,15 @@
       "slug": "ticketac-5842",
       "rate_text": "6,5% rembours",
       "percent": 6.5,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "culture"
+    },
+    {
+      "name": "Getyourguide",
+      "slug": "getyourguide-15677",
+      "rate_text": "5% rembours",
+      "percent": 5.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "culture"
@@ -395,8 +413,8 @@
     {
       "name": "Carrefour",
       "slug": "carrefour-10310",
-      "rate_text": "3,6% rembours",
-      "percent": 3.6,
+      "rate_text": "5% rembours",
+      "percent": 5.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -406,8 +424,8 @@
     {
       "name": "Auchan",
       "slug": "auchan-307",
-      "rate_text": "3% rembours",
-      "percent": 3.0,
+      "rate_text": "4% rembours",
+      "percent": 4.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -417,8 +435,8 @@
     {
       "name": "Intermarche",
       "slug": "intermarche-15102",
-      "rate_text": "2,5% rembours",
-      "percent": 2.5,
+      "rate_text": "3% rembours",
+      "percent": 3.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -734,6 +752,17 @@
       "stackable_cashback_rate_text": null
     },
     {
+      "name": "Jd Sports",
+      "slug": "jd-sports-8887",
+      "rate_text": "4,5% rembours",
+      "percent": 4.5,
+      "type_detail_fr": "Bon d'achat / carte cadeau",
+      "type": "carte_cadeau",
+      "category_seen": "bons-d-achat",
+      "usage_location": "EN LIGNE + EN MAGASIN",
+      "stackable_cashback_rate_text": null
+    },
+    {
       "name": "Rituals Cosmetics",
       "slug": "rituals-cosmetics-4188",
       "rate_text": "5,5% rembours",
@@ -835,8 +864,8 @@
     {
       "name": "Carrefour Market",
       "slug": "carrefour-market-7155",
-      "rate_text": "3,6% rembours",
-      "percent": 3.6,
+      "rate_text": "5% rembours",
+      "percent": 5.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -984,6 +1013,17 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "EN LIGNE + EN MAGASIN",
+      "stackable_cashback_rate_text": null
+    },
+    {
+      "name": "Asos",
+      "slug": "asos-3419",
+      "rate_text": "4,5% rembours",
+      "percent": 4.5,
+      "type_detail_fr": "Bon d'achat / carte cadeau",
+      "type": "carte_cadeau",
+      "category_seen": "bons-d-achat",
+      "usage_location": "UNIQUEMENT EN LIGNE",
       "stackable_cashback_rate_text": null
     },
     {
@@ -1254,8 +1294,8 @@
     {
       "name": "Carrefour Voyages",
       "slug": "carrefour-voyages-4988",
-      "rate_text": "3,6% rembours",
-      "percent": 3.6,
+      "rate_text": "5% rembours",
+      "percent": 5.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -1938,6 +1978,17 @@
       "slug": "molotov-tv-17104",
       "rate_text": "9% rembours",
       "percent": 9.0,
+      "type_detail_fr": "Bon d'achat / carte cadeau",
+      "type": "carte_cadeau",
+      "category_seen": "bons-d-achat",
+      "usage_location": "UNIQUEMENT EN LIGNE",
+      "stackable_cashback_rate_text": null
+    },
+    {
+      "name": "Swarovski",
+      "slug": "swarovski-984",
+      "rate_text": "7% rembours",
+      "percent": 7.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
