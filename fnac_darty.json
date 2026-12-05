@@ -1,14 +1,14 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-04",
-  "generated_at": "2026-12-04T11:28:45.109397+00:00",
+  "captured_at": "2026-12-05",
+  "generated_at": "2026-12-05T04:09:41.160131+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
       "name": "Camping and Co",
       "rate_text": null,
-      "percent": 98.0,
+      "percent": 70.0,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
@@ -17,7 +17,7 @@
     {
       "name": "TravelSki",
       "rate_text": null,
-      "percent": 84.0,
+      "percent": 60.0,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
@@ -26,38 +26,11 @@
     {
       "name": "Skimium",
       "rate_text": null,
-      "percent": 84.0,
+      "percent": 60.0,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
       "link": "https://www.skimium.fr/partner/fnacdarty"
-    },
-    {
-      "name": "Intersport-Rent",
-      "rate_text": null,
-      "percent": 77.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.intersport-rent.fr/fr?idCodePromotion=12103&partenaire=564"
-    },
-    {
-      "name": "Goélia",
-      "rate_text": null,
-      "percent": 70.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.goelia.com/fnacdarty/"
-    },
-    {
-      "name": "Vacancéole",
-      "rate_text": null,
-      "percent": 63.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.vacanceole.com/?trkid=V3ADW478791_103578845911_aud-412274019267:kwd-127178317271__434527707104_g_c__&gclid=EAIaIQobChMI3p-Ztvmf9QIV1pTVCh25zwFCEAAYASAAEgIjE_D_BwE"
     },
     {
       "name": "DisonsDemain",
@@ -105,6 +78,15 @@
       "link": null
     },
     {
+      "name": "Intersport-Rent",
+      "rate_text": null,
+      "percent": 55.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.intersport-rent.fr/fr?idCodePromotion=12103&partenaire=564"
+    },
+    {
       "name": "DAZN",
       "rate_text": null,
       "percent": 52.5,
@@ -114,31 +96,22 @@
       "link": null
     },
     {
-      "name": "Vacances Bleues",
+      "name": "Goélia",
       "rate_text": null,
-      "percent": 51.8,
+      "percent": 50.0,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
-      "link": "https://www.vacancesbleues.fr/fr/en-partenariat-avec-pass-partenaires"
+      "link": "https://www.goelia.com/fnacdarty/"
     },
     {
-      "name": "VTF Vacances",
+      "name": "Vacancéole",
       "rate_text": null,
-      "percent": 51.8,
+      "percent": 45.0,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
-      "link": "https://fnacdarty.vtf-vacances.com/fr_FR/"
-    },
-    {
-      "name": "Center Parcs",
-      "rate_text": null,
-      "percent": 42.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.centerparcs.fr/fr-fr/partenaire-fnacdarty_sck?utm_source=FNACDARTY&utm_medium=Indirect_Sales_Partner&utm_campaign=Offre_FnacDarty"
+      "link": "https://www.vacanceole.com/?trkid=V3ADW478791_103578845911_aud-412274019267:kwd-127178317271__434527707104_g_c__&gclid=EAIaIQobChMI3p-Ztvmf9QIV1pTVCh25zwFCEAAYASAAEgIjE_D_BwE"
     },
     {
       "name": "CapCut",
@@ -159,22 +132,31 @@
       "link": null
     },
     {
-      "name": "Belambra",
+      "name": "Homair Vacances",
       "rate_text": null,
-      "percent": 36.4,
+      "percent": 40.0,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
-      "link": "https://www.belambra.fr/?typeAction=ConnectionPartner&code=FNACD&pwd=RTGBDZA"
+      "link": "https://cse.homair.com/ce/fnac-darty.html"
     },
     {
-      "name": "MMV",
+      "name": "Vacances Bleues",
       "rate_text": null,
-      "percent": 35.0,
+      "percent": 37.0,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
-      "link": "https://www.mmv.fr/partenaires?login_partenaire=COMP048107"
+      "link": "https://www.vacancesbleues.fr/fr/en-partenariat-avec-pass-partenaires"
+    },
+    {
+      "name": "VTF Vacances",
+      "rate_text": null,
+      "percent": 37.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://fnacdarty.vtf-vacances.com/fr_FR/"
     },
     {
       "name": "Internxt",
@@ -184,51 +166,6 @@
       "type": "direct",
       "cumulative_with": null,
       "link": null
-    },
-    {
-      "name": "Odalys Vacances",
-      "rate_text": null,
-      "percent": 35.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.odalys-vacances.com/?part=111242"
-    },
-    {
-      "name": "Homair Vacances",
-      "rate_text": null,
-      "percent": 35.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://cse.homair.com/ce/fnac-darty.html"
-    },
-    {
-      "name": "VVF",
-      "rate_text": null,
-      "percent": 35.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.vvf-villages.org%2Fce%2Flogin%3Ffrom%3D%252F%253Fcode_corporate%253D00003230%2526utm_source%253D00003230%2526utm_medium%253Dlienautologhp%2526utm_campaign%253D202505MAJPartenaires&data=05%7C02%7Clviennot%40vvfvillages.fr%7C8c54f3929ebc4d37cc6d08de72ed2cae%7C2bfbb19abf744eada44f20a354527b24%7C0%7C0%7C639074560145099843%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xzuXDGooNAsIdNk%2BnsQ8nAGfCuijwvlyOanCGTWCIf0%3D&reserved=0"
-    },
-    {
-      "name": "Azureva",
-      "rate_text": null,
-      "percent": 35.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://passparte.azureva-vacances.com/fr/"
-    },
-    {
-      "name": "Villages Clubs du Soleil",
-      "rate_text": null,
-      "percent": 35.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.villagesclubsdusoleil.com/?partnerCode=2033334"
     },
     {
       "name": "Bitdefender",
@@ -258,6 +195,33 @@
       "link": null
     },
     {
+      "name": "Center Parcs",
+      "rate_text": null,
+      "percent": 30.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.centerparcs.fr/fr-fr/partenaire-fnacdarty_sck?utm_source=FNACDARTY&utm_medium=Indirect_Sales_Partner&utm_campaign=Offre_FnacDarty"
+    },
+    {
+      "name": "Villages Clubs du Soleil",
+      "rate_text": null,
+      "percent": 30.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.villagesclubsdusoleil.com/?partnerCode=2033334"
+    },
+    {
+      "name": "Belambra",
+      "rate_text": null,
+      "percent": 28.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.belambra.fr/?typeAction=ConnectionPartner&code=FNACD&pwd=RTGBDZA"
+    },
+    {
       "name": "F-Secure",
       "rate_text": null,
       "percent": 28.0,
@@ -265,15 +229,6 @@
       "type": "direct",
       "cumulative_with": null,
       "link": null
-    },
-    {
-      "name": "Europcar",
-      "rate_text": null,
-      "percent": 28.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.europcar.fr/fr-fr/p/partenaire/passfnacdartyvp"
     },
     {
       "name": "Mosa Lingua",
@@ -292,6 +247,42 @@
       "type": "direct",
       "cumulative_with": null,
       "link": null
+    },
+    {
+      "name": "MMV",
+      "rate_text": null,
+      "percent": 25.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.mmv.fr/partenaires?login_partenaire=COMP048107"
+    },
+    {
+      "name": "Odalys Vacances",
+      "rate_text": null,
+      "percent": 25.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.odalys-vacances.com/?part=111242"
+    },
+    {
+      "name": "VVF",
+      "rate_text": null,
+      "percent": 25.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.vvf-villages.org%2Fce%2Flogin%3Ffrom%3D%252F%253Fcode_corporate%253D00003230%2526utm_source%253D00003230%2526utm_medium%253Dlienautologhp%2526utm_campaign%253D202505MAJPartenaires&data=05%7C02%7Clviennot%40vvfvillages.fr%7C8c54f3929ebc4d37cc6d08de72ed2cae%7C2bfbb19abf744eada44f20a354527b24%7C0%7C0%7C639074560145099843%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xzuXDGooNAsIdNk%2BnsQ8nAGfCuijwvlyOanCGTWCIf0%3D&reserved=0"
+    },
+    {
+      "name": "Azureva",
+      "rate_text": null,
+      "percent": 25.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://passparte.azureva-vacances.com/fr/"
     },
     {
       "name": "Amen",
@@ -366,6 +357,15 @@
       "link": null
     },
     {
+      "name": "Europcar",
+      "rate_text": null,
+      "percent": 20.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.europcar.fr/fr-fr/p/partenaire/passfnacdartyvp"
+    },
+    {
       "name": "Weenect",
       "rate_text": null,
       "percent": 17.5,
@@ -391,15 +391,6 @@
       "type": "direct",
       "cumulative_with": null,
       "link": null
-    },
-    {
-      "name": "Hôtel Pour Tous",
-      "rate_text": null,
-      "percent": 16.8,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://passpartenaire.hotelpourtous.com/"
     },
     {
       "name": "myMaxicours",
@@ -456,85 +447,13 @@
       "link": null
     },
     {
-      "name": "Jet Tours",
+      "name": "Hôtel Pour Tous",
       "rate_text": null,
-      "percent": 13.3,
+      "percent": 12.0,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
-      "link": "https://passfnacdarty.jettours.com/"
-    },
-    {
-      "name": "Costa Croisières",
-      "rate_text": null,
-      "percent": 12.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.croisiland.com/partenaires/costapassfnacdarty/"
-    },
-    {
-      "name": "Promoséjours",
-      "rate_text": null,
-      "percent": 12.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://passfnacdarty.promosejours.com/"
-    },
-    {
-      "name": "Ôvoyages",
-      "rate_text": null,
-      "percent": 12.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://fnac.darty.ovoyages.com/"
-    },
-    {
-      "name": "FRAM",
-      "rate_text": null,
-      "percent": 12.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://passfnacdarty.fram.fr/"
-    },
-    {
-      "name": "MSC Croisières",
-      "rate_text": null,
-      "percent": 12.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.croisiland.com/partenaires/mscpassfnacdarty/"
-    },
-    {
-      "name": "Kappa Club",
-      "rate_text": null,
-      "percent": 12.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://www.kappaclub.fr/"
-    },
-    {
-      "name": "Mondial Tourisme",
-      "rate_text": null,
-      "percent": 12.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "http://fnac-darty.mondialtourisme.fr/"
-    },
-    {
-      "name": "Promovacances",
-      "rate_text": null,
-      "percent": 12.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://passfnacdarty.promovacances.com/"
+      "link": "https://passpartenaire.hotelpourtous.com/"
     },
     {
       "name": "Dr Pierre Ricaud",
@@ -877,6 +796,87 @@
       "type": "carte_cadeau",
       "cumulative_with": null,
       "link": null
+    },
+    {
+      "name": "Costa Croisières",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.croisiland.com/partenaires/costapassfnacdarty/"
+    },
+    {
+      "name": "Promoséjours",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://passfnacdarty.promosejours.com/"
+    },
+    {
+      "name": "Ôvoyages",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://fnac.darty.ovoyages.com/"
+    },
+    {
+      "name": "FRAM",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://passfnacdarty.fram.fr/"
+    },
+    {
+      "name": "Jet Tours",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://passfnacdarty.jettours.com/"
+    },
+    {
+      "name": "MSC Croisières",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.croisiland.com/partenaires/mscpassfnacdarty/"
+    },
+    {
+      "name": "Kappa Club",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://www.kappaclub.fr/"
+    },
+    {
+      "name": "Mondial Tourisme",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "http://fnac-darty.mondialtourisme.fr/"
+    },
+    {
+      "name": "Promovacances",
+      "rate_text": null,
+      "percent": 9.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://passfnacdarty.promovacances.com/"
     },
     {
       "name": "Sans Complexe",
@@ -4165,15 +4165,6 @@
       "link": null
     },
     {
-      "name": "Mister Fly",
-      "rate_text": null,
-      "percent": 4.2,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://passfnacdarty.misterfly.com/"
-    },
-    {
       "name": "Titleist",
       "rate_text": null,
       "percent": 4.2,
@@ -5882,6 +5873,15 @@
       "type": "carte_cadeau",
       "cumulative_with": null,
       "link": null
+    },
+    {
+      "name": "Mister Fly",
+      "rate_text": null,
+      "percent": 3.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://passfnacdarty.misterfly.com/"
     },
     {
       "name": "Intermarché",

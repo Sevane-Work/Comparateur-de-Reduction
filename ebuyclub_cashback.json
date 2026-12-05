@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-04T11:29:10.843748+00:00",
+  "generated_at": "2026-12-05T04:10:08.408897+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -915,6 +915,16 @@
       "link": null
     },
     {
+      "name": "Autodesk",
+      "slug": "6107",
+      "rate_text": "3,3% remboursés",
+      "percent": 3.3,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Logiciels professionnels, Logiciels",
+      "link": "https://www.ebuyclub.com/reduction-autodesk-6107"
+    },
+    {
       "name": "Autodistribution",
       "slug": "14295",
       "rate_text": "2% remboursés",
@@ -1167,7 +1177,7 @@
     {
       "name": "BAZARCHIC",
       "slug": "2192",
-      "rate_text": "Jusqu'à 4,1% remboursés",
+      "rate_text": "Jusqu'à 5,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -1673,6 +1683,16 @@
       "type": "direct",
       "category_seen": "Santé et Bien-être, Divertissement, Hotels, Epicerie & Restaurants",
       "link": "https://www.ebuyclub.com/reduction-bongo-belgique-13275"
+    },
+    {
+      "name": "Bonne Maman",
+      "slug": "16913",
+      "rate_text": "2,9% remboursés",
+      "percent": 2.9,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Confiseries & Chocolats",
+      "link": "https://www.ebuyclub.com/reduction-bonne-maman-16913"
     },
     {
       "name": "Bonobo",
@@ -4095,6 +4115,16 @@
       "link": null
     },
     {
+      "name": "Emergent",
+      "slug": "19396",
+      "rate_text": "10% remboursés",
+      "percent": 10.0,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Logiciels",
+      "link": "https://www.ebuyclub.com/reduction-emergent-19396"
+    },
+    {
       "name": "Eminence",
       "slug": "8003",
       "rate_text": "4,1% remboursés",
@@ -4807,7 +4837,7 @@
     {
       "name": "Foot Locker",
       "slug": "6711",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 6% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4857,7 +4887,7 @@
     {
       "name": "Fortuneo",
       "slug": "4842",
-      "rate_text": "Jusqu'à 108€ remboursés",
+      "rate_text": "Jusqu'à 78€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4887,7 +4917,7 @@
     {
       "name": "France Abonnements",
       "slug": "7662",
-      "rate_text": "Jusqu'à 10€ remboursés",
+      "rate_text": "Jusqu'à 14€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -6077,8 +6107,8 @@
     {
       "name": "Huawei",
       "slug": "12090",
-      "rate_text": "3,5% remboursés",
-      "percent": 3.5,
+      "rate_text": "5% remboursés",
+      "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Internet & Téléphonie, Gadgets, Informatique",
@@ -8555,16 +8585,6 @@
       "link": "https://www.ebuyclub.com/reduction-maison-montagut-6253"
     },
     {
-      "name": "Maison Vayrou",
-      "slug": "19385",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Cuisine et Art de la table",
-      "link": "https://www.ebuyclub.com/reduction-maison-vayrou-19385"
-    },
-    {
       "name": "Maisonic",
       "slug": "1144",
       "rate_text": "1,6% remboursés",
@@ -9673,6 +9693,16 @@
       "type": "direct",
       "category_seen": "Jouets, Vêtements personnalisés, Jeux Vidéo & Console",
       "link": null
+    },
+    {
+      "name": "MY PCS",
+      "slug": "19397",
+      "rate_text": "Jusqu'à 7€ remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Banque",
+      "link": "https://www.ebuyclub.com/reduction-my-pcs-19397"
     },
     {
       "name": "MyHeritage",
@@ -11077,8 +11107,8 @@
     {
       "name": "Place des tendances",
       "slug": "2655",
-      "rate_text": "1,6% remboursés",
-      "percent": 1.6,
+      "rate_text": "3% remboursés",
+      "percent": 3.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Accessoires de mode, Parfums, Cosmétiques, Mode Femme, Mode Enfant, Mode Homme",
@@ -14885,16 +14915,6 @@
       "link": "https://www.ebuyclub.com/reduction-wiim-19390"
     },
     {
-      "name": "Wild",
-      "slug": "18309",
-      "rate_text": "Jusqu'à 6% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Santé et Bien-être",
-      "link": null
-    },
-    {
       "name": "Wilson",
       "slug": "11725",
       "rate_text": "2% remboursés",
@@ -15167,7 +15187,7 @@
     {
       "name": "Yves Rocher",
       "slug": "263",
-      "rate_text": "Jusqu'à 4,1% remboursés",
+      "rate_text": "Jusqu'à 8% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
