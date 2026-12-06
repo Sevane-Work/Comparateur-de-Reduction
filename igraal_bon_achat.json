@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-05T04:10:52.832365+00:00",
+  "generated_at": "2026-12-06T03:47:10.308766+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -691,15 +691,6 @@
       "category_seen": null
     },
     {
-      "name": "Billabong",
-      "slug": "billabong",
-      "rate_text": "6%",
-      "percent": 6.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
       "name": "Playstation Store",
       "slug": "playstation-store",
       "rate_text": "4%",
@@ -936,8 +927,8 @@
     {
       "name": "Zalando",
       "slug": "zalando",
-      "rate_text": "7%",
-      "percent": 7.0,
+      "rate_text": "6.5%",
+      "percent": 6.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -947,15 +938,6 @@
       "slug": "valege-lingerie",
       "rate_text": "6%",
       "percent": 6.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
-      "name": "Passage du désir",
-      "slug": "passage-du-desir",
-      "rate_text": "4%",
-      "percent": 4.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -992,33 +974,6 @@
       "slug": "gemo",
       "rate_text": "6%",
       "percent": 6.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
-      "name": "DC Shoes",
-      "slug": "dc-shoes",
-      "rate_text": "6%",
-      "percent": 6.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
-      "name": "Roxy",
-      "slug": "roxy",
-      "rate_text": "5%",
-      "percent": 5.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
-      "name": "Quiksilver",
-      "slug": "quiksilver",
-      "rate_text": "5.99%",
-      "percent": 5.99,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1098,8 +1053,8 @@
     {
       "name": "adidas",
       "slug": "adidas",
-      "rate_text": "6.46%",
-      "percent": 6.46,
+      "rate_text": "6%",
+      "percent": 6.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1215,8 +1170,8 @@
     {
       "name": "Nature et découvertes",
       "slug": "nature-et-decouvertes",
-      "rate_text": "6.5%",
-      "percent": 6.5,
+      "rate_text": "9%",
+      "percent": 9.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1287,8 +1242,8 @@
     {
       "name": "King Jouet",
       "slug": "king-jouet",
-      "rate_text": "9%",
-      "percent": 9.0,
+      "rate_text": "8%",
+      "percent": 8.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
