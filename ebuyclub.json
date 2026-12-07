@@ -1,10 +1,28 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-06",
-  "generated_at": "2026-12-06T03:45:52.105020+00:00",
+  "captured_at": "2026-12-07",
+  "generated_at": "2026-12-07T04:07:26.351437+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
+    {
+      "name": "Samsung",
+      "slug": "samsung-1288",
+      "rate_text": "Jusqu’à 5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "achats-professionnels"
+    },
+    {
+      "name": "Adidas",
+      "slug": "adidas-1356",
+      "rate_text": "4,5% rembours",
+      "percent": 4.5,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "achats-professionnels"
+    },
     {
       "name": "Hotels",
       "slug": "hotels-498",
@@ -177,15 +195,6 @@
       "category_seen": "banque-assurances"
     },
     {
-      "name": "Asambeauty",
-      "slug": "asambeauty-14087",
-      "rate_text": "Jusqu’à 6,5% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "beaute-sante"
-    },
-    {
       "name": "Ww Weight Watchers",
       "slug": "ww-weight-watchers-2462",
       "rate_text": "14€ rembours",
@@ -222,15 +231,6 @@
       "category_seen": "culture"
     },
     {
-      "name": "Getyourguide",
-      "slug": "getyourguide-15677",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "culture"
-    },
-    {
       "name": "Rebuy Achat",
       "slug": "rebuy-achat-7711",
       "rate_text": "Jusqu’à 1,2% rembours",
@@ -256,6 +256,15 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "culture"
+    },
+    {
+      "name": "Milan Jeunesse",
+      "slug": "milan-jeunesse-3246",
+      "rate_text": "Jusqu’à 6€ rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "enfant-puericulture"
     },
     {
       "name": "H M",
@@ -321,8 +330,8 @@
       "category_seen": "fleurs-cadeaux"
     },
     {
-      "name": "Showroomprive",
-      "slug": "showroomprive-1403",
+      "name": "Histoire D Or",
+      "slug": "histoire-d-or-5790",
       "rate_text": "4,5% rembours",
       "percent": 4.5,
       "type_detail_fr": "Cashback",
@@ -330,10 +339,10 @@
       "category_seen": "mode-accessoires"
     },
     {
-      "name": "Histoire D Or",
-      "slug": "histoire-d-or-5790",
-      "rate_text": "2,9% rembours",
-      "percent": 2.9,
+      "name": "Showroomprive",
+      "slug": "showroomprive-1403",
+      "rate_text": "4,5% rembours",
+      "percent": 4.5,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "mode-accessoires"
@@ -346,6 +355,15 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "mode-accessoires"
+    },
+    {
+      "name": "Ulys Particulier",
+      "slug": "ulys-particulier-5823",
+      "rate_text": "Jusqu’à 6€ rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "voyages"
     },
     {
       "name": "Lastminute",

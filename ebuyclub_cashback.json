@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-06T03:45:53.575994+00:00",
+  "generated_at": "2026-12-07T04:07:27.945497+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -427,7 +427,7 @@
     {
       "name": "AliExpress",
       "slug": "6325",
-      "rate_text": "Jusqu'à 4% remboursés",
+      "rate_text": "Jusqu'à 14% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -5897,8 +5897,8 @@
     {
       "name": "Histoire d'Or",
       "slug": "5790",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
+      "rate_text": "4,5% remboursés",
+      "percent": 4.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Bijoux, Accessoires de mode",
@@ -5987,8 +5987,8 @@
     {
       "name": "Homary",
       "slug": "16063",
-      "rate_text": "3,5% remboursés",
-      "percent": 3.5,
+      "rate_text": "2,5% remboursés",
+      "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Cuisine et Art de la table, Déco, Mobilier",
@@ -6037,8 +6037,8 @@
     {
       "name": "Honor",
       "slug": "10294",
-      "rate_text": "5% remboursés",
-      "percent": 5.0,
+      "rate_text": "1,2% remboursés",
+      "percent": 1.2,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Internet & Téléphonie",
@@ -6127,8 +6127,8 @@
     {
       "name": "Huawei",
       "slug": "12090",
-      "rate_text": "5% remboursés",
-      "percent": 5.0,
+      "rate_text": "3,5% remboursés",
+      "percent": 3.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Internet & Téléphonie, Gadgets, Informatique",
@@ -9777,7 +9777,7 @@
     {
       "name": "Myprotein",
       "slug": "4070",
-      "rate_text": "Jusqu'à 10% remboursés",
+      "rate_text": "Jusqu'à 7,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -9937,8 +9937,8 @@
     {
       "name": "Navimow",
       "slug": "18258",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
+      "rate_text": "2% remboursés",
+      "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Jardin et Extérieur, Hygiène et entretien",
@@ -11457,8 +11457,8 @@
     {
       "name": "Pro Breeze",
       "slug": "18661",
-      "rate_text": "4% remboursés",
-      "percent": 4.0,
+      "rate_text": "2% remboursés",
+      "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Electromenager, Santé et Bien-être",
@@ -11997,8 +11997,8 @@
     {
       "name": "Roborock",
       "slug": "18162",
-      "rate_text": "2% remboursés",
-      "percent": 2.0,
+      "rate_text": "Jusqu'à 5% remboursés",
+      "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Electromenager",
@@ -12737,8 +12737,8 @@
     {
       "name": "SkinCeuticals",
       "slug": "8273",
-      "rate_text": "5% remboursés",
-      "percent": 5.0,
+      "rate_text": "6,5% remboursés",
+      "percent": 6.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Santé et Bien-être",
@@ -13267,8 +13267,8 @@
     {
       "name": "Street One",
       "slug": "6972",
-      "rate_text": "4,1% remboursés",
-      "percent": 4.1,
+      "rate_text": "10% remboursés",
+      "percent": 10.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Accessoires de mode, Mode Femme, Mode Homme",
@@ -14187,7 +14187,7 @@
     {
       "name": "Ulys (Particulier)",
       "slug": "5823",
-      "rate_text": "Jusqu'à 12,50€ remboursés",
+      "rate_text": "Jusqu'à 6€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -14363,16 +14363,6 @@
       "type": "direct",
       "category_seen": "Livres, Fournitures & Mobilier, Cuisine et Art de la table, Déco, Divertissement",
       "link": "https://www.ebuyclub.com/reduction-vbs-hobby-5765"
-    },
-    {
-      "name": "VeePN",
-      "slug": "17189",
-      "rate_text": "20% remboursés",
-      "percent": 20.0,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Logiciels, Informatique, Internet & Téléphonie",
-      "link": null
     },
     {
       "name": "Vendezvotrevoiture.fr",
@@ -15187,7 +15177,7 @@
     {
       "name": "Yves Rocher",
       "slug": "263",
-      "rate_text": "Jusqu'à 8% remboursés",
+      "rate_text": "Jusqu'à 4,1% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
