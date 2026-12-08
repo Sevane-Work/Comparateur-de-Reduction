@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-07",
-  "generated_at": "2026-12-07T04:07:06.636481+00:00",
+  "captured_at": "2026-12-08",
+  "generated_at": "2026-12-08T08:04:34.142291+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -474,7 +474,7 @@
       "link": null
     },
     {
-      "name": "Nature's Finest",
+      "name": "Petit Bateau",
       "rate_text": null,
       "percent": 10.5,
       "type_detail_fr": "Réduction directe",
@@ -483,7 +483,7 @@
       "link": null
     },
     {
-      "name": "Aiper",
+      "name": "Nature's Finest",
       "rate_text": null,
       "percent": 10.5,
       "type_detail_fr": "Réduction directe",
@@ -1149,15 +1149,6 @@
       "link": null
     },
     {
-      "name": "Ubigi",
-      "rate_text": null,
-      "percent": 7.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Autodoc",
       "rate_text": null,
       "percent": 7.0,
@@ -1384,15 +1375,6 @@
     },
     {
       "name": "Trainline",
-      "rate_text": null,
-      "percent": 7.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Govee",
       "rate_text": null,
       "percent": 7.0,
       "type_detail_fr": "Réduction directe",
@@ -2670,15 +2652,6 @@
       "link": null
     },
     {
-      "name": "Daniel Wellington",
-      "rate_text": null,
-      "percent": 5.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "IZAC",
       "rate_text": null,
       "percent": 5.6,
@@ -3841,15 +3814,6 @@
       "link": null
     },
     {
-      "name": "Antalis",
-      "rate_text": null,
-      "percent": 4.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "La Redoute",
       "rate_text": null,
       "percent": 4.6,
@@ -4066,15 +4030,6 @@
       "link": null
     },
     {
-      "name": "Peugeot Saveurs",
-      "rate_text": null,
-      "percent": 4.2,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "XLMoto",
       "rate_text": null,
       "percent": 4.2,
@@ -4130,15 +4085,6 @@
     },
     {
       "name": "Click&Boat",
-      "rate_text": null,
-      "percent": 4.2,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Guzzini",
       "rate_text": null,
       "percent": 4.2,
       "type_detail_fr": "Réduction directe",
@@ -4454,15 +4400,6 @@
     },
     {
       "name": "Aloa Vacances",
-      "rate_text": null,
-      "percent": 4.2,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Afnor Editions",
       "rate_text": null,
       "percent": 4.2,
       "type_detail_fr": "Réduction directe",
@@ -4993,7 +4930,7 @@
       "link": null
     },
     {
-      "name": "Petit Bateau",
+      "name": "Pierre & Vacances",
       "rate_text": null,
       "percent": 3.5,
       "type_detail_fr": "Réduction directe",
@@ -5066,15 +5003,6 @@
     },
     {
       "name": "ParfumsMoinsChers.com",
-      "rate_text": null,
-      "percent": 3.5,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Plaud",
       "rate_text": null,
       "percent": 3.5,
       "type_detail_fr": "Réduction directe",
@@ -5165,15 +5093,6 @@
     },
     {
       "name": "Regatta",
-      "rate_text": null,
-      "percent": 3.5,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Anker",
       "rate_text": null,
       "percent": 3.5,
       "type_detail_fr": "Réduction directe",
@@ -5345,15 +5264,6 @@
     },
     {
       "name": "Eram",
-      "rate_text": null,
-      "percent": 3.5,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Maison Berger Paris",
       "rate_text": null,
       "percent": 3.5,
       "type_detail_fr": "Réduction directe",
@@ -5902,15 +5812,6 @@
       "link": null
     },
     {
-      "name": "Certideal",
-      "rate_text": null,
-      "percent": 2.8,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Foot Locker",
       "rate_text": null,
       "percent": 2.8,
@@ -5921,15 +5822,6 @@
     },
     {
       "name": "Wilson",
-      "rate_text": null,
-      "percent": 2.8,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Smartbox",
       "rate_text": null,
       "percent": 2.8,
       "type_detail_fr": "Réduction directe",
@@ -6002,6 +5894,15 @@
     },
     {
       "name": "Bahia Principe",
+      "rate_text": null,
+      "percent": 2.8,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Kare Belgique",
       "rate_text": null,
       "percent": 2.8,
       "type_detail_fr": "Réduction directe",
@@ -6780,15 +6681,6 @@
       "percent": 1.4,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Senetic",
-      "rate_text": null,
-      "percent": 1.2,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
       "cumulative_with": null,
       "link": null
     },

@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-07T04:07:27.945497+00:00",
+  "generated_at": "2026-12-08T08:04:56.637313+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -213,6 +213,16 @@
       "type": "direct",
       "category_seen": "Charme, Lingerie",
       "link": "https://www.ebuyclub.com/reduction-adam-et-eve-295"
+    },
+    {
+      "name": "adidas",
+      "slug": "1356",
+      "rate_text": "4,5% remboursés",
+      "percent": 4.5,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Mode Femme, Chaussures, Mode Homme, Mode Enfant, Articles de sport",
+      "link": "https://www.ebuyclub.com/reduction-adidas-1356"
     },
     {
       "name": "Adidas Belgique",
@@ -737,8 +747,8 @@
     {
       "name": "Armani beauty",
       "slug": "12295",
-      "rate_text": "6,5% remboursés",
-      "percent": 6.5,
+      "rate_text": "4,5% remboursés",
+      "percent": 4.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Coffrets Cadeaux, Cosmétiques, Parfums, Santé et Bien-être",
@@ -753,16 +763,6 @@
       "type": "direct",
       "category_seen": "Mode Enfant, Mode Homme, Mode Femme, Mode Bébé",
       "link": "https://www.ebuyclub.com/reduction-armor-lux-2982"
-    },
-    {
-      "name": "asambeauty",
-      "slug": "14087",
-      "rate_text": "Jusqu'à 6,5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
-      "link": "https://www.ebuyclub.com/reduction-asambeauty-14087"
     },
     {
       "name": "asgoodasnew",
@@ -1327,7 +1327,7 @@
     {
       "name": "Besson Chaussures",
       "slug": "13550",
-      "rate_text": "Jusqu'à 2,5% remboursés",
+      "rate_text": "Jusqu'à 4% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -1683,16 +1683,6 @@
       "type": "direct",
       "category_seen": "Santé et Bien-être, Divertissement, Hotels, Epicerie & Restaurants",
       "link": "https://www.ebuyclub.com/reduction-bongo-belgique-13275"
-    },
-    {
-      "name": "Bonne Maman",
-      "slug": "16913",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Confiseries & Chocolats",
-      "link": "https://www.ebuyclub.com/reduction-bonne-maman-16913"
     },
     {
       "name": "Bonobo",
@@ -2587,7 +2577,7 @@
     {
       "name": "Cheerz",
       "slug": "8184",
-      "rate_text": "Jusqu'à 7,5% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -3285,16 +3275,6 @@
       "link": "https://www.ebuyclub.com/reduction-daniel-gerard-17693"
     },
     {
-      "name": "Daniel Wellington",
-      "slug": "6581",
-      "rate_text": "5% remboursés",
-      "percent": 5.0,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Bijoux, Accessoires de mode, Luxe",
-      "link": "https://www.ebuyclub.com/reduction-daniel-wellington-6581"
-    },
-    {
       "name": "Danubius Hotels",
       "slug": "10431",
       "rate_text": "2,5% remboursés",
@@ -3647,7 +3627,7 @@
     {
       "name": "Disneyland Paris",
       "slug": "4387",
-      "rate_text": "Jusqu'à 30€ remboursés",
+      "rate_text": "Jusqu'à 19€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -3837,8 +3817,8 @@
     {
       "name": "Dyson",
       "slug": "10071",
-      "rate_text": "Jusqu'à 2% remboursés",
-      "percent": null,
+      "rate_text": "0,2% remboursés",
+      "percent": 0.2,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Hygiène et entretien, Santé et Bien-être, Electromenager",
@@ -4817,7 +4797,7 @@
     {
       "name": "Fnac",
       "slug": "58",
-      "rate_text": "Jusqu'à 4,1% remboursés",
+      "rate_text": "Jusqu'à 10% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4897,7 +4877,7 @@
     {
       "name": "Fortuneo",
       "slug": "4842",
-      "rate_text": "Jusqu'à 168€ remboursés",
+      "rate_text": "Jusqu'à 108€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4977,7 +4957,7 @@
     {
       "name": "Free - Forfaits Mobile",
       "slug": "17260",
-      "rate_text": "Jusqu'à 15€ remboursés",
+      "rate_text": "Jusqu'à 17€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4987,7 +4967,7 @@
     {
       "name": "Free - Internet",
       "slug": "17259",
-      "rate_text": "Jusqu'à 40€ remboursés",
+      "rate_text": "Jusqu'à 42€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -6835,16 +6815,6 @@
       "link": null
     },
     {
-      "name": "Japhy",
-      "slug": "13965",
-      "rate_text": "4€ remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Animaux",
-      "link": "https://www.ebuyclub.com/reduction-japhy-13965"
-    },
-    {
       "name": "Jardin Affaires",
       "slug": "14156",
       "rate_text": "3,3% remboursés",
@@ -7525,16 +7495,6 @@
       "link": "https://www.ebuyclub.com/reduction-la-fiancee-19382"
     },
     {
-      "name": "La Grande Récré",
-      "slug": "6712",
-      "rate_text": "2% remboursés",
-      "percent": 2.0,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Jouets, Coffrets Cadeaux, Déco",
-      "link": "https://www.ebuyclub.com/reduction-la-grande-recre-6712"
-    },
-    {
       "name": "La Kube Box",
       "slug": "13242",
       "rate_text": "2,5% remboursés",
@@ -7993,16 +7953,6 @@
       "type": "direct",
       "category_seen": "Vins & Alcool",
       "link": "https://www.ebuyclub.com/reduction-les-caves-8708"
-    },
-    {
-      "name": "Les cotons de Romane",
-      "slug": "19192",
-      "rate_text": "4,1% remboursés",
-      "percent": 4.1,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Cosmétiques, Hygiène et entretien",
-      "link": "https://www.ebuyclub.com/reduction-les-cotons-de-romane-19192"
     },
     {
       "name": "Les Lumières du Temps",
@@ -9057,7 +9007,7 @@
     {
       "name": "Michael Kors",
       "slug": "8735",
-      "rate_text": "Jusqu'à 1,5% remboursés",
+      "rate_text": "Jusqu'à 4% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -9093,6 +9043,16 @@
       "type": "direct",
       "category_seen": "Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-miin-korean-cosmetics-13389"
+    },
+    {
+      "name": "Milan Jeunesse",
+      "slug": "3246",
+      "rate_text": "Jusqu'à 6€ remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Puériculture, Magazine & Presse",
+      "link": "https://www.ebuyclub.com/reduction-milan-jeunesse-3246"
     },
     {
       "name": "Mileade",
@@ -9347,7 +9307,7 @@
     {
       "name": "Monabanq",
       "slug": "1020",
-      "rate_text": "60€ remboursés",
+      "rate_text": "80€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -10465,16 +10425,6 @@
       "link": "https://www.ebuyclub.com/reduction-optical-center-1376"
     },
     {
-      "name": "Oral-B",
-      "slug": "13615",
-      "rate_text": "Jusqu'à 6,5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Santé et Bien-être",
-      "link": null
-    },
-    {
       "name": "Orange",
       "slug": "8370",
       "rate_text": "Jusqu'à 48€ remboursés",
@@ -10707,8 +10657,8 @@
     {
       "name": "Pandora",
       "slug": "6715",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
+      "rate_text": "10% remboursés",
+      "percent": 10.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Luxe, Bijoux",
@@ -11117,8 +11067,8 @@
     {
       "name": "Place des tendances",
       "slug": "2655",
-      "rate_text": "3% remboursés",
-      "percent": 3.0,
+      "rate_text": "Jusqu'à 4,5% remboursés",
+      "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Accessoires de mode, Parfums, Cosmétiques, Mode Femme, Mode Enfant, Mode Homme",
@@ -11147,8 +11097,8 @@
     {
       "name": "Plaud",
       "slug": "18512",
-      "rate_text": "2,5% remboursés",
-      "percent": 2.5,
+      "rate_text": "4,5% remboursés",
+      "percent": 4.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Logiciels",
@@ -12213,6 +12163,16 @@
       "type": "direct",
       "category_seen": "Livres",
       "link": null
+    },
+    {
+      "name": "Samsung",
+      "slug": "1288",
+      "rate_text": "Jusqu'à 13% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Electromenager, Son Vidéo & Photo, Internet & Téléphonie",
+      "link": "https://www.ebuyclub.com/reduction-samsung-1288"
     },
     {
       "name": "Samsung Pro",
@@ -13875,16 +13835,6 @@
       "link": "https://www.ebuyclub.com/reduction-trainline-7358"
     },
     {
-      "name": "Transavia Holidays",
-      "slug": "18567",
-      "rate_text": "2,5% remboursés",
-      "percent": 2.5,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Voyagistes",
-      "link": "https://www.ebuyclub.com/reduction-transavia-holidays-18567"
-    },
-    {
       "name": "Treatwell",
       "slug": "5496",
       "rate_text": "Jusqu'à 2% remboursés",
@@ -14183,16 +14133,6 @@
       "type": "direct",
       "category_seen": "Assurances",
       "link": null
-    },
-    {
-      "name": "Ulys (Particulier)",
-      "slug": "5823",
-      "rate_text": "Jusqu'à 6€ remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Transports",
-      "link": "https://www.ebuyclub.com/reduction-ulys-particulier-5823"
     },
     {
       "name": "Un Amour de Tapis",
@@ -14983,6 +14923,16 @@
       "type": "direct",
       "category_seen": "Mode Femme, Mode Homme, Accessoires de mode",
       "link": null
+    },
+    {
+      "name": "WW (Weight Watchers)",
+      "slug": "2462",
+      "rate_text": "10,50€ remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Santé et Bien-être, Régime et Minceur, Fitness et nutrition",
+      "link": "https://www.ebuyclub.com/reduction-ww-weight-watchers-2462"
     },
     {
       "name": "Wyylde",

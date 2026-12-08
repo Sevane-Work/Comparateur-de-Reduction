@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-07T04:08:23.954142+00:00",
+  "generated_at": "2026-12-08T08:06:08.377180+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -251,8 +251,8 @@
     {
       "name": "Superprof",
       "slug": "superprof",
-      "rate_text": "1.99%",
-      "percent": 1.99,
+      "rate_text": "2%",
+      "percent": 2.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -368,8 +368,8 @@
     {
       "name": "NOELIE",
       "slug": "noelie",
-      "rate_text": "8.99%",
-      "percent": 8.99,
+      "rate_text": "9%",
+      "percent": 9.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -981,8 +981,8 @@
     {
       "name": "Gémo",
       "slug": "gemo",
-      "rate_text": "7.5%",
-      "percent": 7.5,
+      "rate_text": "6%",
+      "percent": 6.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1026,8 +1026,8 @@
     {
       "name": "Eram",
       "slug": "eram",
-      "rate_text": "6.59%",
-      "percent": 6.59,
+      "rate_text": "6.6%",
+      "percent": 6.6,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1125,8 +1125,8 @@
     {
       "name": "Sarenza.com",
       "slug": "sarenza-com",
-      "rate_text": "5.62%",
-      "percent": 5.62,
+      "rate_text": "5.5%",
+      "percent": 5.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1258,6 +1258,15 @@
       "category_seen": null
     },
     {
+      "name": "Kiabi",
+      "slug": "kiabi",
+      "rate_text": "4.5%",
+      "percent": 4.5,
+      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
+      "type": "carte_cadeau",
+      "category_seen": null
+    },
+    {
       "name": "Interflora",
       "slug": "interflora",
       "rate_text": "7.5%",
@@ -1323,8 +1332,8 @@
     {
       "name": "Conforama",
       "slug": "conforama",
-      "rate_text": "4.49%",
-      "percent": 4.49,
+      "rate_text": "4.5%",
+      "percent": 4.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
