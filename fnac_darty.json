@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-08",
-  "generated_at": "2026-12-08T08:04:34.142291+00:00",
+  "captured_at": "2026-12-09",
+  "generated_at": "2026-12-09T07:32:51.523814+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -276,15 +276,6 @@
       "link": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.vvf-villages.org%2Fce%2Flogin%3Ffrom%3D%252F%253Fcode_corporate%253D00003230%2526utm_source%253D00003230%2526utm_medium%253Dlienautologhp%2526utm_campaign%253D202505MAJPartenaires&data=05%7C02%7Clviennot%40vvfvillages.fr%7C8c54f3929ebc4d37cc6d08de72ed2cae%7C2bfbb19abf744eada44f20a354527b24%7C0%7C0%7C639074560145099843%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xzuXDGooNAsIdNk%2BnsQ8nAGfCuijwvlyOanCGTWCIf0%3D&reserved=0"
     },
     {
-      "name": "Azureva",
-      "rate_text": null,
-      "percent": 25.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": "https://passparte.azureva-vacances.com/fr/"
-    },
-    {
       "name": "Amen",
       "rate_text": null,
       "percent": 21.0,
@@ -555,15 +546,6 @@
       "link": null
     },
     {
-      "name": "Biocalma",
-      "rate_text": null,
-      "percent": 10.5,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "IKKS",
       "rate_text": null,
       "percent": 10.5,
@@ -646,24 +628,6 @@
     },
     {
       "name": "Slam Jam",
-      "rate_text": null,
-      "percent": 9.8,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "espaceplaisir",
-      "rate_text": null,
-      "percent": 9.8,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "SexyAvenue",
       "rate_text": null,
       "percent": 9.8,
       "type_detail_fr": "Réduction directe",
@@ -1021,6 +985,15 @@
       "type": "carte_cadeau",
       "cumulative_with": null,
       "link": null
+    },
+    {
+      "name": "Azureva",
+      "rate_text": null,
+      "percent": 8.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": "https://passparte.azureva-vacances.com/fr/"
     },
     {
       "name": "Marionnaud",
@@ -2337,15 +2310,6 @@
       "link": null
     },
     {
-      "name": "ZooParc de Beauval",
-      "rate_text": null,
-      "percent": 5.6,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Ruckfield",
       "rate_text": null,
       "percent": 5.6,
@@ -3003,15 +2967,6 @@
       "link": null
     },
     {
-      "name": "Percko",
-      "rate_text": null,
-      "percent": 5.3,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Ulygo",
       "rate_text": null,
       "percent": 5.3,
@@ -3206,15 +3161,6 @@
       "percent": 5.0,
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Ma literie naturelle",
-      "rate_text": null,
-      "percent": 4.9,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
       "cumulative_with": null,
       "link": null
     },
@@ -4597,15 +4543,6 @@
       "link": null
     },
     {
-      "name": "Cleva",
-      "rate_text": null,
-      "percent": 4.2,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Tylko",
       "rate_text": null,
       "percent": 4.2,
@@ -4814,15 +4751,6 @@
     },
     {
       "name": "1001hobbies",
-      "rate_text": null,
-      "percent": 4.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Morphea",
       "rate_text": null,
       "percent": 4.0,
       "type_detail_fr": "Réduction directe",
@@ -5093,15 +5021,6 @@
     },
     {
       "name": "Regatta",
-      "rate_text": null,
-      "percent": 3.5,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Bett1",
       "rate_text": null,
       "percent": 3.5,
       "type_detail_fr": "Réduction directe",
@@ -5743,6 +5662,15 @@
       "name": "Carplug",
       "rate_text": null,
       "percent": 3.2,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Percko",
+      "rate_text": null,
+      "percent": 3.1,
       "type_detail_fr": "Réduction directe",
       "type": "direct",
       "cumulative_with": null,
