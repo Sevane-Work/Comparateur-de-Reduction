@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-09T07:34:23.781085+00:00",
+  "generated_at": "2026-12-10T11:13:31.078585+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -537,15 +537,6 @@
       "category_seen": null
     },
     {
-      "name": "Primark",
-      "slug": "primark",
-      "rate_text": "5%",
-      "percent": 5.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
       "name": "Intermarché",
       "slug": "intermarche",
       "rate_text": "3%",
@@ -970,24 +961,6 @@
       "category_seen": null
     },
     {
-      "name": "ASOS",
-      "slug": "asos",
-      "rate_text": "6%",
-      "percent": 6.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
-      "name": "Gifi",
-      "slug": "gifi",
-      "rate_text": "3%",
-      "percent": 3.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
       "name": "Showroomprivé",
       "slug": "showroomprive",
       "rate_text": "2.5%",
@@ -1132,15 +1105,6 @@
       "category_seen": null
     },
     {
-      "name": "Wonderbox",
-      "slug": "wonderbox",
-      "rate_text": "9%",
-      "percent": 9.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
       "name": "Vertbaudet",
       "slug": "vertbaudet",
       "rate_text": "5.5%",
@@ -1260,8 +1224,8 @@
     {
       "name": "Marionnaud",
       "slug": "marionnaud",
-      "rate_text": "6%",
-      "percent": 6.0,
+      "rate_text": "7.5%",
+      "percent": 7.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
