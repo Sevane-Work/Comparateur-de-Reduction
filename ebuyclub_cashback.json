@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-12T12:14:33.492447+00:00",
+  "generated_at": "2026-12-13T09:56:22.356615+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -1245,16 +1245,6 @@
       "link": "https://www.ebuyclub.com/reduction-beauty-coiffure-8759"
     },
     {
-      "name": "Beauty Success",
-      "slug": "5316",
-      "rate_text": "Jusqu'à 4,1% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Parfums",
-      "link": "https://www.ebuyclub.com/reduction-beauty-success-5316"
-    },
-    {
       "name": "Belle au Naturel",
       "slug": "10648",
       "rate_text": "7,5% remboursés",
@@ -1727,7 +1717,7 @@
     {
       "name": "boohoo",
       "slug": "6778",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 10% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4057,7 +4047,7 @@
     {
       "name": "Electrolux",
       "slug": "16361",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 10% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4177,7 +4167,7 @@
     {
       "name": "Emma",
       "slug": "9314",
-      "rate_text": "Jusqu'à 3,5% remboursés",
+      "rate_text": "Jusqu'à 7,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4917,7 +4907,7 @@
     {
       "name": "Fortuneo",
       "slug": "4842",
-      "rate_text": "Jusqu'à 108€ remboursés",
+      "rate_text": "Jusqu'à 168€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4997,7 +4987,7 @@
     {
       "name": "Free - Forfaits Mobile",
       "slug": "17260",
-      "rate_text": "Jusqu'à 15€ remboursés",
+      "rate_text": "Jusqu'à 17€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -5497,7 +5487,7 @@
     {
       "name": "Groupon",
       "slug": "2640",
-      "rate_text": "Jusqu'à 3,5% remboursés",
+      "rate_text": "Jusqu'à 7% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -6887,7 +6877,7 @@
     {
       "name": "JD Sports",
       "slug": "8887",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 4% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -7917,7 +7907,7 @@
     {
       "name": "Lenstore",
       "slug": "11341",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 2,9% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -8763,16 +8753,6 @@
       "type": "direct",
       "category_seen": "Parfums, Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-marionnaud-522"
-    },
-    {
-      "name": "Marks & Spencer",
-      "slug": "4571",
-      "rate_text": "2% remboursés",
-      "percent": 2.0,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Déco, Mode Enfant, Lingerie, Mode Homme, Mode Femme, Chaussures, Mode Bébé, Linge de Maison",
-      "link": "https://www.ebuyclub.com/reduction-marks-spencer-4571"
     },
     {
       "name": "Marriott",
@@ -10083,16 +10063,6 @@
       "type": "direct",
       "category_seen": "Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-nixon-19358"
-    },
-    {
-      "name": "Nocibé",
-      "slug": "925",
-      "rate_text": "Jusqu'à 10% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Parfums, Cosmétiques",
-      "link": "https://www.ebuyclub.com/reduction-nocibe-925"
     },
     {
       "name": "NoFlyStore",
@@ -12747,8 +12717,8 @@
     {
       "name": "Smartbox",
       "slug": "1044",
-      "rate_text": "5% remboursés",
-      "percent": 5.0,
+      "rate_text": "10% remboursés",
+      "percent": 10.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Hotels, Coffrets Cadeaux, Divertissement",
@@ -14073,6 +14043,16 @@
       "type": "direct",
       "category_seen": "Son Vidéo & Photo",
       "link": null
+    },
+    {
+      "name": "Ultra Premium Direct",
+      "slug": "6648",
+      "rate_text": "Jusqu'à 9% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Animaux",
+      "link": "https://www.ebuyclub.com/reduction-ultra-premium-direct-6648"
     },
     {
       "name": "Ultra Premium Direct Belgique",

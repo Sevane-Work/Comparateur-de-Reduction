@@ -1,8 +1,8 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-12",
-  "generated_at": "2026-12-12T12:14:31.695759+00:00",
+  "captured_at": "2026-12-13",
+  "generated_at": "2026-12-13T09:56:21.359712+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
@@ -18,15 +18,6 @@
       "name": "Xiaomi",
       "slug": "xiaomi-12940",
       "rate_text": "Jusqu’à 2,5% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "achats-professionnels"
-    },
-    {
-      "name": "Ultra Premium Direct",
-      "slug": "ultra-premium-direct-6648",
-      "rate_text": "Jusqu’à 9% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -220,6 +211,15 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "beaute-sante"
+    },
+    {
+      "name": "Jemabonne",
+      "slug": "jemabonne-5479",
+      "rate_text": "11,5% rembours",
+      "percent": 11.5,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "culture"
     },
     {
       "name": "Ticketmaster",
