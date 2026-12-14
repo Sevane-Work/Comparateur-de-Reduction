@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-13T09:57:17.031802+00:00",
+  "generated_at": "2026-12-14T10:37:06.609749+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -17,8 +17,8 @@
     {
       "name": "Niche Beauty",
       "slug": "niche-beauty",
-      "rate_text": "5.5%",
-      "percent": 5.5,
+      "rate_text": "5.63%",
+      "percent": 5.63,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -395,8 +395,8 @@
     {
       "name": "Karcher",
       "slug": "karcher",
-      "rate_text": "4.99%",
-      "percent": 4.99,
+      "rate_text": "5.12%",
+      "percent": 5.12,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -404,8 +404,8 @@
     {
       "name": "Nextory",
       "slug": "nextory",
-      "rate_text": "4%",
-      "percent": 4.0,
+      "rate_text": "4.1%",
+      "percent": 4.1,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -485,8 +485,8 @@
     {
       "name": "Ulysse Travel",
       "slug": "ulysse-travel",
-      "rate_text": "1.99%",
-      "percent": 1.99,
+      "rate_text": "2.04%",
+      "percent": 2.04,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -512,8 +512,8 @@
     {
       "name": "Grand optical",
       "slug": "grand-optical",
-      "rate_text": "6%",
-      "percent": 6.0,
+      "rate_text": "6.14%",
+      "percent": 6.14,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -611,8 +611,8 @@
     {
       "name": "Redcare Pharmacie",
       "slug": "redcare-pharmacie",
-      "rate_text": "1.95%",
-      "percent": 1.95,
+      "rate_text": "2%",
+      "percent": 2.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -684,8 +684,8 @@
     {
       "name": "Rakuten TV",
       "slug": "rakuten-tv",
-      "rate_text": "6%",
-      "percent": 6.0,
+      "rate_text": "6.15%",
+      "percent": 6.15,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -738,8 +738,8 @@
     {
       "name": "H&M",
       "slug": "h-m",
-      "rate_text": "4%",
-      "percent": 4.0,
+      "rate_text": "4.09%",
+      "percent": 4.09,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -801,8 +801,8 @@
     {
       "name": "Blissim",
       "slug": "blissim",
-      "rate_text": "7%",
-      "percent": 7.0,
+      "rate_text": "7.17%",
+      "percent": 7.17,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -819,8 +819,8 @@
     {
       "name": "Ma Carte Cadeau",
       "slug": "ma-carte-cadeau",
-      "rate_text": "2%",
-      "percent": 2.0,
+      "rate_text": "2.05%",
+      "percent": 2.05,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -873,8 +873,8 @@
     {
       "name": "MMV",
       "slug": "mmv",
-      "rate_text": "4%",
-      "percent": 4.0,
+      "rate_text": "4.1%",
+      "percent": 4.1,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -891,8 +891,8 @@
     {
       "name": "Mango",
       "slug": "mango",
-      "rate_text": "5%",
-      "percent": 5.0,
+      "rate_text": "5.12%",
+      "percent": 5.12,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -927,8 +927,8 @@
     {
       "name": "Camping and co",
       "slug": "camping-and-co",
-      "rate_text": "4.39%",
-      "percent": 4.39,
+      "rate_text": "4.5%",
+      "percent": 4.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -972,8 +972,8 @@
     {
       "name": "Qobuz",
       "slug": "qobuz",
-      "rate_text": "4%",
-      "percent": 4.0,
+      "rate_text": "4.09%",
+      "percent": 4.09,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1035,8 +1035,8 @@
     {
       "name": "Natalys",
       "slug": "natalys",
-      "rate_text": "4%",
-      "percent": 4.0,
+      "rate_text": "4.1%",
+      "percent": 4.1,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1152,8 +1152,8 @@
     {
       "name": "Promod",
       "slug": "promod",
-      "rate_text": "6%",
-      "percent": 6.0,
+      "rate_text": "7.5%",
+      "percent": 7.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1179,8 +1179,8 @@
     {
       "name": "Orchestra",
       "slug": "orchestra",
-      "rate_text": "3%",
-      "percent": 3.0,
+      "rate_text": "3.07%",
+      "percent": 3.07,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1260,8 +1260,8 @@
     {
       "name": "La Redoute",
       "slug": "la-redoute",
-      "rate_text": "3.5%",
-      "percent": 3.5,
+      "rate_text": "3.59%",
+      "percent": 3.59,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1323,8 +1323,8 @@
     {
       "name": "Etam",
       "slug": "etam",
-      "rate_text": "5%",
-      "percent": 5.0,
+      "rate_text": "5.12%",
+      "percent": 5.12,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1422,8 +1422,8 @@
     {
       "name": "Best Western",
       "slug": "best-western",
-      "rate_text": "4%",
-      "percent": 4.0,
+      "rate_text": "4.1%",
+      "percent": 4.1,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1440,8 +1440,8 @@
     {
       "name": "Amazon",
       "slug": "amazon",
-      "rate_text": "1%",
-      "percent": 1.0,
+      "rate_text": "1.02%",
+      "percent": 1.02,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null

@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-13",
-  "generated_at": "2026-12-13T09:56:06.577155+00:00",
+  "captured_at": "2026-12-14",
+  "generated_at": "2026-12-14T10:35:26.470519+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -1060,15 +1060,6 @@
     },
     {
       "name": "Truffaut",
-      "rate_text": null,
-      "percent": 7.7,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "Eram",
       "rate_text": null,
       "percent": 7.7,
       "type_detail_fr": "Carte cadeau",
@@ -2901,6 +2892,15 @@
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Eram",
+      "rate_text": null,
+      "percent": 5.6,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": "direct",
       "link": null
     },
     {
