@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-15T16:36:29.072980+00:00",
+  "generated_at": "2026-12-16T10:09:13.568293+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -519,6 +519,15 @@
       "category_seen": null
     },
     {
+      "name": "Faguo",
+      "slug": "faguo",
+      "rate_text": "6%",
+      "percent": 6.0,
+      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
+      "type": "carte_cadeau",
+      "category_seen": null
+    },
+    {
       "name": "Intermarché",
       "slug": "intermarche",
       "rate_text": "3%",
@@ -810,8 +819,8 @@
     {
       "name": "Rougier & Plé",
       "slug": "rougier-ple",
-      "rate_text": "5.99%",
-      "percent": 5.99,
+      "rate_text": "6%",
+      "percent": 6.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -938,6 +947,15 @@
       "slug": "passage-du-desir",
       "rate_text": "4%",
       "percent": 4.0,
+      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
+      "type": "carte_cadeau",
+      "category_seen": null
+    },
+    {
+      "name": "Gifi",
+      "slug": "gifi",
+      "rate_text": "3%",
+      "percent": 3.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1080,8 +1098,8 @@
     {
       "name": "Yves Rocher",
       "slug": "yves-rocher",
-      "rate_text": "7%",
-      "percent": 7.0,
+      "rate_text": "6%",
+      "percent": 6.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1089,8 +1107,8 @@
     {
       "name": "Vertbaudet",
       "slug": "vertbaudet",
-      "rate_text": "5.5%",
-      "percent": 5.5,
+      "rate_text": "6%",
+      "percent": 6.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1305,8 +1323,8 @@
     {
       "name": "Dr Pierre Ricaud",
       "slug": "dr-pierre-ricaud",
-      "rate_text": "9.49%",
-      "percent": 9.49,
+      "rate_text": "9.5%",
+      "percent": 9.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1386,8 +1404,8 @@
     {
       "name": "Camif",
       "slug": "camif",
-      "rate_text": "4.99%",
-      "percent": 4.99,
+      "rate_text": "5%",
+      "percent": 5.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null

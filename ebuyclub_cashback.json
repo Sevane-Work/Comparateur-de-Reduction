@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-15T16:34:49.436302+00:00",
+  "generated_at": "2026-12-16T10:08:21.520151+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -115,6 +115,16 @@
       "link": "https://www.ebuyclub.com/reduction-4s-esim-18736"
     },
     {
+      "name": "A2Presse",
+      "slug": "3351",
+      "rate_text": "8,8% remboursés",
+      "percent": 8.8,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Magazine & Presse",
+      "link": "https://www.ebuyclub.com/reduction-a2presse-3351"
+    },
+    {
       "name": "AB Croisière",
       "slug": "1419",
       "rate_text": "2,5% remboursés",
@@ -217,8 +227,8 @@
     {
       "name": "adidas",
       "slug": "1356",
-      "rate_text": "10% remboursés",
-      "percent": 10.0,
+      "rate_text": "4,5% remboursés",
+      "percent": 4.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Mode Femme, Chaussures, Mode Homme, Mode Enfant, Articles de sport",
@@ -2577,7 +2587,7 @@
     {
       "name": "Cheerz",
       "slug": "8184",
-      "rate_text": "Jusqu'à 6,6% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -3185,16 +3195,6 @@
       "link": "https://www.ebuyclub.com/reduction-cut-by-fred-19353"
     },
     {
-      "name": "CyberGhost VPN",
-      "slug": "10709",
-      "rate_text": "80% remboursés",
-      "percent": 80.0,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Internet & Téléphonie, Logiciels",
-      "link": "https://www.ebuyclub.com/reduction-cyberghost-vpn-10709"
-    },
-    {
       "name": "Cybertek",
       "slug": "19009",
       "rate_text": "Jusqu'à 1,2% remboursés",
@@ -3533,6 +3533,16 @@
       "type": "direct",
       "category_seen": "Régime et Minceur",
       "link": null
+    },
+    {
+      "name": "Digit Photo",
+      "slug": "617",
+      "rate_text": "2% remboursés",
+      "percent": 2.0,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Développement Photo, Son Vidéo & Photo",
+      "link": "https://www.ebuyclub.com/reduction-digit-photo-617"
     },
     {
       "name": "Digixo",
@@ -4995,16 +5005,6 @@
       "link": "https://www.ebuyclub.com/reduction-french-bee-16212"
     },
     {
-      "name": "Fulli",
-      "slug": "17589",
-      "rate_text": "Jusqu'à 8€ remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Transports",
-      "link": "https://www.ebuyclub.com/reduction-fulli-17589"
-    },
-    {
       "name": "Futuroscope",
       "slug": "13179",
       "rate_text": "Jusqu'à 5€ remboursés",
@@ -5707,7 +5707,7 @@
     {
       "name": "HelloFresh",
       "slug": "10365",
-      "rate_text": "Jusqu'à 12€ remboursés",
+      "rate_text": "Jusqu'à 20€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -6875,6 +6875,16 @@
       "link": "https://www.ebuyclub.com/reduction-jd-sports-belgique-10344"
     },
     {
+      "name": "Jemabonne.fr",
+      "slug": "5479",
+      "rate_text": "11,5% remboursés",
+      "percent": 11.5,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Magazine & Presse",
+      "link": "https://www.ebuyclub.com/reduction-jemabonne-5479"
+    },
+    {
       "name": "Jeulia",
       "slug": "8775",
       "rate_text": "2,5% remboursés",
@@ -7527,8 +7537,8 @@
     {
       "name": "La Redoute",
       "slug": "298",
-      "rate_text": "4% remboursés",
-      "percent": 4.0,
+      "rate_text": "2% remboursés",
+      "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Grande Taille, Jeux Vidéo & Console, Déco, Mobilier, Accessoires de mode, Cuisine et Art de la table, Articles de sport, Lingerie, Mode Enfant, Mode Homme, Mode Femme, Son Vidéo & Photo, Chaussures, Jouets, Fournitures & Mobilier, Jardin et Extérieur, Linge de Maison, Electromenager, Gadgets, Futures Mamans, Mode Bébé, Puériculture",
@@ -7657,7 +7667,7 @@
     {
       "name": "lastminute.com",
       "slug": "205",
-      "rate_text": "Jusqu'à 5,50€ remboursés",
+      "rate_text": "Jusqu'à 7€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -8567,7 +8577,7 @@
     {
       "name": "Maisons du Monde",
       "slug": "5141",
-      "rate_text": "Jusqu'à 4% remboursés",
+      "rate_text": "Jusqu'à 2,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -8597,8 +8607,8 @@
     {
       "name": "Make Up For Ever",
       "slug": "14472",
-      "rate_text": "5% remboursés",
-      "percent": 5.0,
+      "rate_text": "3,3% remboursés",
+      "percent": 3.3,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Cosmétiques",
@@ -9333,16 +9343,6 @@
       "type": "direct",
       "category_seen": "Supermarché",
       "link": "https://www.ebuyclub.com/reduction-monbento-4945"
-    },
-    {
-      "name": "Mondial Tissus",
-      "slug": "7410",
-      "rate_text": "2,5% remboursés",
-      "percent": 2.5,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Linge de Maison",
-      "link": "https://www.ebuyclub.com/reduction-mondial-tissus-7410"
     },
     {
       "name": "Mondoffice",
@@ -10757,7 +10757,7 @@
     {
       "name": "Percko",
       "slug": "9064",
-      "rate_text": "Jusqu'à 4% remboursés",
+      "rate_text": "Jusqu'à 2% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -12107,7 +12107,7 @@
     {
       "name": "Samsung",
       "slug": "1288",
-      "rate_text": "Jusqu'à 1% remboursés",
+      "rate_text": "Jusqu'à 6% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -12707,8 +12707,8 @@
     {
       "name": "Smartbox",
       "slug": "1044",
-      "rate_text": "4,1% remboursés",
-      "percent": 4.1,
+      "rate_text": "5% remboursés",
+      "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Hotels, Coffrets Cadeaux, Divertissement",
@@ -15217,8 +15217,8 @@
     {
       "name": "ZWILLING",
       "slug": "9010",
-      "rate_text": "6% remboursés",
-      "percent": 6.0,
+      "rate_text": "3,3% remboursés",
+      "percent": 3.3,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Cuisine et Art de la table",

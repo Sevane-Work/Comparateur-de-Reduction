@@ -1,14 +1,14 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-15",
-  "generated_at": "2026-12-15T16:34:47.161717+00:00",
+  "captured_at": "2026-12-16",
+  "generated_at": "2026-12-16T10:08:19.428453+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
-      "name": "Nocibe",
-      "slug": "nocibe-925",
-      "rate_text": "Jusqu’à 5,5% rembours",
+      "name": "Disneyland Paris",
+      "slug": "disneyland-paris-4387",
+      "rate_text": "Jusqu’à 19€ rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -18,15 +18,6 @@
       "name": "Opodo",
       "slug": "opodo-280",
       "rate_text": "Jusqu’à 5% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "achats-professionnels"
-    },
-    {
-      "name": "Xiaomi",
-      "slug": "xiaomi-12940",
-      "rate_text": "Jusqu’à 2,5% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -231,15 +222,6 @@
       "category_seen": "beaute-sante"
     },
     {
-      "name": "Jemabonne",
-      "slug": "jemabonne-5479",
-      "rate_text": "11,5% rembours",
-      "percent": 11.5,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "culture"
-    },
-    {
       "name": "Ticketmaster",
       "slug": "ticketmaster-8084",
       "rate_text": "6% rembours",
@@ -303,15 +285,6 @@
       "category_seen": "enfant-puericulture"
     },
     {
-      "name": "Ysl Beauty",
-      "slug": "ysl-beauty-9631",
-      "rate_text": "7,5% rembours",
-      "percent": 7.5,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "fleurs-cadeaux"
-    },
-    {
       "name": "Parfumsmoinschers",
       "slug": "parfumsmoinschers-3075",
       "rate_text": "1% rembours",
@@ -337,6 +310,33 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "fleurs-cadeaux"
+    },
+    {
+      "name": "Digit Photo",
+      "slug": "digit-photo-617",
+      "rate_text": "2% rembours",
+      "percent": 2.0,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "high-tech"
+    },
+    {
+      "name": "Mova",
+      "slug": "mova-18453",
+      "rate_text": "Jusqu’à 4,5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "habitat-deco"
+    },
+    {
+      "name": "Dc Shoes",
+      "slug": "dc-shoes-2631",
+      "rate_text": "4% rembours",
+      "percent": 4.0,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "mode-accessoires"
     },
     {
       "name": "Histoire D Or",
@@ -368,7 +368,7 @@
     {
       "name": "Lastminute",
       "slug": "lastminute-205",
-      "rate_text": "Jusqu’à 5,5€ rembours",
+      "rate_text": "Jusqu’à 7€ rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -443,6 +443,17 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN LIGNE",
+      "stackable_cashback_rate_text": null
+    },
+    {
+      "name": "Calvin Klein",
+      "slug": "calvin-klein-12218",
+      "rate_text": "6% rembours",
+      "percent": 6.0,
+      "type_detail_fr": "Bon d'achat / carte cadeau",
+      "type": "carte_cadeau",
+      "category_seen": "bons-d-achat",
+      "usage_location": "EN LIGNE + EN MAGASIN",
       "stackable_cashback_rate_text": null
     },
     {
@@ -613,17 +624,6 @@
     {
       "name": "Netto",
       "slug": "netto-13531",
-      "rate_text": "2,5% rembours",
-      "percent": 2.5,
-      "type_detail_fr": "Bon d'achat / carte cadeau",
-      "type": "carte_cadeau",
-      "category_seen": "bons-d-achat",
-      "usage_location": "UNIQUEMENT EN MAGASIN",
-      "stackable_cashback_rate_text": null
-    },
-    {
-      "name": "Intersport",
-      "slug": "intersport-1251",
       "rate_text": "2,5% rembours",
       "percent": 2.5,
       "type_detail_fr": "Bon d'achat / carte cadeau",
