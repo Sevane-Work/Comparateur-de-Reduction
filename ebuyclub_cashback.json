@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-16T10:08:21.520151+00:00",
+  "generated_at": "2026-12-17T03:08:03.798008+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -1517,7 +1517,7 @@
     {
       "name": "Bip&Go",
       "slug": "8367",
-      "rate_text": "6€ remboursés",
+      "rate_text": "8€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -2287,7 +2287,7 @@
     {
       "name": "Caroll",
       "slug": "5463",
-      "rate_text": "Jusqu'à 4,1% remboursés",
+      "rate_text": "Jusqu'à 2,9% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -3195,6 +3195,16 @@
       "link": "https://www.ebuyclub.com/reduction-cut-by-fred-19353"
     },
     {
+      "name": "CyberGhost VPN",
+      "slug": "10709",
+      "rate_text": "80% remboursés",
+      "percent": 80.0,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Internet & Téléphonie, Logiciels",
+      "link": "https://www.ebuyclub.com/reduction-cyberghost-vpn-10709"
+    },
+    {
       "name": "Cybertek",
       "slug": "19009",
       "rate_text": "Jusqu'à 1,2% remboursés",
@@ -3515,6 +3525,16 @@
       "link": "https://www.ebuyclub.com/reduction-dhgate-7300"
     },
     {
+      "name": "Diamonds Factory",
+      "slug": "19408",
+      "rate_text": "0,8% remboursés",
+      "percent": 0.8,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Accessoires de mode, Bijoux",
+      "link": "https://www.ebuyclub.com/reduction-diamonds-factory-19408"
+    },
+    {
       "name": "Diesel",
       "slug": "6669",
       "rate_text": "Jusqu'à 3% remboursés",
@@ -3757,7 +3777,7 @@
     {
       "name": "Dr Pierre Ricaud",
       "slug": "450",
-      "rate_text": "Jusqu'à 6,5% remboursés",
+      "rate_text": "Jusqu'à 11% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4977,7 +4997,7 @@
     {
       "name": "Free - Internet",
       "slug": "17259",
-      "rate_text": "Jusqu'à 42€ remboursés",
+      "rate_text": "Jusqu'à 40€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -5283,16 +5303,6 @@
       "type": "direct",
       "category_seen": "Lingerie",
       "link": "https://www.ebuyclub.com/reduction-glamuse-5796"
-    },
-    {
-      "name": "GlobalExam",
-      "slug": "15789",
-      "rate_text": "8,5% remboursés",
-      "percent": 8.5,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Services à la personne",
-      "link": "https://www.ebuyclub.com/reduction-globalexam-15789"
     },
     {
       "name": "Glowria",
@@ -7005,6 +7015,16 @@
       "link": "https://www.ebuyclub.com/reduction-kadeos-4966"
     },
     {
+      "name": "Kaporal",
+      "slug": "8195",
+      "rate_text": "2,5% remboursés",
+      "percent": 2.5,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Mode Homme",
+      "link": null
+    },
+    {
       "name": "Kappa",
       "slug": "13578",
       "rate_text": "Jusqu'à 2,9% remboursés",
@@ -8617,7 +8637,7 @@
     {
       "name": "Malaysia Airlines",
       "slug": "19221",
-      "rate_text": "Jusqu'à 0,8% remboursés",
+      "rate_text": "Jusqu'à 2% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -10345,6 +10365,16 @@
       "link": "https://www.ebuyclub.com/reduction-opisto-18620"
     },
     {
+      "name": "Opodo",
+      "slug": "280",
+      "rate_text": "Jusqu'à 5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Voyagistes, Location de vacances, Vols, Hotels",
+      "link": "https://www.ebuyclub.com/reduction-opodo-280"
+    },
+    {
       "name": "OPPO",
       "slug": "19189",
       "rate_text": "Jusqu'à 2,5% remboursés",
@@ -11517,8 +11547,8 @@
     {
       "name": "Qatar Airways",
       "slug": "5934",
-      "rate_text": "2% remboursés",
-      "percent": 2.0,
+      "rate_text": "0,8% remboursés",
+      "percent": 0.8,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Vols",
@@ -14073,16 +14103,6 @@
       "type": "direct",
       "category_seen": "Assurances",
       "link": null
-    },
-    {
-      "name": "Ulys (Particulier)",
-      "slug": "5823",
-      "rate_text": "Jusqu'à 6€ remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Transports",
-      "link": "https://www.ebuyclub.com/reduction-ulys-particulier-5823"
     },
     {
       "name": "Un Amour de Tapis",
