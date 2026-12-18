@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-17",
-  "generated_at": "2026-12-17T03:07:33.107507+00:00",
+  "captured_at": "2026-12-18",
+  "generated_at": "2026-12-18T01:59:44.150579+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -304,15 +304,6 @@
     },
     {
       "name": "Filmora",
-      "rate_text": null,
-      "percent": 21.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Malwarebytes",
       "rate_text": null,
       "percent": 21.0,
       "type_detail_fr": "Réduction directe",
@@ -1204,6 +1195,15 @@
     },
     {
       "name": "Simply Supplements",
+      "rate_text": null,
+      "percent": 7.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Malwarebytes",
       "rate_text": null,
       "percent": 7.0,
       "type_detail_fr": "Réduction directe",
@@ -5695,6 +5695,15 @@
       "link": null
     },
     {
+      "name": "Malaysia Airlines",
+      "rate_text": null,
+      "percent": 2.8,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Swarovski",
       "rate_text": null,
       "percent": 2.8,
@@ -6434,15 +6443,6 @@
     },
     {
       "name": "Carigami",
-      "rate_text": null,
-      "percent": 1.4,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Malaysia Airlines",
       "rate_text": null,
       "percent": 1.4,
       "type_detail_fr": "Réduction directe",
