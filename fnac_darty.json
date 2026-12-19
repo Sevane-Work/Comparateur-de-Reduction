@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-18",
-  "generated_at": "2026-12-18T01:59:44.150579+00:00",
+  "captured_at": "2026-12-19",
+  "generated_at": "2026-12-19T01:57:07.926347+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -274,15 +274,6 @@
       "type": "direct",
       "cumulative_with": null,
       "link": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.vvf-villages.org%2Fce%2Flogin%3Ffrom%3D%252F%253Fcode_corporate%253D00003230%2526utm_source%253D00003230%2526utm_medium%253Dlienautologhp%2526utm_campaign%253D202505MAJPartenaires&data=05%7C02%7Clviennot%40vvfvillages.fr%7C8c54f3929ebc4d37cc6d08de72ed2cae%7C2bfbb19abf744eada44f20a354527b24%7C0%7C0%7C639074560145099843%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xzuXDGooNAsIdNk%2BnsQ8nAGfCuijwvlyOanCGTWCIf0%3D&reserved=0"
-    },
-    {
-      "name": "Amen",
-      "rate_text": null,
-      "percent": 21.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
     },
     {
       "name": "AVG",
