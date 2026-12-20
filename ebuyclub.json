@@ -1,13 +1,22 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-19",
-  "generated_at": "2026-12-19T01:57:43.473779+00:00",
+  "captured_at": "2026-12-20",
+  "generated_at": "2026-12-20T01:44:52.726578+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
-      "name": "Piecesauto24",
-      "slug": "piecesauto24-8882",
+      "name": "Nocibe",
+      "slug": "nocibe-925",
+      "rate_text": "Jusqu’à 5,5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "achats-professionnels"
+    },
+    {
+      "name": "Levi S",
+      "slug": "levi-s-3658",
       "rate_text": "Jusqu’à 5% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
@@ -17,8 +26,8 @@
     {
       "name": "Hotels",
       "slug": "hotels-498",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "8% rembours",
+      "percent": 8.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "achats-professionnels"
@@ -85,6 +94,15 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "alimentation-boissons"
+    },
+    {
+      "name": "Piecesauto24",
+      "slug": "piecesauto24-8882",
+      "rate_text": "Jusqu’à 5% rembours",
+      "percent": null,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "auto-moto"
     },
     {
       "name": "E",
@@ -222,6 +240,15 @@
       "category_seen": "culture"
     },
     {
+      "name": "Sonos",
+      "slug": "sonos-5234",
+      "rate_text": "6,5% rembours",
+      "percent": 6.5,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "culture"
+    },
+    {
       "name": "Bdfugue",
       "slug": "bdfugue-4918",
       "rate_text": "Jusqu’à 4,1% rembours",
@@ -249,13 +276,13 @@
       "category_seen": "enfant-puericulture"
     },
     {
-      "name": "Levi S",
-      "slug": "levi-s-3658",
-      "rate_text": "Jusqu’à 5% rembours",
-      "percent": null,
+      "name": "Ysl Beauty",
+      "slug": "ysl-beauty-9631",
+      "rate_text": "7,5% rembours",
+      "percent": 7.5,
       "type_detail_fr": "Cashback",
       "type": "direct",
-      "category_seen": "enfant-puericulture"
+      "category_seen": "fleurs-cadeaux"
     },
     {
       "name": "Parfumsmoinschers",
@@ -285,15 +312,6 @@
       "category_seen": "fleurs-cadeaux"
     },
     {
-      "name": "Xiaomi",
-      "slug": "xiaomi-12940",
-      "rate_text": "Jusqu’à 2,5% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "high-tech"
-    },
-    {
       "name": "Globalexam",
       "slug": "globalexam-15789",
       "rate_text": "8,5% rembours",
@@ -301,15 +319,6 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "habitat-deco"
-    },
-    {
-      "name": "Dc Shoes",
-      "slug": "dc-shoes-2631",
-      "rate_text": "4% rembours",
-      "percent": 4.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "mode-accessoires"
     },
     {
       "name": "Histoire D Or",

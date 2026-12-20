@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-19T01:57:45.792805+00:00",
+  "generated_at": "2026-12-20T01:44:54.218493+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -3647,7 +3647,7 @@
     {
       "name": "Disneyland Paris",
       "slug": "4387",
-      "rate_text": "Jusqu'à 19€ remboursés",
+      "rate_text": "Jusqu'à 25€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4047,7 +4047,7 @@
     {
       "name": "Electrolux",
       "slug": "16361",
-      "rate_text": "Jusqu'à 10% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -5025,6 +5025,16 @@
       "link": "https://www.ebuyclub.com/reduction-french-bee-16212"
     },
     {
+      "name": "Fulli",
+      "slug": "17589",
+      "rate_text": "Jusqu'à 9,50€ remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Transports",
+      "link": "https://www.ebuyclub.com/reduction-fulli-17589"
+    },
+    {
       "name": "Futuroscope",
       "slug": "13179",
       "rate_text": "Jusqu'à 5€ remboursés",
@@ -5303,6 +5313,16 @@
       "type": "direct",
       "category_seen": "Lingerie",
       "link": "https://www.ebuyclub.com/reduction-glamuse-5796"
+    },
+    {
+      "name": "GlobalExam",
+      "slug": "15789",
+      "rate_text": "8,5% remboursés",
+      "percent": 8.5,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Services à la personne",
+      "link": "https://www.ebuyclub.com/reduction-globalexam-15789"
     },
     {
       "name": "Glowria",
@@ -6067,8 +6087,8 @@
     {
       "name": "Hotels.com",
       "slug": "498",
-      "rate_text": "5% remboursés",
-      "percent": 5.0,
+      "rate_text": "8% remboursés",
+      "percent": 8.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Location de vacances, Hotels",
@@ -8053,16 +8073,6 @@
       "type": "direct",
       "category_seen": "Articles de sport, Divertissement",
       "link": "https://www.ebuyclub.com/reduction-leurre-de-la-peche-16796"
-    },
-    {
-      "name": "Levi's®",
-      "slug": "3658",
-      "rate_text": "Jusqu'à 5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Mode Homme, Mode Enfant, Mode Femme, Chaussures, Accessoires de mode",
-      "link": "https://www.ebuyclub.com/reduction-levi-s-3658"
     },
     {
       "name": "Librairie Eyrolles",
@@ -10497,8 +10507,8 @@
     {
       "name": "Ouigo",
       "slug": "5711",
-      "rate_text": "4% remboursés",
-      "percent": 4.0,
+      "rate_text": "3% remboursés",
+      "percent": 3.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Voyagistes, Transports",
@@ -10637,8 +10647,8 @@
     {
       "name": "Pandora",
       "slug": "6715",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
+      "rate_text": "10% remboursés",
+      "percent": 10.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Luxe, Bijoux",
@@ -12147,7 +12157,7 @@
     {
       "name": "Samsung",
       "slug": "1288",
-      "rate_text": "Jusqu'à 10% remboursés",
+      "rate_text": "Jusqu'à 5,8% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
