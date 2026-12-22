@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-21T01:58:04.920394+00:00",
+  "generated_at": "2026-12-22T03:46:05.810563+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -125,8 +125,8 @@
     {
       "name": "Illicado",
       "slug": "illicado",
-      "rate_text": "2.5%",
-      "percent": 2.5,
+      "rate_text": "3%",
+      "percent": 3.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -429,15 +429,6 @@
       "category_seen": null
     },
     {
-      "name": "Funbooker",
-      "slug": "funbooker",
-      "rate_text": "7%",
-      "percent": 7.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
       "name": "Kombo",
       "slug": "kombo",
       "rate_text": "2.5%",
@@ -659,15 +650,6 @@
       "slug": "cheerz",
       "rate_text": "18%",
       "percent": 18.0,
-      "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
-      "type": "carte_cadeau",
-      "category_seen": null
-    },
-    {
-      "name": "Jack & Jones",
-      "slug": "jack-jones",
-      "rate_text": "4.5%",
-      "percent": 4.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -945,8 +927,8 @@
     {
       "name": "Zalando",
       "slug": "zalando",
-      "rate_text": "8%",
-      "percent": 8.0,
+      "rate_text": "6.5%",
+      "percent": 6.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null

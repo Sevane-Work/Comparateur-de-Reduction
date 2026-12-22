@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-21",
-  "generated_at": "2026-12-21T01:56:00.667857+00:00",
+  "captured_at": "2026-12-22",
+  "generated_at": "2026-12-22T03:44:05.832108+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -870,6 +870,15 @@
       "link": null
     },
     {
+      "name": "Le Musée de l'Illusion",
+      "rate_text": null,
+      "percent": 8.4,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Réjeanne",
       "rate_text": null,
       "percent": 8.4,
@@ -880,6 +889,15 @@
     },
     {
       "name": "Rue des Maquettes",
+      "rate_text": null,
+      "percent": 8.4,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Daniel Wellington",
       "rate_text": null,
       "percent": 8.4,
       "type_detail_fr": "Réduction directe",
@@ -966,15 +984,6 @@
       "type_detail_fr": "Carte cadeau",
       "type": "carte_cadeau",
       "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "Générale d'optique",
-      "rate_text": null,
-      "percent": 7.7,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
       "link": null
     },
     {
@@ -1402,15 +1411,6 @@
     },
     {
       "name": "My Jolie Candle",
-      "rate_text": null,
-      "percent": 7.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Rougier & Plé",
       "rate_text": null,
       "percent": 7.0,
       "type_detail_fr": "Réduction directe",
@@ -2922,6 +2922,15 @@
       "link": null
     },
     {
+      "name": "Mobili Fiver",
+      "rate_text": null,
+      "percent": 5.4,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Nat et Form",
       "rate_text": null,
       "percent": 5.4,
@@ -3932,15 +3941,6 @@
     },
     {
       "name": "ApriL Belgique",
-      "rate_text": null,
-      "percent": 4.2,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Trip.com",
       "rate_text": null,
       "percent": 4.2,
       "type_detail_fr": "Réduction directe",
