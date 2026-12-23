@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-22",
-  "generated_at": "2026-12-22T03:44:05.832108+00:00",
+  "captured_at": "2026-12-23",
+  "generated_at": "2026-12-23T03:11:44.376524+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -2859,6 +2859,15 @@
       "link": null
     },
     {
+      "name": "Sephora",
+      "rate_text": null,
+      "percent": 5.6,
+      "type_detail_fr": "Carte cadeau",
+      "type": "carte_cadeau",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "Eram",
       "rate_text": null,
       "percent": 5.6,
@@ -3676,16 +3685,6 @@
       "type": "direct",
       "cumulative_with": null,
       "link": null
-    },
-    {
-      "name": "MK2 Cinémas",
-      "rate_text": null,
-      "percent": 4.7,
-      "type_detail_fr": "Carte cadeau",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null,
-      "category": "cinema"
     },
     {
       "name": "Zen Hotels",
@@ -5920,6 +5919,15 @@
       "link": null
     },
     {
+      "name": "Marks & Spencer",
+      "rate_text": null,
+      "percent": 2.8,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
       "name": "MaLentille",
       "rate_text": null,
       "percent": 2.8,
@@ -6631,6 +6639,16 @@
       "type": "carte_cadeau",
       "cumulative_with": null,
       "link": null
+    },
+    {
+      "name": "MK2 Cinémas",
+      "rate_text": null,
+      "percent": 0.01,
+      "type_detail_fr": "Carte cadeau",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null,
+      "category": "cinema"
     },
     {
       "name": "Kinepolis Business",
