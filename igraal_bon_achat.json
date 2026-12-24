@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-23T03:13:54.654247+00:00",
+  "generated_at": "2026-12-24T03:06:04.461960+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -557,8 +557,8 @@
     {
       "name": "Airbnb",
       "slug": "airbnb",
-      "rate_text": "3.5%",
-      "percent": 3.5,
+      "rate_text": "3%",
+      "percent": 3.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -684,8 +684,8 @@
     {
       "name": "Playstation Store",
       "slug": "playstation-store",
-      "rate_text": "5%",
-      "percent": 5.0,
+      "rate_text": "4%",
+      "percent": 4.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -927,8 +927,8 @@
     {
       "name": "Zalando",
       "slug": "zalando",
-      "rate_text": "7.5%",
-      "percent": 7.5,
+      "rate_text": "6.5%",
+      "percent": 6.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1098,8 +1098,8 @@
     {
       "name": "Wonderbox",
       "slug": "wonderbox",
-      "rate_text": "10%",
-      "percent": 10.0,
+      "rate_text": "9%",
+      "percent": 9.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1125,8 +1125,8 @@
     {
       "name": "Smartbox",
       "slug": "smartbox",
-      "rate_text": "12%",
-      "percent": 12.0,
+      "rate_text": "10.5%",
+      "percent": 10.5,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null
@@ -1359,8 +1359,8 @@
     {
       "name": "Cultura",
       "slug": "cultura",
-      "rate_text": "4.5%",
-      "percent": 4.5,
+      "rate_text": "4%",
+      "percent": 4.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null

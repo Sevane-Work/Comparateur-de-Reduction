@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-23T03:12:07.868271+00:00",
+  "generated_at": "2026-12-24T03:04:54.832103+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -953,6 +953,16 @@
       "type": "direct",
       "category_seen": "Pièces & Réparation",
       "link": null
+    },
+    {
+      "name": "Autodoc",
+      "slug": "9071",
+      "rate_text": "Jusqu'à 6,5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Pièces & Réparation, GPS & Accessoires",
+      "link": "https://www.ebuyclub.com/reduction-autodoc-9071"
     },
     {
       "name": "AutoFull",
@@ -4845,16 +4855,6 @@
       "link": "https://www.ebuyclub.com/reduction-fnac-belgique-9890"
     },
     {
-      "name": "Fnac Pro",
-      "slug": "5622",
-      "rate_text": "Jusqu'à 3,5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Son Vidéo & Photo, Informatique, Electromenager, Jouets, Livres, Matériel informatique, Jeux Vidéo & Console",
-      "link": "https://www.ebuyclub.com/reduction-fnac-pro-5622"
-    },
-    {
       "name": "Foot Locker",
       "slug": "6711",
       "rate_text": "Jusqu'à 3% remboursés",
@@ -6775,16 +6775,6 @@
       "link": "https://www.ebuyclub.com/reduction-izac-4663"
     },
     {
-      "name": "IZIPIZI",
-      "slug": "4669",
-      "rate_text": "3,3% remboursés",
-      "percent": 3.3,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Articles de sport, Santé et Bien-être",
-      "link": "https://www.ebuyclub.com/reduction-izipizi-4669"
-    },
-    {
       "name": "Jackery",
       "slug": "17397",
       "rate_text": "2,9% remboursés",
@@ -6843,16 +6833,6 @@
       "type": "direct",
       "category_seen": "Cafés & Thés",
       "link": "https://www.ebuyclub.com/reduction-javry-6643"
-    },
-    {
-      "name": "JBL",
-      "slug": "5937",
-      "rate_text": "Jusqu'à 4,1% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Son Vidéo & Photo, Gadgets",
-      "link": "https://www.ebuyclub.com/reduction-jbl-5937"
     },
     {
       "name": "JD Sports",
@@ -8675,16 +8655,6 @@
       "link": "https://www.ebuyclub.com/reduction-mango-3921"
     },
     {
-      "name": "ManoMano",
-      "slug": "8183",
-      "rate_text": "Jusqu'à 5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Mobilier, Déco, Bricolage, Jardin et Extérieur",
-      "link": "https://www.ebuyclub.com/reduction-manomano-8183"
-    },
-    {
       "name": "ManoMano Pro",
       "slug": "18226",
       "rate_text": "Jusqu'à 4,5% remboursés",
@@ -10115,16 +10085,6 @@
       "link": null
     },
     {
-      "name": "NordVPN",
-      "slug": "8981",
-      "rate_text": "40% remboursés",
-      "percent": 40.0,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Logiciels, Informatique, Internet & Téléphonie",
-      "link": "https://www.ebuyclub.com/reduction-nordvpn-8981"
-    },
-    {
       "name": "North Sails",
       "slug": "16609",
       "rate_text": "4,5% remboursés",
@@ -10893,6 +10853,16 @@
       "type": "direct",
       "category_seen": "Pièces & Réparation, Pneu",
       "link": "https://www.ebuyclub.com/reduction-piecesauto-16964"
+    },
+    {
+      "name": "Piecesauto24.com",
+      "slug": "8882",
+      "rate_text": "Jusqu'à 5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Pneu, Pièces & Réparation",
+      "link": null
     },
     {
       "name": "Pierre & Vacances",
@@ -12107,7 +12077,7 @@
     {
       "name": "Samsung",
       "slug": "1288",
-      "rate_text": "Jusqu'à 5,8% remboursés",
+      "rate_text": "Jusqu'à 6% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -13861,7 +13831,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Jardin et Extérieur, Electromenager, Bricolage",
+      "category_seen": "Bricolage, Jardin et Extérieur, Electromenager",
       "link": "https://www.ebuyclub.com/reduction-trotec-17597"
     },
     {
@@ -14063,6 +14033,16 @@
       "type": "direct",
       "category_seen": "Assurances",
       "link": null
+    },
+    {
+      "name": "Ulys (Particulier)",
+      "slug": "5823",
+      "rate_text": "Jusqu'à 6€ remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Transports",
+      "link": "https://www.ebuyclub.com/reduction-ulys-particulier-5823"
     },
     {
       "name": "Un Amour de Tapis",
@@ -14593,16 +14573,6 @@
       "type": "direct",
       "category_seen": "Parc de Loisirs, Billetterie",
       "link": "https://www.ebuyclub.com/reduction-walibi-rhones-alpes-2604"
-    },
-    {
-      "name": "WalkingPad",
-      "slug": "16377",
-      "rate_text": "2,5% remboursés",
-      "percent": 2.5,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Articles de sport",
-      "link": "https://www.ebuyclub.com/reduction-walkingpad-16377"
     },
     {
       "name": "Warm-On",

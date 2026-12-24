@@ -1,8 +1,8 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-23",
-  "generated_at": "2026-12-23T03:12:06.544933+00:00",
+  "captured_at": "2026-12-24",
+  "generated_at": "2026-12-24T03:04:52.718298+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
@@ -69,9 +69,9 @@
       "category_seen": "alimentation-boissons"
     },
     {
-      "name": "Piecesauto24",
-      "slug": "piecesauto24-8882",
-      "rate_text": "Jusqu’à 5% rembours",
+      "name": "Autodoc",
+      "slug": "autodoc-9071",
+      "rate_text": "Jusqu’à 6,5% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -91,6 +91,15 @@
       "slug": "alpiniste-7526",
       "rate_text": "2,5% rembours",
       "percent": 2.5,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "auto-moto"
+    },
+    {
+      "name": "Piecesauto24",
+      "slug": "piecesauto24-8882",
+      "rate_text": "Jusqu’à 5% rembours",
+      "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "auto-moto"
@@ -231,24 +240,6 @@
       "category_seen": "culture"
     },
     {
-      "name": "Lego",
-      "slug": "lego-5933",
-      "rate_text": "Jusqu’à 4% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "enfant-puericulture"
-    },
-    {
-      "name": "Showroomprive",
-      "slug": "showroomprive-1403",
-      "rate_text": "3% rembours",
-      "percent": 3.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "enfant-puericulture"
-    },
-    {
       "name": "H M",
       "slug": "h-m-6590",
       "rate_text": "Jusqu’à 5% rembours",
@@ -260,7 +251,7 @@
     {
       "name": "Sarenza",
       "slug": "sarenza-750",
-      "rate_text": "Jusqu’à 5% rembours",
+      "rate_text": "Jusqu’à 3% rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -303,13 +294,13 @@
       "category_seen": "fleurs-cadeaux"
     },
     {
-      "name": "Nordvpn",
-      "slug": "nordvpn-8981",
-      "rate_text": "40% rembours",
-      "percent": 40.0,
+      "name": "Groupon",
+      "slug": "groupon-2640",
+      "rate_text": "Jusqu’à 5% rembours",
+      "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
-      "category_seen": "high-tech"
+      "category_seen": "mode-accessoires"
     },
     {
       "name": "Histoire D Or",
@@ -328,24 +319,6 @@
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "mode-accessoires"
-    },
-    {
-      "name": "Go Voyages",
-      "slug": "go-voyages-7042",
-      "rate_text": "Jusqu’à 5% rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "voyages"
-    },
-    {
-      "name": "Ulys Particulier",
-      "slug": "ulys-particulier-5823",
-      "rate_text": "Jusqu’à 6€ rembours",
-      "percent": null,
-      "type_detail_fr": "Cashback",
-      "type": "direct",
-      "category_seen": "voyages"
     },
     {
       "name": "Lastminute",
@@ -716,17 +689,6 @@
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
       "usage_location": "UNIQUEMENT EN MAGASIN",
-      "stackable_cashback_rate_text": null
-    },
-    {
-      "name": "Eurostar Ex Thalys",
-      "slug": "eurostar-ex-thalys-515",
-      "rate_text": "1,5% rembours",
-      "percent": 1.5,
-      "type_detail_fr": "Bon d'achat / carte cadeau",
-      "type": "carte_cadeau",
-      "category_seen": "bons-d-achat",
-      "usage_location": "UNIQUEMENT EN LIGNE",
       "stackable_cashback_rate_text": null
     },
     {
@@ -1670,6 +1632,17 @@
       "slug": "selency-7467",
       "rate_text": "6% rembours",
       "percent": 6.0,
+      "type_detail_fr": "Bon d'achat / carte cadeau",
+      "type": "carte_cadeau",
+      "category_seen": "bons-d-achat",
+      "usage_location": "UNIQUEMENT EN LIGNE",
+      "stackable_cashback_rate_text": null
+    },
+    {
+      "name": "Funbooker",
+      "slug": "funbooker-15231",
+      "rate_text": "7% rembours",
+      "percent": 7.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
