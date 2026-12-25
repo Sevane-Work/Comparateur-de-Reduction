@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-24",
-  "generated_at": "2026-12-24T03:04:34.104378+00:00",
+  "captured_at": "2026-12-25",
+  "generated_at": "2026-12-25T02:56:25.804841+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -627,15 +627,6 @@
       "link": null
     },
     {
-      "name": "Absorba",
-      "rate_text": null,
-      "percent": 9.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Jacadi",
       "rate_text": null,
       "percent": 9.8,
@@ -987,15 +978,6 @@
       "link": null
     },
     {
-      "name": "Donner",
-      "rate_text": null,
-      "percent": 7.7,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "NoFlyStore",
       "rate_text": null,
       "percent": 7.7,
@@ -1087,6 +1069,15 @@
     },
     {
       "name": "Tostadora",
+      "rate_text": null,
+      "percent": 7.0,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Donner",
       "rate_text": null,
       "percent": 7.0,
       "type_detail_fr": "Réduction directe",
@@ -4578,15 +4569,6 @@
       "link": null
     },
     {
-      "name": "Bien ou Bien",
-      "rate_text": null,
-      "percent": 4.2,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Emeu Kidstore Eco-responsable",
       "rate_text": null,
       "percent": 4.2,
@@ -5371,15 +5353,6 @@
     },
     {
       "name": "Karethic",
-      "rate_text": null,
-      "percent": 3.5,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Kozze",
       "rate_text": null,
       "percent": 3.5,
       "type_detail_fr": "Carte cadeau",

@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-24T03:04:54.832103+00:00",
+  "generated_at": "2026-12-25T02:56:43.643506+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -2547,8 +2547,8 @@
     {
       "name": "Charles Tyrwhitt",
       "slug": "8415",
-      "rate_text": "4,5% remboursés",
-      "percent": 4.5,
+      "rate_text": "2,5% remboursés",
+      "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Chaussures, Mode Homme, Accessoires de mode",
@@ -3185,16 +3185,6 @@
       "link": "https://www.ebuyclub.com/reduction-cut-by-fred-19353"
     },
     {
-      "name": "CyberGhost VPN",
-      "slug": "10709",
-      "rate_text": "80% remboursés",
-      "percent": 80.0,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Internet & Téléphonie, Logiciels",
-      "link": "https://www.ebuyclub.com/reduction-cyberghost-vpn-10709"
-    },
-    {
       "name": "Cybertek",
       "slug": "19009",
       "rate_text": "Jusqu'à 1,2% remboursés",
@@ -3757,8 +3747,8 @@
     {
       "name": "Donner",
       "slug": "17062",
-      "rate_text": "5,5% remboursés",
-      "percent": 5.5,
+      "rate_text": "6% remboursés",
+      "percent": 6.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Musique",
@@ -4855,6 +4845,16 @@
       "link": "https://www.ebuyclub.com/reduction-fnac-belgique-9890"
     },
     {
+      "name": "Fnac Pro",
+      "slug": "5622",
+      "rate_text": "Jusqu'à 3,5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Son Vidéo & Photo, Informatique, Electromenager, Jouets, Livres, Matériel informatique, Jeux Vidéo & Console",
+      "link": "https://www.ebuyclub.com/reduction-fnac-pro-5622"
+    },
+    {
       "name": "Foot Locker",
       "slug": "6711",
       "rate_text": "Jusqu'à 3% remboursés",
@@ -5085,16 +5085,6 @@
       "link": "https://www.ebuyclub.com/reduction-galop-store-17832"
     },
     {
-      "name": "Gambettes",
-      "slug": "18504",
-      "rate_text": "Jusqu'à 6,6% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Accessoires de mode, Mode Femme",
-      "link": null
-    },
-    {
       "name": "GameDuell",
       "slug": "3488",
       "rate_text": "9€ remboursés",
@@ -5247,8 +5237,8 @@
     {
       "name": "Giglio.com",
       "slug": "5683",
-      "rate_text": "3,7% remboursés",
-      "percent": 3.7,
+      "rate_text": "2% remboursés",
+      "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Accessoires de mode, Chaussures, Mode Femme, Mode Homme, Mode Enfant",
@@ -5333,16 +5323,6 @@
       "type": "direct",
       "category_seen": "Voyagistes",
       "link": "https://www.ebuyclub.com/reduction-go-city-10333"
-    },
-    {
-      "name": "Go Voyages",
-      "slug": "7042",
-      "rate_text": "Jusqu'à 5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Hotels, Voyagistes, Location de voiture, Vols",
-      "link": "https://www.ebuyclub.com/reduction-go-voyages-7042"
     },
     {
       "name": "GoDaddy",
@@ -5473,6 +5453,16 @@
       "type": "direct",
       "category_seen": "Jardin et Extérieur, Bricolage",
       "link": "https://www.ebuyclub.com/reduction-greenworks-19370"
+    },
+    {
+      "name": "Groupon",
+      "slug": "2640",
+      "rate_text": "Jusqu'à 5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Ventes Privées",
+      "link": "https://www.ebuyclub.com/reduction-groupon-2640"
     },
     {
       "name": "Groupon Belgique",
@@ -7215,16 +7205,6 @@
       "link": "https://www.ebuyclub.com/reduction-klast-16686"
     },
     {
-      "name": "Klook",
-      "slug": "10974",
-      "rate_text": "Jusqu'à 7,5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Voyagistes, Transports, Parc de Loisirs, Hotels",
-      "link": "https://www.ebuyclub.com/reduction-klook-10974"
-    },
-    {
       "name": "Kodak",
       "slug": "18217",
       "rate_text": "2,5% remboursés",
@@ -8655,6 +8635,16 @@
       "link": "https://www.ebuyclub.com/reduction-mango-3921"
     },
     {
+      "name": "ManoMano",
+      "slug": "8183",
+      "rate_text": "Jusqu'à 5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Mobilier, Déco, Bricolage, Jardin et Extérieur",
+      "link": "https://www.ebuyclub.com/reduction-manomano-8183"
+    },
+    {
       "name": "ManoMano Pro",
       "slug": "18226",
       "rate_text": "Jusqu'à 4,5% remboursés",
@@ -9745,16 +9735,6 @@
       "link": null
     },
     {
-      "name": "Médor et Compagnie",
-      "slug": "3913",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Animaux",
-      "link": "https://www.ebuyclub.com/reduction-medor-et-compagnie-3913"
-    },
-    {
       "name": "Nacon",
       "slug": "19386",
       "rate_text": "3,3% remboursés",
@@ -10247,7 +10227,7 @@
     {
       "name": "Ohm Énergie",
       "slug": "10994",
-      "rate_text": "22,50€ remboursés",
+      "rate_text": "Jusqu'à 30€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
