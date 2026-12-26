@@ -2,39 +2,26 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/selection/",
   "captured_at": null,
-  "generated_at": "2026-12-25T02:58:16.916409+00:00",
+  "generated_at": "2026-12-26T02:51:40.557765+00:00",
   "note": "Selection du jour d'iGraal (fr.igraal.com/selection/), taux relances/boostes pour la journee en cours, distincte du catalogue cashback general (igraal.json). Chaque offre porte 'expires_at' (ISO) : le site doit ignorer a l'affichage toute offre dont la date est depassee, meme si ce fichier n' a pas encore ete rafraichi (retour automatique au taux normal iGraal). Page publique, aucune connexion requise.",
   "offers": [
     {
-      "name": "Dolce Gusto",
-      "rate_text": "Jusqu'à 10 % de cashback",
-      "percent": 10.0,
+      "name": "Free - Box Internet",
+      "rate_text": "Jusqu'à 60 € de cashback",
+      "percent": null,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
       "category_seen": null,
       "boosted": true,
       "boost_du_jour": true,
-      "normal_rate_text": "4 %",
-      "expires_at": "2026-12-25T23:00:00+00:00",
+      "normal_rate_text": "32,5 €",
+      "expires_at": "2026-12-26T23:00:00+00:00",
       "highlight_category": null
     },
     {
-      "name": "Surfshark",
-      "rate_text": "40 % de cashback",
-      "percent": 40.0,
-      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
-      "type": "direct",
-      "category_seen": null,
-      "boosted": true,
-      "boost_du_jour": false,
-      "normal_rate_text": "15 %",
-      "expires_at": null,
-      "highlight_category": null
-    },
-    {
-      "name": "Dreame",
-      "rate_text": "0,5 % de cashback",
-      "percent": 0.5,
+      "name": "Bitpanda",
+      "rate_text": "1000€ offerts Recevez jusqu'à 1000€ en EURCV grâce à ce code promo Bitpanda +30 € DE CASHBACK",
+      "percent": null,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
       "category_seen": null,
@@ -45,9 +32,9 @@
       "highlight_category": null
     },
     {
-      "name": "Nocibé",
-      "rate_text": "30% remise Jusqu'à 30% sur la rubrique de Soin corps +5 % DE CASHBACK",
-      "percent": 30.0,
+      "name": "TEMU",
+      "rate_text": "45% remise Profitez des réductions jusqu'à 45% sur la décoration d'intérieur +22 % DE CASHBACK",
+      "percent": 45.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
       "category_seen": null,
@@ -55,12 +42,12 @@
       "boost_du_jour": false,
       "normal_rate_text": null,
       "expires_at": null,
-      "highlight_category": "parfumerie"
+      "highlight_category": null
     },
     {
-      "name": "Acer",
-      "rate_text": "3 % de cashback",
-      "percent": 3.0,
+      "name": "Viator",
+      "rate_text": "10 % de cashback",
+      "percent": 10.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
       "category_seen": null,
@@ -71,7 +58,46 @@
       "highlight_category": null
     },
     {
-      "name": "Farnell",
+      "name": "Calvin Klein",
+      "rate_text": "35% offerts 35% de remise maximum en appliquant ce code promo Calvin Klein +8 % DE CASHBACK",
+      "percent": 35.0,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": null,
+      "expires_at": null,
+      "highlight_category": null
+    },
+    {
+      "name": "Place des Tendances",
+      "rate_text": "Jusqu'à 13 % de cashback",
+      "percent": 13.0,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": "1,25 %",
+      "expires_at": null,
+      "highlight_category": null
+    },
+    {
+      "name": "France Abonnements",
+      "rate_text": "Jusqu'à 17 € de cashback",
+      "percent": null,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": "3,5 €",
+      "expires_at": null,
+      "highlight_category": null
+    },
+    {
+      "name": "Sport Découverte",
       "rate_text": "4 % de cashback",
       "percent": 4.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
@@ -79,14 +105,27 @@
       "category_seen": null,
       "boosted": true,
       "boost_du_jour": false,
-      "normal_rate_text": "1 %",
+      "normal_rate_text": "3 %",
       "expires_at": null,
       "highlight_category": null
     },
     {
-      "name": "NordPass DÈS",
-      "rate_text": "2€ / mois L'abonnement 1 an dès 2€ / mois +25 % DE CASHBACK",
-      "percent": 25.0,
+      "name": "Sephora",
+      "rate_text": "3 % de cashback",
+      "percent": 3.0,
+      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
+      "type": "direct",
+      "category_seen": null,
+      "boosted": true,
+      "boost_du_jour": false,
+      "normal_rate_text": "1,5 %",
+      "expires_at": null,
+      "highlight_category": "parfumerie"
+    },
+    {
+      "name": "Whirlpool",
+      "rate_text": "5% offerts Une offre de 5% sur l'intégralité du site en appliquant ce code promo Whirlpool +5 % DE CASHBACK",
+      "percent": 5.0,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
       "type": "direct",
       "category_seen": null,
@@ -97,46 +136,7 @@
       "highlight_category": null
     },
     {
-      "name": "Interflora",
-      "rate_text": "Jusqu'à 5,5 % de cashback",
-      "percent": 5.5,
-      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
-      "type": "direct",
-      "category_seen": null,
-      "boosted": true,
-      "boost_du_jour": false,
-      "normal_rate_text": "4,5 %",
-      "expires_at": null,
-      "highlight_category": null
-    },
-    {
-      "name": "Schott NYC",
-      "rate_text": "Jusqu'à 2,5 % de cashback",
-      "percent": 2.5,
-      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
-      "type": "direct",
-      "category_seen": null,
-      "boosted": true,
-      "boost_du_jour": false,
-      "normal_rate_text": "2 %",
-      "expires_at": null,
-      "highlight_category": null
-    },
-    {
-      "name": "Free Pro - Forfaits Mobiles",
-      "rate_text": "Jusqu'à 12 € de cashback",
-      "percent": null,
-      "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
-      "type": "direct",
-      "category_seen": null,
-      "boosted": true,
-      "boost_du_jour": false,
-      "normal_rate_text": "9 €",
-      "expires_at": null,
-      "highlight_category": null
-    },
-    {
-      "name": "adidas",
+      "name": "Kiehl's",
       "rate_text": "4,5 % de cashback",
       "percent": 4.5,
       "type_detail_fr": "Cashback booste (offre du jour, temporaire)",
@@ -146,7 +146,7 @@
       "boost_du_jour": false,
       "normal_rate_text": "2,5 %",
       "expires_at": null,
-      "highlight_category": "habillement"
+      "highlight_category": null
     }
   ]
 }

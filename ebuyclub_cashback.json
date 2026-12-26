@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-25T02:56:43.643506+00:00",
+  "generated_at": "2026-12-26T02:50:00.081892+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -3185,6 +3185,16 @@
       "link": "https://www.ebuyclub.com/reduction-cut-by-fred-19353"
     },
     {
+      "name": "CyberGhost VPN",
+      "slug": "10709",
+      "rate_text": "80% remboursés",
+      "percent": 80.0,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Internet & Téléphonie, Logiciels",
+      "link": "https://www.ebuyclub.com/reduction-cyberghost-vpn-10709"
+    },
+    {
       "name": "Cybertek",
       "slug": "19009",
       "rate_text": "Jusqu'à 1,2% remboursés",
@@ -4237,8 +4247,8 @@
     {
       "name": "Eram",
       "slug": "1941",
-      "rate_text": "2,5% remboursés",
-      "percent": 2.5,
+      "rate_text": "2% remboursés",
+      "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Chaussures, Mode Femme, Accessoires de mode",
@@ -4907,7 +4917,7 @@
     {
       "name": "Fortuneo",
       "slug": "4842",
-      "rate_text": "Jusqu'à 108€ remboursés",
+      "rate_text": "Jusqu'à 140€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4937,7 +4947,7 @@
     {
       "name": "France Abonnements",
       "slug": "7662",
-      "rate_text": "Jusqu'à 11€ remboursés",
+      "rate_text": "Jusqu'à 9€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4997,7 +5007,7 @@
     {
       "name": "Free - Internet",
       "slug": "17259",
-      "rate_text": "Jusqu'à 40€ remboursés",
+      "rate_text": "Jusqu'à 42€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -5457,7 +5467,7 @@
     {
       "name": "Groupon",
       "slug": "2640",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 6% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -10987,7 +10997,7 @@
     {
       "name": "PlayBac Presse",
       "slug": "19231",
-      "rate_text": "Jusqu'à 14,1% remboursés",
+      "rate_text": "Jusqu'à 11,6% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -11187,7 +11197,7 @@
     {
       "name": "PrettyLittleThing",
       "slug": "8724",
-      "rate_text": "Jusqu'à 4% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -11233,16 +11243,6 @@
       "type": "direct",
       "category_seen": "Déco, Développement Photo",
       "link": "https://www.ebuyclub.com/reduction-printerpix-12878"
-    },
-    {
-      "name": "Prismashop",
-      "slug": "3657",
-      "rate_text": "Jusqu'à 10€ remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Magazine & Presse",
-      "link": "https://www.ebuyclub.com/reduction-prismashop-3657"
     },
     {
       "name": "Private Internet Access VPN",
@@ -11587,8 +11587,8 @@
     {
       "name": "Ralph Lauren",
       "slug": "6695",
-      "rate_text": "10% remboursés",
-      "percent": 10.0,
+      "rate_text": "4% remboursés",
+      "percent": 4.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Luxe, Accessoires de mode, Mode Enfant, Mode Homme, Chaussures, Mode Femme, Linge de Maison",
@@ -14257,7 +14257,7 @@
     {
       "name": "Viapresse",
       "slug": "89",
-      "rate_text": "Jusqu'à 23,5% remboursés",
+      "rate_text": "Jusqu'à 25% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
