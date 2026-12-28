@@ -1,8 +1,8 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/bons-d-achat",
-  "captured_at": "2026-12-27",
-  "generated_at": "2026-12-27T02:22:12.120581+00:00",
+  "captured_at": "2026-12-28",
+  "generated_at": "2026-12-28T02:43:50.908596+00:00",
   "note": "Deux catalogues publics eBuyClub combines : 'direct' = cashback en ligne classique (www.ebuyclub.com/cashback, credite sur le solde du compte, retirable sans montant minimum d'apres la FAQ du site) et 'carte_cadeau' = bons d'achat (www.ebuyclub.com/bons-d-achat, meme mecanisme de credit en solde qu'iGraal, PAS un prix remise paye directement). Les marchands affichant 'Pas de CashBack en ce moment' sont exclus. Certaines offres carte_cadeau ont un taux de cashback en ligne cumulable, capture dans 'stackable_cashback_rate_text'. Les offres 'direct' deja presentes (meme nom, accents/casse ignores) dans ebuyclub_cashback.json sont retirees : ce fichier dedie est la source la plus complete pour le catalogue cashback en ligne (voir fetch_ebuyclub_cashback.py).",
   "offers": [
     {
@@ -55,6 +55,15 @@
       "slug": "bonjour-drink-18551",
       "rate_text": "6% rembours",
       "percent": 6.0,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "alimentation-boissons"
+    },
+    {
+      "name": "Domino S Pizza",
+      "slug": "domino-s-pizza-2875",
+      "rate_text": "1,6% rembours",
+      "percent": 1.6,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "alimentation-boissons"
@@ -294,10 +303,19 @@
       "category_seen": "fleurs-cadeaux"
     },
     {
-      "name": "Nordvpn",
-      "slug": "nordvpn-8981",
-      "rate_text": "40% rembours",
-      "percent": 40.0,
+      "name": "Floraqueen",
+      "slug": "floraqueen-2084",
+      "rate_text": "6% rembours",
+      "percent": 6.0,
+      "type_detail_fr": "Cashback",
+      "type": "direct",
+      "category_seen": "fleurs-cadeaux"
+    },
+    {
+      "name": "Free Internet",
+      "slug": "free-internet-17259",
+      "rate_text": "Jusqu’à 42€ rembours",
+      "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "high-tech"
@@ -350,7 +368,7 @@
     {
       "name": "Lastminute",
       "slug": "lastminute-205",
-      "rate_text": "Jusqu’à 6€ rembours",
+      "rate_text": "Jusqu’à 7€ rembours",
       "percent": null,
       "type_detail_fr": "Cashback",
       "type": "direct",
@@ -402,10 +420,10 @@
       "category_seen": "voyages"
     },
     {
-      "name": "Free Internet",
-      "slug": "free-internet-17259",
-      "rate_text": "Jusqu’à 42€ rembours",
-      "percent": null,
+      "name": "Nordvpn",
+      "slug": "nordvpn-8981",
+      "rate_text": "40% rembours",
+      "percent": 40.0,
       "type_detail_fr": "Cashback",
       "type": "direct",
       "category_seen": "belgique"
@@ -413,8 +431,8 @@
     {
       "name": "Carrefour",
       "slug": "carrefour-10310",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "3,6% rembours",
+      "percent": 3.6,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -424,8 +442,8 @@
     {
       "name": "Auchan",
       "slug": "auchan-307",
-      "rate_text": "4% rembours",
-      "percent": 4.0,
+      "rate_text": "3% rembours",
+      "percent": 3.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -435,8 +453,8 @@
     {
       "name": "Intermarche",
       "slug": "intermarche-15102",
-      "rate_text": "3% rembours",
-      "percent": 3.0,
+      "rate_text": "2,5% rembours",
+      "percent": 2.5,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -490,8 +508,8 @@
     {
       "name": "Ikea",
       "slug": "ikea-6214",
-      "rate_text": "3% rembours",
-      "percent": 3.0,
+      "rate_text": "4% rembours",
+      "percent": 4.0,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -853,8 +871,8 @@
     {
       "name": "Carrefour Market",
       "slug": "carrefour-market-7155",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "3,6% rembours",
+      "percent": 3.6,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",
@@ -1305,8 +1323,8 @@
     {
       "name": "Carrefour Voyages",
       "slug": "carrefour-voyages-4988",
-      "rate_text": "5% rembours",
-      "percent": 5.0,
+      "rate_text": "3,6% rembours",
+      "percent": 3.6,
       "type_detail_fr": "Bon d'achat / carte cadeau",
       "type": "carte_cadeau",
       "category_seen": "bons-d-achat",

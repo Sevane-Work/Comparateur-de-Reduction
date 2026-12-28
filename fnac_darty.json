@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-27",
-  "generated_at": "2026-12-27T02:21:47.985124+00:00",
+  "captured_at": "2026-12-28",
+  "generated_at": "2026-12-28T02:43:30.005448+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -5748,15 +5748,6 @@
       "link": null
     },
     {
-      "name": "shark helmets",
-      "rate_text": null,
-      "percent": 2.8,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Cairn",
       "rate_text": null,
       "percent": 2.8,
@@ -6424,15 +6415,6 @@
     },
     {
       "name": "Carigami",
-      "rate_text": null,
-      "percent": 1.4,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Transavia Holidays",
       "rate_text": null,
       "percent": 1.4,
       "type_detail_fr": "Réduction directe",
