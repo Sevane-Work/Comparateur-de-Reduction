@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-28T02:43:52.203220+00:00",
+  "generated_at": "2026-12-29T04:35:43.929873+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -967,8 +967,8 @@
     {
       "name": "AutoFull",
       "slug": "18598",
-      "rate_text": "Jusqu'à 5,8% remboursés",
-      "percent": null,
+      "rate_text": "4,1% remboursés",
+      "percent": 4.1,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Mobilier",
@@ -1337,7 +1337,7 @@
     {
       "name": "Besson Chaussures",
       "slug": "13550",
-      "rate_text": "Jusqu'à 4% remboursés",
+      "rate_text": "Jusqu'à 2,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4437,7 +4437,7 @@
     {
       "name": "Expedia",
       "slug": "487",
-      "rate_text": "Jusqu'à 5,5% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -5015,6 +5015,16 @@
       "link": "https://www.ebuyclub.com/reduction-french-bee-16212"
     },
     {
+      "name": "Fulli",
+      "slug": "17589",
+      "rate_text": "Jusqu'à 8€ remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Services à la personne, Transports",
+      "link": "https://www.ebuyclub.com/reduction-fulli-17589"
+    },
+    {
       "name": "Futuroscope",
       "slug": "13179",
       "rate_text": "Jusqu'à 5€ remboursés",
@@ -5227,8 +5237,8 @@
     {
       "name": "Giglio.com",
       "slug": "5683",
-      "rate_text": "2% remboursés",
-      "percent": 2.0,
+      "rate_text": "3,7% remboursés",
+      "percent": 3.7,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Accessoires de mode, Chaussures, Mode Femme, Mode Homme, Mode Enfant",
@@ -7327,7 +7337,7 @@
     {
       "name": "L'Occitane",
       "slug": "2064",
-      "rate_text": "Jusqu'à 4,5% remboursés",
+      "rate_text": "Jusqu'à 2,9% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -8207,7 +8217,7 @@
     {
       "name": "LOOKFANTASTIC",
       "slug": "6186",
-      "rate_text": "Jusqu'à 10% remboursés",
+      "rate_text": "Jusqu'à 6% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -8473,16 +8483,6 @@
       "type": "direct",
       "category_seen": "Transports",
       "link": "https://www.ebuyclub.com/reduction-magical-shuttle-5497"
-    },
-    {
-      "name": "Magix",
-      "slug": "1512",
-      "rate_text": "7,5% remboursés",
-      "percent": 7.5,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Informatique, Logiciels professionnels, Matériel informatique, Logiciels",
-      "link": "https://www.ebuyclub.com/reduction-magix-1512"
     },
     {
       "name": "Maison 123",
@@ -9627,7 +9627,7 @@
     {
       "name": "MyHeritage",
       "slug": "10291",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "17€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -11567,8 +11567,8 @@
     {
       "name": "Radisson Hotel",
       "slug": "6371",
-      "rate_text": "10% remboursés",
-      "percent": 10.0,
+      "rate_text": "4% remboursés",
+      "percent": 4.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Hotels",
@@ -13567,8 +13567,8 @@
     {
       "name": "Tommy Hilfiger",
       "slug": "7032",
-      "rate_text": "4% remboursés",
-      "percent": 4.0,
+      "rate_text": "Jusqu'à 12% remboursés",
+      "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Accessoires de mode, Mode Femme, Mode Enfant, Mode Homme",
@@ -13791,7 +13791,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bricolage, Jardin et Extérieur, Electromenager",
+      "category_seen": "Electromenager, Jardin et Extérieur, Bricolage",
       "link": "https://www.ebuyclub.com/reduction-trotec-17597"
     },
     {

@@ -2,7 +2,7 @@
   "platform": "iGraal",
   "platform_url": "https://fr.igraal.com/bon-achat",
   "captured_at": null,
-  "generated_at": "2026-12-28T02:45:36.157871+00:00",
+  "generated_at": "2026-12-29T04:37:26.689795+00:00",
   "note": "Catalogue 'Bon d'achat' d'iGraal (fr.igraal.com/bon-achat), distinct du catalogue cashback general (igraal.json). Page publique, aucune connexion requise. Taux = pourcentage de reduction sur le prix facial de la carte cadeau.",
   "offers": [
     {
@@ -1116,8 +1116,8 @@
     {
       "name": "Smartbox",
       "slug": "smartbox",
-      "rate_text": "10.5%",
-      "percent": 10.5,
+      "rate_text": "12%",
+      "percent": 12.0,
       "type_detail_fr": "Bon d'achat / carte cadeau (prix remisé payé directement)",
       "type": "carte_cadeau",
       "category_seen": null

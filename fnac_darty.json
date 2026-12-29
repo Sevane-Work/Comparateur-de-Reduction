@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-28",
-  "generated_at": "2026-12-28T02:43:30.005448+00:00",
+  "captured_at": "2026-12-29",
+  "generated_at": "2026-12-29T04:35:17.942573+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -123,15 +123,6 @@
       "link": null
     },
     {
-      "name": "Surfshark",
-      "rate_text": null,
-      "percent": 42.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Homair Vacances",
       "rate_text": null,
       "percent": 40.0,
@@ -157,33 +148,6 @@
       "type": "direct",
       "cumulative_with": null,
       "link": "https://fnacdarty.vtf-vacances.com/fr_FR/"
-    },
-    {
-      "name": "Internxt",
-      "rate_text": null,
-      "percent": 35.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Bitdefender",
-      "rate_text": null,
-      "percent": 35.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "EaseUS",
-      "rate_text": null,
-      "percent": 35.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
     },
     {
       "name": "Adopte un mec",
@@ -220,15 +184,6 @@
       "type": "direct",
       "cumulative_with": null,
       "link": "https://www.belambra.fr/?typeAction=ConnectionPartner&code=FNACD&pwd=RTGBDZA"
-    },
-    {
-      "name": "F-Secure",
-      "rate_text": null,
-      "percent": 28.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
     },
     {
       "name": "Mosa Lingua",
@@ -276,24 +231,6 @@
       "link": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.vvf-villages.org%2Fce%2Flogin%3Ffrom%3D%252F%253Fcode_corporate%253D00003230%2526utm_source%253D00003230%2526utm_medium%253Dlienautologhp%2526utm_campaign%253D202505MAJPartenaires&data=05%7C02%7Clviennot%40vvfvillages.fr%7C8c54f3929ebc4d37cc6d08de72ed2cae%7C2bfbb19abf744eada44f20a354527b24%7C0%7C0%7C639074560145099843%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=xzuXDGooNAsIdNk%2BnsQ8nAGfCuijwvlyOanCGTWCIf0%3D&reserved=0"
     },
     {
-      "name": "AVG",
-      "rate_text": null,
-      "percent": 21.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "CCleaner",
-      "rate_text": null,
-      "percent": 21.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Filmora",
       "rate_text": null,
       "percent": 21.0,
@@ -321,15 +258,6 @@
       "link": null
     },
     {
-      "name": "Kaspersky",
-      "rate_text": null,
-      "percent": 21.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Europcar",
       "rate_text": null,
       "percent": 20.0,
@@ -337,15 +265,6 @@
       "type": "direct",
       "cumulative_with": null,
       "link": "https://www.europcar.fr/fr-fr/p/partenaire/passfnacdartyvp"
-    },
-    {
-      "name": "Weenect",
-      "rate_text": null,
-      "percent": 17.5,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
     },
     {
       "name": "Udemy",
@@ -376,15 +295,6 @@
     },
     {
       "name": "Fleurance Nature",
-      "rate_text": null,
-      "percent": 14.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Norton",
       "rate_text": null,
       "percent": 14.0,
       "type_detail_fr": "Réduction directe",
@@ -547,15 +457,6 @@
     },
     {
       "name": "Okaïdi",
-      "rate_text": null,
-      "percent": 10.5,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": "direct",
-      "link": null
-    },
-    {
-      "name": "Oxybul",
       "rate_text": null,
       "percent": 10.5,
       "type_detail_fr": "Carte cadeau",
@@ -1194,15 +1095,6 @@
       "link": null
     },
     {
-      "name": "Malwarebytes",
-      "rate_text": null,
-      "percent": 7.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "News Parfums",
       "rate_text": null,
       "percent": 7.0,
@@ -1330,15 +1222,6 @@
     },
     {
       "name": "Big Bus Tours",
-      "rate_text": null,
-      "percent": 7.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Roxio",
       "rate_text": null,
       "percent": 7.0,
       "type_detail_fr": "Réduction directe",
@@ -3183,15 +3066,6 @@
       "link": null
     },
     {
-      "name": "Rosetta Stone",
-      "rate_text": null,
-      "percent": 4.9,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Make Up For Ever",
       "rate_text": null,
       "percent": 4.9,
@@ -4668,15 +4542,6 @@
       "link": null
     },
     {
-      "name": "1001hobbies",
-      "rate_text": null,
-      "percent": 4.0,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Auchan",
       "rate_text": null,
       "percent": 4.0,
@@ -6054,15 +5919,6 @@
       "link": null
     },
     {
-      "name": "Netflix",
-      "rate_text": null,
-      "percent": 2.8,
-      "type_detail_fr": "Carte cadeau",
-      "type": "carte_cadeau",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
       "name": "Intersport",
       "rate_text": null,
       "percent": 2.8,
@@ -6451,15 +6307,6 @@
     },
     {
       "name": "PandaHall",
-      "rate_text": null,
-      "percent": 1.4,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Ma Carte Cadeau",
       "rate_text": null,
       "percent": 1.4,
       "type_detail_fr": "Réduction directe",
