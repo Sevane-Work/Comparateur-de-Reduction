@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-29T04:35:43.929873+00:00",
+  "generated_at": "2026-12-30T03:21:09.900971+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -3085,16 +3085,6 @@
       "link": "https://www.ebuyclub.com/reduction-cricut-17515"
     },
     {
-      "name": "Crocs",
-      "slug": "1903",
-      "rate_text": "3,5% remboursés",
-      "percent": 3.5,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Chaussures",
-      "link": "https://www.ebuyclub.com/reduction-crocs-1903"
-    },
-    {
       "name": "Crosscall",
       "slug": "18983",
       "rate_text": "Jusqu'à 2,5% remboursés",
@@ -6127,7 +6117,7 @@
     {
       "name": "Humble Bundle",
       "slug": "17485",
-      "rate_text": "Jusqu'à 2% remboursés",
+      "rate_text": "Jusqu'à 10% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -7205,6 +7195,16 @@
       "link": "https://www.ebuyclub.com/reduction-klast-16686"
     },
     {
+      "name": "Klook",
+      "slug": "10974",
+      "rate_text": "Jusqu'à 7,5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Voyagistes, Transports, Parc de Loisirs, Hotels",
+      "link": "https://www.ebuyclub.com/reduction-klook-10974"
+    },
+    {
       "name": "Kodak",
       "slug": "18217",
       "rate_text": "2,5% remboursés",
@@ -8265,6 +8265,16 @@
       "link": "https://www.ebuyclub.com/reduction-lorena-canals-15962"
     },
     {
+      "name": "LOT Polish Airlines",
+      "slug": "4671",
+      "rate_text": "0,8% remboursés",
+      "percent": 0.8,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Vols",
+      "link": null
+    },
+    {
       "name": "Louis Auclair - Conseiller Immobilier SAFTI",
       "slug": "18626",
       "rate_text": "5% remboursés",
@@ -8905,6 +8915,16 @@
       "link": null
     },
     {
+      "name": "Merach",
+      "slug": "19412",
+      "rate_text": "4,1% remboursés",
+      "percent": 4.1,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Articles de sport, Fitness et nutrition",
+      "link": "https://www.ebuyclub.com/reduction-merach-19412"
+    },
+    {
       "name": "Merci Walter",
       "slug": "17842",
       "rate_text": "1,2% remboursés",
@@ -9277,7 +9297,7 @@
     {
       "name": "Monabanq",
       "slug": "1020",
-      "rate_text": "60€ remboursés",
+      "rate_text": "Jusqu'à 60€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -10223,16 +10243,6 @@
       "type": "direct",
       "category_seen": "Chaussures, Mode Femme, Articles de sport, Vêtements personnalisés, Mode Homme, Mode Enfant",
       "link": "https://www.ebuyclub.com/reduction-odlo-12453"
-    },
-    {
-      "name": "Ofcasa",
-      "slug": "18575",
-      "rate_text": "3,3% remboursés",
-      "percent": 3.3,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Déco",
-      "link": "https://www.ebuyclub.com/reduction-ofcasa-18575"
     },
     {
       "name": "Ohm Énergie",
@@ -11243,6 +11253,16 @@
       "type": "direct",
       "category_seen": "Déco, Développement Photo",
       "link": "https://www.ebuyclub.com/reduction-printerpix-12878"
+    },
+    {
+      "name": "Prismashop",
+      "slug": "3657",
+      "rate_text": "Jusqu'à 10€ remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Magazine & Presse",
+      "link": "https://www.ebuyclub.com/reduction-prismashop-3657"
     },
     {
       "name": "Private Internet Access VPN",
@@ -12945,6 +12965,16 @@
       "link": "https://www.ebuyclub.com/reduction-speedy-3443"
     },
     {
+      "name": "Sport 2000 - Location de Ski",
+      "slug": "869",
+      "rate_text": "5% remboursés",
+      "percent": 5.0,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Articles de sport",
+      "link": "https://www.ebuyclub.com/reduction-sport-2000-location-de-ski-869"
+    },
+    {
       "name": "Sport Découverte",
       "slug": "5984",
       "rate_text": "4,1% remboursés",
@@ -13567,7 +13597,7 @@
     {
       "name": "Tommy Hilfiger",
       "slug": "7032",
-      "rate_text": "Jusqu'à 12% remboursés",
+      "rate_text": "Jusqu'à 4% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -13743,16 +13773,6 @@
       "type": "direct",
       "category_seen": "Mode Enfant, Mode Homme, Chaussures, Mode Femme, Parfums, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-trenfit-13188"
-    },
-    {
-      "name": "Trip.com",
-      "slug": "7327",
-      "rate_text": "Jusqu'à 7,5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Vols, Voyagistes, Location de voiture, Transports, Hotels",
-      "link": "https://www.ebuyclub.com/reduction-trip-7327"
     },
     {
       "name": "Tripper Belgique",
