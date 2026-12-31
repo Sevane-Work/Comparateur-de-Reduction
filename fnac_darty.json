@@ -1,8 +1,8 @@
 {
   "platform": "Fnac Darty Pass",
   "platform_url": "https://www.passfnacdarty.com",
-  "captured_at": "2026-12-30",
-  "generated_at": "2026-12-30T03:20:51.032801+00:00",
+  "captured_at": "2026-12-31",
+  "generated_at": "2026-12-31T03:30:18.009565+00:00",
   "note": "Catalogue public (aucune connexion necessaire), deux API : cashback direct et remise carte cadeau (Ebon). Un marchand avec les deux types d'offres apparait comme deux entrees distinctes partageant le meme 'name'. Le champ 'cumulative_with' indique, pour une offre carte cadeau, si elle est cumulable avec l'offre cashback direct du meme marchand sur Fnac Darty Pass (aucune info de cumul disponible dans l'autre sens).",
   "offers": [
     {
@@ -412,15 +412,6 @@
     },
     {
       "name": "Flibco",
-      "rate_text": null,
-      "percent": 10.5,
-      "type_detail_fr": "Réduction directe",
-      "type": "direct",
-      "cumulative_with": null,
-      "link": null
-    },
-    {
-      "name": "Magix",
       "rate_text": null,
       "percent": 10.5,
       "type_detail_fr": "Réduction directe",
@@ -4804,6 +4795,15 @@
     },
     {
       "name": "Regatta",
+      "rate_text": null,
+      "percent": 3.5,
+      "type_detail_fr": "Réduction directe",
+      "type": "direct",
+      "cumulative_with": null,
+      "link": null
+    },
+    {
+      "name": "Timberland",
       "rate_text": null,
       "percent": 3.5,
       "type_detail_fr": "Réduction directe",

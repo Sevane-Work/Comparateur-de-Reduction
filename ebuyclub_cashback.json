@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2026-12-30T03:21:09.900971+00:00",
+  "generated_at": "2026-12-31T03:30:36.559716+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -41,7 +41,7 @@
       "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Jeux Vidéo & Console, Divertissement, Jouets",
+      "category_seen": "Divertissement, Jeux Vidéo & Console, Jouets",
       "link": "https://www.ebuyclub.com/reduction-1001hobbies-9982"
     },
     {
@@ -441,7 +441,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Supermarché, Matériel informatique, Emballages & Expédition, Informatique, Bijoux, Chaussures, Mode Femme, Articles de sport, Mode Homme, Cosmétiques, Santé et Bien-être, Pneu, Internet & Téléphonie, Pièces & Réparation, Accessoires de mode",
+      "category_seen": "Supermarché, Matériel informatique, Emballages & Expédition, Informatique, Bijoux, Chaussures, Mode Femme, Articles de sport, Mode Homme, Santé et Bien-être, Cosmétiques, Internet & Téléphonie, Pneu, Pièces & Réparation, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-alibaba-10446"
     },
     {
@@ -521,7 +521,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pneu, Voyagistes, GPS & Accessoires, Sportwear, Mode Femme, Chaussures, Mode Homme, Articles de sport, Livres",
+      "category_seen": "Pneu, GPS & Accessoires, Voyagistes, Sportwear, Mode Femme, Chaussures, Mode Homme, Articles de sport, Livres",
       "link": "https://www.ebuyclub.com/reduction-alpiniste-7526"
     },
     {
@@ -681,7 +681,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Femme, Accessoires de mode, Santé et Bien-être, Cosmétiques, Déco",
+      "category_seen": "Mode Femme, Accessoires de mode, Cosmétiques, Déco, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-anthropologie-6832"
     },
     {
@@ -731,7 +731,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Parfums",
+      "category_seen": "Cosmétiques, Parfums, Santé et Bien-être",
       "link": null
     },
     {
@@ -761,7 +761,7 @@
       "percent": 6.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Coffrets Cadeaux, Parfums, Cosmétiques, Santé et Bien-être",
+      "category_seen": "Coffrets Cadeaux, Cosmétiques, Parfums, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-armani-beauty-12295"
     },
     {
@@ -1057,7 +1057,7 @@
     {
       "name": "Babybio",
       "slug": "16961",
-      "rate_text": "Jusqu'à 5,8% remboursés",
+      "rate_text": "Jusqu'à 4,1% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -1251,7 +1251,7 @@
       "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Bijoux",
+      "category_seen": "Cosmétiques, Santé et Bien-être, Bijoux",
       "link": "https://www.ebuyclub.com/reduction-beauty-coiffure-8759"
     },
     {
@@ -1471,7 +1471,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-bionacre-19237"
     },
     {
@@ -1491,7 +1491,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-biotyfull-box-9426"
     },
     {
@@ -1571,7 +1571,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Cosmétiques, Parfums",
+      "category_seen": "Parfums, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-blissim-5699"
     },
     {
@@ -1671,7 +1671,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Fitness et nutrition, Sportwear, Articles de sport",
+      "category_seen": "Sportwear, Fitness et nutrition, Articles de sport",
       "link": "https://www.ebuyclub.com/reduction-bodyworld-17098"
     },
     {
@@ -1705,16 +1705,6 @@
       "link": "https://www.ebuyclub.com/reduction-bongo-belgique-13275"
     },
     {
-      "name": "Bonobo",
-      "slug": "3392",
-      "rate_text": "Jusqu'à 4,5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Accessoires de mode, Mode Homme, Chaussures, Mode Femme",
-      "link": "https://www.ebuyclub.com/reduction-bonobo-3392"
-    },
-    {
       "name": "Bonprix",
       "slug": "577",
       "rate_text": "2% remboursés",
@@ -1733,16 +1723,6 @@
       "type": "direct",
       "category_seen": "Accessoires de mode, Chaussures, Mode Femme, Mode Homme",
       "link": "https://www.ebuyclub.com/reduction-boohoo-6778"
-    },
-    {
-      "name": "boohooMAN",
-      "slug": "10882",
-      "rate_text": "Jusqu'à 4,5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Accessoires de mode, Chaussures, Mode Homme",
-      "link": "https://www.ebuyclub.com/reduction-boohooman-10882"
     },
     {
       "name": "Book Village",
@@ -1791,7 +1771,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Cosmétiques, Santé et Bien-être",
+      "category_seen": "Santé et Bien-être, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-boticinal-6733"
     },
     {
@@ -1811,7 +1791,7 @@
       "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Transports, Voyagistes",
+      "category_seen": "Voyagistes, Transports",
       "link": "https://www.ebuyclub.com/reduction-bourse-des-voyages-18537"
     },
     {
@@ -2221,7 +2201,7 @@
       "percent": 1.2,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Divertissement, Location de vacances, Voyagistes, Hotels",
+      "category_seen": "Location de vacances, Voyagistes, Divertissement, Hotels",
       "link": "https://www.ebuyclub.com/reduction-campings-10356"
     },
     {
@@ -2441,7 +2421,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Cosmétiques, Parfums, Déco, Pièces & Réparation, Jeux Vidéo & Console, Internet & Téléphonie, Mode Homme, Articles de sport, Mode Femme, Son Vidéo & Photo, Chaussures, Electromenager, Informatique, Vins & Alcool",
+      "category_seen": "Accessoires de mode, Déco, Jeux Vidéo & Console, Parfums, Pièces & Réparation, Cosmétiques, Internet & Téléphonie, Mode Homme, Articles de sport, Mode Femme, Son Vidéo & Photo, Chaussures, Electromenager, Informatique, Vins & Alcool",
       "link": "https://www.ebuyclub.com/reduction-cdiscount-104"
     },
     {
@@ -2481,7 +2461,7 @@
       "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Déco, Bricolage, Cuisine et Art de la table, Jardin et Extérieur",
+      "category_seen": "Déco, Cuisine et Art de la table, Bricolage, Jardin et Extérieur",
       "link": null
     },
     {
@@ -2651,7 +2631,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-clarins-3165"
     },
     {
@@ -2871,7 +2851,7 @@
       "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Internet & Téléphonie, Jeux Vidéo & Console, Pièces & Réparation, Informatique, Matériel informatique, Son Vidéo & Photo",
+      "category_seen": "Jeux Vidéo & Console, Internet & Téléphonie, Pièces & Réparation, Informatique, Matériel informatique, Son Vidéo & Photo",
       "link": "https://www.ebuyclub.com/reduction-conrad-711"
     },
     {
@@ -2971,7 +2951,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Jardin et Extérieur, Electromenager, Puériculture, Jouets, Articles de sport, Cuisine et Art de la table, Déco, Mobilier",
+      "category_seen": "Jardin et Extérieur, Electromenager, Puériculture, Jouets, Articles de sport, Cuisine et Art de la table, Mobilier, Déco",
       "link": "https://www.ebuyclub.com/reduction-costway-11595"
     },
     {
@@ -3085,6 +3065,16 @@
       "link": "https://www.ebuyclub.com/reduction-cricut-17515"
     },
     {
+      "name": "Crocs",
+      "slug": "1903",
+      "rate_text": "3,5% remboursés",
+      "percent": 3.5,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Chaussures",
+      "link": "https://www.ebuyclub.com/reduction-crocs-1903"
+    },
+    {
       "name": "Crosscall",
       "slug": "18983",
       "rate_text": "Jusqu'à 2,5% remboursés",
@@ -3171,7 +3161,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-cut-by-fred-19353"
     },
     {
@@ -3201,7 +3191,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Déco, Accessoires de mode, Cuisine et Art de la table, Mode Bébé, Puériculture, Mode Enfant, Mode Homme, Mode Femme",
+      "category_seen": "Déco, Cuisine et Art de la table, Accessoires de mode, Mode Bébé, Puériculture, Mode Enfant, Mode Homme, Mode Femme",
       "link": "https://www.ebuyclub.com/reduction-cyrillus-899"
     },
     {
@@ -3261,7 +3251,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Luxe, Bijoux",
+      "category_seen": "Luxe, Accessoires de mode, Bijoux",
       "link": "https://www.ebuyclub.com/reduction-daniel-gerard-17693"
     },
     {
@@ -3271,7 +3261,7 @@
       "percent": 5.8,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bijoux, Luxe, Accessoires de mode",
+      "category_seen": "Bijoux, Accessoires de mode, Luxe",
       "link": "https://www.ebuyclub.com/reduction-daniel-wellington-6581"
     },
     {
@@ -3381,7 +3371,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Bébé, Mode Femme, Chaussures, Mode Homme, Mode Enfant, Parfums, Santé et Bien-être, Accessoires de mode",
+      "category_seen": "Mode Bébé, Mode Femme, Chaussures, Mode Homme, Mode Enfant, Santé et Bien-être, Parfums, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-degriffstock-6990"
     },
     {
@@ -3521,7 +3511,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Articles de sport, Mode Homme, Bijoux, Chaussures, Mode Femme, Jouets, Jardin et Extérieur, Déco, Internet & Téléphonie, Pièces & Réparation, Accessoires de mode, Sportwear",
+      "category_seen": "Articles de sport, Mode Homme, Bijoux, Chaussures, Mode Femme, Jouets, Jardin et Extérieur, Déco, Internet & Téléphonie, Pièces & Réparation, Sportwear, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-dhgate-7300"
     },
     {
@@ -3837,8 +3827,8 @@
     {
       "name": "Dyson",
       "slug": "10071",
-      "rate_text": "0,2% remboursés",
-      "percent": 0.2,
+      "rate_text": "2% remboursés",
+      "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Hygiène et entretien, Santé et Bien-être, Electromenager",
@@ -3861,7 +3851,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Internet & Téléphonie, Jeux Vidéo & Console, Divertissement, Pièces & Réparation, GPS & Accessoires, Santé et Bien-être, Cosmétiques, Mobilier, Déco, Bricolage, Sportwear, Accessoires de mode, Cuisine et Art de la table, Vins & Alcool, Jouets, Papeterie, Musique, Livres, Linge de Maison, Jardin et Extérieur, Développement Photo, Informatique, Electromenager, Gadgets, Mode Bébé, Puériculture, Articles de sport, Animaux, Mode Homme, Mode Enfant, Mode Femme, Chaussures, Bijoux, Logiciels, Son Vidéo & Photo",
+      "category_seen": "Internet & Téléphonie, Divertissement, Cosmétiques, Pièces & Réparation, GPS & Accessoires, Santé et Bien-être, Jeux Vidéo & Console, Mobilier, Déco, Bricolage, Cuisine et Art de la table, Sportwear, Accessoires de mode, Vins & Alcool, Jouets, Papeterie, Musique, Livres, Linge de Maison, Jardin et Extérieur, Développement Photo, Informatique, Electromenager, Gadgets, Mode Bébé, Puériculture, Articles de sport, Animaux, Mode Homme, Mode Enfant, Mode Femme, Chaussures, Bijoux, Logiciels, Son Vidéo & Photo",
       "link": "https://www.ebuyclub.com/reduction-e-17263"
     },
     {
@@ -3871,7 +3861,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pneu, Pièces & Réparation",
+      "category_seen": "Pièces & Réparation, Pneu",
       "link": "https://www.ebuyclub.com/reduction-e-12490"
     },
     {
@@ -4051,7 +4041,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Hygiène et entretien, Cuisine et Art de la table, Electromenager",
+      "category_seen": "Cuisine et Art de la table, Hygiène et entretien, Electromenager",
       "link": "https://www.ebuyclub.com/reduction-electrolux-16361"
     },
     {
@@ -4381,7 +4371,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pneu, Pièces & Réparation, GPS & Accessoires",
+      "category_seen": "Pièces & Réparation, Pneu, GPS & Accessoires",
       "link": "https://www.ebuyclub.com/reduction-euromaster-5251"
     },
     {
@@ -4421,7 +4411,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Hygiène et entretien, Santé et Bien-être, Cosmétiques",
+      "category_seen": "Hygiène et entretien, Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-everdrop-16188"
     },
     {
@@ -4441,7 +4431,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Hotels, Vols, Location de voiture, Voyagistes",
+      "category_seen": "Hotels, Vols, Voyagistes, Location de voiture",
       "link": "https://www.ebuyclub.com/reduction-expedia-belgique-9508"
     },
     {
@@ -4771,7 +4761,7 @@
       "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bijoux, Animaux, Articles de sport, Jardin et Extérieur, Gadgets, Jouets, Déco, Santé et Bien-être, Accessoires de mode, Bricolage",
+      "category_seen": "Bijoux, Animaux, Articles de sport, Jardin et Extérieur, Gadgets, Jouets, Déco, Santé et Bien-être, Bricolage, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-flashventes-12849"
     },
     {
@@ -4791,7 +4781,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-fleurance-nature-888"
     },
     {
@@ -4831,7 +4821,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bricolage, Internet & Téléphonie, Santé et Bien-être, Mobilier, Déco, Son Vidéo & Photo, Jouets, Electromenager, Jardin et Extérieur, Coffrets Cadeaux, Informatique",
+      "category_seen": "Bricolage, Internet & Téléphonie, Santé et Bien-être, Déco, Mobilier, Son Vidéo & Photo, Jouets, Electromenager, Jardin et Extérieur, Coffrets Cadeaux, Informatique",
       "link": "https://www.ebuyclub.com/reduction-fnac-58"
     },
     {
@@ -4841,7 +4831,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bricolage, Cuisine et Art de la table, Divertissement, Internet & Téléphonie, Jeux Vidéo & Console, Mobilier, Déco, Son Vidéo & Photo, Articles de sport, Mode Enfant, Billetterie, Jouets, Papeterie, Livres, Musique, Magazine & Presse, Informatique, Coffrets Cadeaux, Développement Photo, Jardin et Extérieur, Puériculture, Mode Bébé, Electromenager",
+      "category_seen": "Bricolage, Cuisine et Art de la table, Jeux Vidéo & Console, Mobilier, Déco, Divertissement, Internet & Téléphonie, Son Vidéo & Photo, Articles de sport, Mode Enfant, Billetterie, Jouets, Papeterie, Livres, Musique, Magazine & Presse, Informatique, Coffrets Cadeaux, Développement Photo, Jardin et Extérieur, Puériculture, Mode Bébé, Electromenager",
       "link": "https://www.ebuyclub.com/reduction-fnac-belgique-9890"
     },
     {
@@ -4977,7 +4967,7 @@
     {
       "name": "Free - Forfaits Mobile",
       "slug": "17260",
-      "rate_text": "Jusqu'à 17€ remboursés",
+      "rate_text": "Jusqu'à 15€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4991,7 +4981,7 @@
       "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Femme, Chaussures, Accessoires de mode, Santé et Bien-être, Cosmétiques",
+      "category_seen": "Mode Femme, Chaussures, Accessoires de mode, Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-free-people-14430"
     },
     {
@@ -5073,6 +5063,16 @@
       "type": "direct",
       "category_seen": "Articles de sport, Animaux",
       "link": "https://www.ebuyclub.com/reduction-galop-store-17832"
+    },
+    {
+      "name": "Gambettes",
+      "slug": "18504",
+      "rate_text": "Jusqu'à 6,6% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Accessoires de mode, Mode Femme",
+      "link": null
     },
     {
       "name": "GameDuell",
@@ -5161,7 +5161,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Déco, Mobilier, Internet & Téléphonie, Electromenager, Gadgets, Informatique, Jouets",
+      "category_seen": "Internet & Téléphonie, Déco, Mobilier, Electromenager, Gadgets, Informatique, Jouets",
       "link": "https://www.ebuyclub.com/reduction-geekbuying-10630"
     },
     {
@@ -5421,7 +5421,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Transports, Location de vacances, Voyagistes",
+      "category_seen": "Voyagistes, Transports, Location de vacances",
       "link": "https://www.ebuyclub.com/reduction-grandi-navi-veloci-15187"
     },
     {
@@ -5551,7 +5551,7 @@
       "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Fournitures & Mobilier, Hygiène et entretien, Bricolage",
+      "category_seen": "Fournitures & Mobilier, Bricolage, Hygiène et entretien",
       "link": "https://www.ebuyclub.com/reduction-hailo-14712"
     },
     {
@@ -5561,7 +5561,7 @@
       "percent": 3.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Cosmétiques, Santé et Bien-être",
+      "category_seen": "Santé et Bien-être, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-hair-and-beauty-online-8771"
     },
     {
@@ -5641,7 +5641,7 @@
       "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Cosmétiques, Parfums",
+      "category_seen": "Parfums, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-helena-rubinstein-12056"
     },
     {
@@ -5701,7 +5701,7 @@
       "percent": 7.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mobilier, Déco, Bricolage, Cuisine et Art de la table, Linge de Maison, Jardin et Extérieur, Jouets, Articles de sport",
+      "category_seen": "Mobilier, Déco, Cuisine et Art de la table, Bricolage, Linge de Maison, Jardin et Extérieur, Jouets, Articles de sport",
       "link": "https://www.ebuyclub.com/reduction-helloshop26-8024"
     },
     {
@@ -5721,7 +5721,7 @@
       "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Enfant, Développement Photo, Jardin et Extérieur, Linge de Maison, Puériculture, Mode Bébé, Fournitures & Mobilier, Jouets, Confiseries & Chocolats, Cafés & Thés, Déco, Cosmétiques, Bricolage, Cuisine et Art de la table, Hygiène et entretien",
+      "category_seen": "Mode Enfant, Développement Photo, Jardin et Extérieur, Linge de Maison, Puériculture, Mode Bébé, Fournitures & Mobilier, Jouets, Confiseries & Chocolats, Cosmétiques, Déco, Cafés & Thés, Bricolage, Cuisine et Art de la table, Hygiène et entretien",
       "link": "https://www.ebuyclub.com/reduction-hema-6513"
     },
     {
@@ -5731,7 +5731,7 @@
       "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Bébé, Puériculture, Linge de Maison, Développement Photo, Mode Homme, Mode Enfant, Mode Femme, Déco, Santé et Bien-être, Cosmétiques, Accessoires de mode, Cuisine et Art de la table",
+      "category_seen": "Mode Bébé, Puériculture, Linge de Maison, Développement Photo, Mode Homme, Mode Enfant, Mode Femme, Déco, Santé et Bien-être, Cosmétiques, Cuisine et Art de la table, Accessoires de mode",
       "link": null
     },
     {
@@ -6311,7 +6311,7 @@
       "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Jardin et Extérieur, Cuisine et Art de la table, Bricolage",
+      "category_seen": "Jardin et Extérieur, Bricolage, Cuisine et Art de la table",
       "link": "https://www.ebuyclub.com/reduction-hofats-18872"
     },
     {
@@ -6321,7 +6321,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Hotels, Divertissement, Transports, Voyagistes",
+      "category_seen": "Hotels, Transports, Voyagistes, Divertissement",
       "link": "https://www.ebuyclub.com/reduction-i-amsterdam-9232"
     },
     {
@@ -6421,7 +6421,7 @@
       "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "GPS & Accessoires, Pièces & Réparation, Pneu",
+      "category_seen": "GPS & Accessoires, Pneu, Pièces & Réparation",
       "link": "https://www.ebuyclub.com/reduction-idgarages-6934"
     },
     {
@@ -6561,7 +6561,7 @@
       "percent": 3.3,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Homme, Lingerie, Accessoires de mode, Parfums, Santé et Bien-être",
+      "category_seen": "Mode Homme, Lingerie, Accessoires de mode, Santé et Bien-être, Parfums",
       "link": "https://www.ebuyclub.com/reduction-inderwear-3397"
     },
     {
@@ -6851,7 +6851,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bijoux, Accessoires de mode, Luxe",
+      "category_seen": "Bijoux, Luxe, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-jeulia-8775"
     },
     {
@@ -6871,7 +6871,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Informatique, Electromenager, Mode Femme, Mode Homme, Cosmétiques, Santé et Bien-être, Déco, Accessoires de mode, Bricolage",
+      "category_seen": "Informatique, Electromenager, Mode Femme, Mode Homme, Santé et Bien-être, Déco, Cosmétiques, Accessoires de mode, Bricolage",
       "link": "https://www.ebuyclub.com/reduction-joom-14471"
     },
     {
@@ -6901,7 +6901,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bricolage, Fitness et nutrition, Accessoires de mode, Cuisine et Art de la table, Hygiène et entretien, Cosmétiques, Santé et Bien-être, Parfums, Mobilier, Déco, Jeux Vidéo & Console, Internet & Téléphonie, Gadgets, Electromenager, Puériculture, Développement Photo, Informatique, Papeterie, Jouets, Supermarché, Epicerie & Restaurants, Son Vidéo & Photo, Mode Femme, Mode Homme, Animaux, Articles de sport",
+      "category_seen": "Bricolage, Cuisine et Art de la table, Fitness et nutrition, Accessoires de mode, Hygiène et entretien, Santé et Bien-être, Parfums, Jeux Vidéo & Console, Mobilier, Déco, Cosmétiques, Internet & Téléphonie, Gadgets, Electromenager, Puériculture, Développement Photo, Informatique, Papeterie, Jouets, Supermarché, Epicerie & Restaurants, Son Vidéo & Photo, Mode Femme, Mode Homme, Animaux, Articles de sport",
       "link": "https://www.ebuyclub.com/reduction-joybuy-9968"
     },
     {
@@ -6971,7 +6971,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Sportwear, Luxe, Mode Femme, Articles de sport, Mode Enfant, Mode Homme",
+      "category_seen": "Luxe, Sportwear, Mode Femme, Articles de sport, Mode Enfant, Mode Homme",
       "link": "https://www.ebuyclub.com/reduction-kappa-13578"
     },
     {
@@ -7341,7 +7341,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Parfums, Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être, Parfums",
       "link": "https://www.ebuyclub.com/reduction-l-occitane-2064"
     },
     {
@@ -7351,7 +7351,7 @@
       "percent": 4.1,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Parfums, Santé et Bien-être, Cosmétiques",
+      "category_seen": "Santé et Bien-être, Parfums, Cosmétiques",
       "link": null
     },
     {
@@ -7401,7 +7401,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Cosmétiques, Santé et Bien-être",
+      "category_seen": "Santé et Bien-être, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-la-boutique-du-coiffeur-8969"
     },
     {
@@ -7451,7 +7451,7 @@
       "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bijoux, Chaussures, Mode Femme, Jardin et Extérieur, Linge de Maison, Livres, Accessoires de mode, Bricolage, Cuisine et Art de la table, Déco",
+      "category_seen": "Bijoux, Chaussures, Mode Femme, Jardin et Extérieur, Linge de Maison, Livres, Accessoires de mode, Cuisine et Art de la table, Bricolage, Déco",
       "link": "https://www.ebuyclub.com/reduction-la-femme-moderne-11929"
     },
     {
@@ -7501,7 +7501,7 @@
       "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Grande Taille, Jeux Vidéo & Console, Déco, Mobilier, Accessoires de mode, Cuisine et Art de la table, Articles de sport, Lingerie, Mode Enfant, Mode Homme, Mode Femme, Son Vidéo & Photo, Chaussures, Jouets, Fournitures & Mobilier, Jardin et Extérieur, Linge de Maison, Electromenager, Gadgets, Futures Mamans, Mode Bébé, Puériculture",
+      "category_seen": "Déco, Mobilier, Grande Taille, Jeux Vidéo & Console, Cuisine et Art de la table, Accessoires de mode, Articles de sport, Lingerie, Mode Enfant, Mode Homme, Mode Femme, Son Vidéo & Photo, Chaussures, Jouets, Fournitures & Mobilier, Jardin et Extérieur, Linge de Maison, Electromenager, Gadgets, Futures Mamans, Mode Bébé, Puériculture",
       "link": "https://www.ebuyclub.com/reduction-la-redoute-298"
     },
     {
@@ -7541,7 +7541,7 @@
       "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Homme, Mode Enfant, Articles de sport, Mode Femme, Livres, Musique, Gadgets, Electromenager, Informatique, Bricolage, Cuisine et Art de la table, Déco, Mobilier, Internet & Téléphonie, Divertissement",
+      "category_seen": "Mode Homme, Mode Enfant, Articles de sport, Mode Femme, Livres, Musique, Gadgets, Electromenager, Informatique, Cuisine et Art de la table, Bricolage, Déco, Mobilier, Internet & Téléphonie, Divertissement",
       "link": "https://www.ebuyclub.com/reduction-label-emmaus-16582"
     },
     {
@@ -7611,7 +7611,7 @@
       "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Parfums",
+      "category_seen": "Cosmétiques, Santé et Bien-être, Parfums",
       "link": "https://www.ebuyclub.com/reduction-lancome-661"
     },
     {
@@ -7631,7 +7631,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Vols, Parc de Loisirs, Location de vacances, Location de voiture, Voyagistes, Hotels",
+      "category_seen": "Parc de Loisirs, Vols, Location de vacances, Location de voiture, Voyagistes, Hotels",
       "link": "https://www.ebuyclub.com/reduction-lastminute-205"
     },
     {
@@ -7931,7 +7931,7 @@
       "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Déco, Parfums",
+      "category_seen": "Parfums, Déco",
       "link": "https://www.ebuyclub.com/reduction-les-lumieres-du-temps-17688"
     },
     {
@@ -7971,7 +7971,7 @@
       "percent": 3.3,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Vins & Alcool, Epicerie & Restaurants, Cafés & Thés, Santé et Bien-être, Cuisine et Art de la table",
+      "category_seen": "Vins & Alcool, Epicerie & Restaurants, Santé et Bien-être, Cafés & Thés, Cuisine et Art de la table",
       "link": "https://www.ebuyclub.com/reduction-les-tresors-d-erable-16721"
     },
     {
@@ -8131,7 +8131,7 @@
       "percent": 2.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Hygiène et entretien, Cuisine et Art de la table",
+      "category_seen": "Cuisine et Art de la table, Hygiène et entretien",
       "link": "https://www.ebuyclub.com/reduction-livea-13741"
     },
     {
@@ -8141,7 +8141,7 @@
       "percent": 5.8,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Cafés & Thés, Santé et Bien-être, Gadgets",
+      "category_seen": "Santé et Bien-être, Cafés & Thés, Gadgets",
       "link": null
     },
     {
@@ -8221,7 +8221,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Parfums, Cosmétiques, Santé et Bien-être",
+      "category_seen": "Cosmétiques, Parfums, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-lookfantastic-6186"
     },
     {
@@ -8321,7 +8321,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Transports, Location de vacances, Voyagistes, Vols, Hotels",
+      "category_seen": "Voyagistes, Transports, Location de vacances, Vols, Hotels",
       "link": "https://www.ebuyclub.com/reduction-ltur-8658"
     },
     {
@@ -8371,7 +8371,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Vêtements personnalisés, Linge de Maison, Mobilier, Déco, Hygiène et entretien, Cuisine et Art de la table",
+      "category_seen": "Vêtements personnalisés, Linge de Maison, Mobilier, Déco, Cuisine et Art de la table, Hygiène et entretien",
       "link": null
     },
     {
@@ -8391,7 +8391,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Régime et Minceur, Cosmétiques, Santé et Bien-être",
+      "category_seen": "Cosmétiques, Régime et Minceur, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-lea-nature-1540"
     },
     {
@@ -8471,7 +8471,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mobilier, Déco, Linge de Maison",
+      "category_seen": "Déco, Mobilier, Linge de Maison",
       "link": "https://www.ebuyclub.com/reduction-madura-10785"
     },
     {
@@ -8511,7 +8511,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Parfums, Déco",
+      "category_seen": "Déco, Parfums",
       "link": "https://www.ebuyclub.com/reduction-maison-berger-paris-8040"
     },
     {
@@ -8561,7 +8561,7 @@
       "percent": 4.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Luxe, Mode Femme",
+      "category_seen": "Luxe, Accessoires de mode, Mode Femme",
       "link": "https://www.ebuyclub.com/reduction-maje-7929"
     },
     {
@@ -8691,7 +8691,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Parfums, Cosmétiques, Santé et Bien-être",
+      "category_seen": "Cosmétiques, Parfums, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-marionnaud-522"
     },
     {
@@ -8801,7 +8801,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pneu, Pièces & Réparation, GPS & Accessoires",
+      "category_seen": "Pneu, GPS & Accessoires, Pièces & Réparation",
       "link": "https://www.ebuyclub.com/reduction-maxiscoot-5667"
     },
     {
@@ -8811,7 +8811,7 @@
       "percent": 4.1,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "GPS & Accessoires, Pièces & Réparation",
+      "category_seen": "Pièces & Réparation, GPS & Accessoires",
       "link": "https://www.ebuyclub.com/reduction-maxpeedingrods-14088"
     },
     {
@@ -8821,7 +8821,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "GPS & Accessoires, Pièces & Réparation",
+      "category_seen": "Pièces & Réparation, GPS & Accessoires",
       "link": "https://www.ebuyclub.com/reduction-maxxess-13622"
     },
     {
@@ -8881,7 +8881,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Assurances, Banque",
+      "category_seen": "Banque, Assurances",
       "link": null
     },
     {
@@ -8951,7 +8951,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": null
     },
     {
@@ -9121,7 +9121,7 @@
       "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-mira-19392"
     },
     {
@@ -9361,7 +9361,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Cuisine et Art de la table, Déco, Mode Femme, Mode Enfant, Mode Homme, Linge de Maison, Mode Bébé, Confiseries & Chocolats, Supermarché, Epicerie & Restaurants",
+      "category_seen": "Cuisine et Art de la table, Accessoires de mode, Déco, Mode Femme, Mode Enfant, Mode Homme, Linge de Maison, Mode Bébé, Confiseries & Chocolats, Supermarché, Epicerie & Restaurants",
       "link": "https://www.ebuyclub.com/reduction-monoprix-1264"
     },
     {
@@ -9441,7 +9441,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pièces & Réparation, GPS & Accessoires",
+      "category_seen": "GPS & Accessoires, Pièces & Réparation",
       "link": "https://www.ebuyclub.com/reduction-moto-axxe-13623"
     },
     {
@@ -9531,7 +9531,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Papeterie, Mode Homme, Mode Femme, Déco, Mobilier, Cosmétiques, Accessoires de mode, Cuisine et Art de la table",
+      "category_seen": "Papeterie, Mode Homme, Mode Femme, Cosmétiques, Déco, Mobilier, Accessoires de mode, Cuisine et Art de la table",
       "link": "https://www.ebuyclub.com/reduction-muji-6289"
     },
     {
@@ -9881,7 +9881,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Femme, Bijoux, Chaussures, Santé et Bien-être, Cosmétiques, Luxe, Accessoires de mode",
+      "category_seen": "Mode Femme, Bijoux, Chaussures, Luxe, Santé et Bien-être, Cosmétiques, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-net-a-porter-8615"
     },
     {
@@ -9931,7 +9931,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Parfums",
+      "category_seen": "Cosmétiques, Santé et Bien-être, Parfums",
       "link": "https://www.ebuyclub.com/reduction-news-parfums-1558"
     },
     {
@@ -9971,7 +9971,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Parfums",
+      "category_seen": "Santé et Bien-être, Parfums, Cosmétiques",
       "link": null
     },
     {
@@ -9991,7 +9991,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Fournitures & Mobilier, Electromenager, Jardin et Extérieur, Hygiène et entretien, Cuisine et Art de la table",
+      "category_seen": "Fournitures & Mobilier, Electromenager, Jardin et Extérieur, Cuisine et Art de la table, Hygiène et entretien",
       "link": "https://www.ebuyclub.com/reduction-nisbets-6081"
     },
     {
@@ -10061,7 +10061,7 @@
       "percent": 0.8,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pneu, Pièces & Réparation, GPS & Accessoires",
+      "category_seen": "Pièces & Réparation, Pneu, GPS & Accessoires",
       "link": "https://www.ebuyclub.com/reduction-norauto-3445"
     },
     {
@@ -10121,7 +10121,7 @@
       "percent": 1.2,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Parfums",
+      "category_seen": "Santé et Bien-être, Parfums, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-notino-8778"
     },
     {
@@ -10221,7 +10221,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Cuisine et Art de la table, Mobilier, Déco, Cosmétiques, Santé et Bien-être, Mode Femme, Chaussures, Linge de Maison, Electromenager",
+      "category_seen": "Accessoires de mode, Cuisine et Art de la table, Cosmétiques, Santé et Bien-être, Mobilier, Déco, Mode Femme, Chaussures, Linge de Maison, Electromenager",
       "link": "https://www.ebuyclub.com/reduction-oasis-5819"
     },
     {
@@ -10391,7 +10391,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "GPS & Accessoires, Pièces & Réparation, Pneu",
+      "category_seen": "Pièces & Réparation, GPS & Accessoires, Pneu",
       "link": "https://www.ebuyclub.com/reduction-oscaro-963"
     },
     {
@@ -10461,7 +10461,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Jardin et Extérieur, Pièces & Réparation, Santé et Bien-être, Bricolage, Cuisine et Art de la table, Hygiène et entretien",
+      "category_seen": "Jardin et Extérieur, Pièces & Réparation, Santé et Bien-être, Cuisine et Art de la table, Bricolage, Hygiène et entretien",
       "link": null
     },
     {
@@ -10601,7 +10601,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Divertissement, Parc de Loisirs, Hotels, Billetterie",
+      "category_seen": "Parc de Loisirs, Divertissement, Hotels, Billetterie",
       "link": "https://www.ebuyclub.com/reduction-parc-asterix-1488"
     },
     {
@@ -10611,7 +10611,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Parfums, Cosmétiques, Santé et Bien-être",
+      "category_seen": "Parfums, Santé et Bien-être, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-parfumdreams-10030"
     },
     {
@@ -10621,7 +10621,7 @@
       "percent": 1.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Parfums, Coffrets Cadeaux",
+      "category_seen": "Santé et Bien-être, Parfums, Cosmétiques, Coffrets Cadeaux",
       "link": "https://www.ebuyclub.com/reduction-parfumsmoinschers-3075"
     },
     {
@@ -10681,7 +10681,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Cosmétiques, Santé et Bien-être",
+      "category_seen": "Santé et Bien-être, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-paula-s-choice-4291"
     },
     {
@@ -10901,7 +10901,7 @@
       "percent": 1.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Hygiène et entretien, Cuisine et Art de la table, Linge de Maison",
+      "category_seen": "Cuisine et Art de la table, Hygiène et entretien, Linge de Maison",
       "link": null
     },
     {
@@ -10971,7 +10971,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Cosmétiques, Parfums, Mode Femme, Mode Enfant, Mode Homme",
+      "category_seen": "Accessoires de mode, Parfums, Cosmétiques, Mode Femme, Mode Enfant, Mode Homme",
       "link": "https://www.ebuyclub.com/reduction-place-des-tendances-2655"
     },
     {
@@ -11211,7 +11211,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Parfums, Santé et Bien-être, Cosmétiques, Mode Femme, Chaussures",
+      "category_seen": "Accessoires de mode, Santé et Bien-être, Parfums, Cosmétiques, Mode Femme, Chaussures",
       "link": "https://www.ebuyclub.com/reduction-prettylittlething-8724"
     },
     {
@@ -11241,7 +11241,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Bijoux, Chaussures, Mode Femme, Mode Homme, Parfums, Cosmétiques, Santé et Bien-être, Accessoires de mode",
+      "category_seen": "Bijoux, Chaussures, Mode Femme, Mode Homme, Parfums, Santé et Bien-être, Cosmétiques, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-printemps-7147"
     },
     {
@@ -11297,7 +11297,7 @@
     {
       "name": "Prixtel",
       "slug": "2078",
-      "rate_text": "Jusqu'à 15,50€ remboursés",
+      "rate_text": "Jusqu'à 8€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -11341,7 +11341,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Gadgets, Informatique, Jardin et Extérieur, Bijoux, Mode Femme, Mode Homme, GPS & Accessoires, Santé et Bien-être, Bricolage, Accessoires de mode, Cuisine et Art de la table",
+      "category_seen": "Gadgets, Informatique, Jardin et Extérieur, Bijoux, Mode Femme, Mode Homme, GPS & Accessoires, Santé et Bien-être, Accessoires de mode, Bricolage, Cuisine et Art de la table",
       "link": "https://www.ebuyclub.com/reduction-promodepot-boutique-12989"
     },
     {
@@ -11371,7 +11371,7 @@
       "percent": 4.1,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-propolia-7870"
     },
     {
@@ -11381,7 +11381,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Fitness et nutrition, Régime et Minceur, Santé et Bien-être",
+      "category_seen": "Fitness et nutrition, Santé et Bien-être, Régime et Minceur",
       "link": "https://www.ebuyclub.com/reduction-protein-works-6796"
     },
     {
@@ -11581,7 +11581,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pièces & Réparation, GPS & Accessoires, Pneu",
+      "category_seen": "Pièces & Réparation, Pneu, GPS & Accessoires",
       "link": "https://www.ebuyclub.com/reduction-rad-11914"
     },
     {
@@ -11741,7 +11741,7 @@
       "percent": 1.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Son Vidéo & Photo, Gadgets, Internet & Téléphonie, Jeux Vidéo & Console",
+      "category_seen": "Son Vidéo & Photo, Gadgets, Jeux Vidéo & Console, Internet & Téléphonie",
       "link": "https://www.ebuyclub.com/reduction-redmagic-10664"
     },
     {
@@ -11751,7 +11751,7 @@
       "percent": 4.1,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Homme, Mode Femme, Chaussures, Sportwear, Accessoires de mode",
+      "category_seen": "Mode Homme, Mode Femme, Chaussures, Accessoires de mode, Sportwear",
       "link": "https://www.ebuyclub.com/reduction-reebok-2220"
     },
     {
@@ -11971,7 +11971,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Articles de sport, Accessoires de mode, Sportwear",
+      "category_seen": "Articles de sport, Sportwear, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-rugby-shop-879"
     },
     {
@@ -12311,7 +12311,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Régime et Minceur",
+      "category_seen": "Régime et Minceur, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-sensilab-14022"
     },
     {
@@ -12321,7 +12321,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Parfums, Cosmétiques, Santé et Bien-être",
+      "category_seen": "Parfums, Santé et Bien-être, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-sephora-683"
     },
     {
@@ -12891,7 +12891,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques, Parfums",
+      "category_seen": "Cosmétiques, Santé et Bien-être, Parfums",
       "link": "https://www.ebuyclub.com/reduction-space-nk-9783"
     },
     {
@@ -12961,7 +12961,7 @@
       "percent": 2.9,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pièces & Réparation, Pneu",
+      "category_seen": "Pneu, Pièces & Réparation",
       "link": "https://www.ebuyclub.com/reduction-speedy-3443"
     },
     {
@@ -13141,7 +13141,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Luxe, Accessoires de mode, Mode Homme",
+      "category_seen": "Accessoires de mode, Luxe, Mode Homme",
       "link": null
     },
     {
@@ -13181,7 +13181,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Luxe",
+      "category_seen": "Luxe, Accessoires de mode",
       "link": null
     },
     {
@@ -13241,7 +13241,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pneu, Pièces & Réparation",
+      "category_seen": "Pièces & Réparation, Pneu",
       "link": "https://www.ebuyclub.com/reduction-surplus-motos-9992"
     },
     {
@@ -13391,7 +13391,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Parfums, Mobilier, Déco, Cosmétiques, Santé et Bien-être, Jeux Vidéo & Console, Fitness et nutrition, Sportwear, Bricolage, Accessoires de mode, Cuisine et Art de la table, Hygiène et entretien, Livres, Jouets, Electromenager, Gadgets, Mode Bébé, Jardin et Extérieur, Linge de Maison, Développement Photo, Bijoux, Son Vidéo & Photo, Chaussures, Mode Femme, Coffrets Sport & Sensation, Animaux, Articles de sport, Mode Enfant, Lingerie, Fleurs, Mode Homme",
+      "category_seen": "Parfums, Jeux Vidéo & Console, Santé et Bien-être, Mobilier, Déco, Cosmétiques, Cuisine et Art de la table, Bricolage, Sportwear, Fitness et nutrition, Accessoires de mode, Hygiène et entretien, Livres, Jouets, Electromenager, Gadgets, Mode Bébé, Jardin et Extérieur, Linge de Maison, Développement Photo, Bijoux, Son Vidéo & Photo, Chaussures, Mode Femme, Coffrets Sport & Sensation, Animaux, Articles de sport, Mode Enfant, Lingerie, Fleurs, Mode Homme",
       "link": "https://www.ebuyclub.com/reduction-temu-17329"
     },
     {
@@ -13571,7 +13571,7 @@
       "percent": 1.6,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pneu, Pièces & Réparation",
+      "category_seen": "Pièces & Réparation, Pneu",
       "link": "https://www.ebuyclub.com/reduction-tirendo-5358"
     },
     {
@@ -13593,16 +13593,6 @@
       "type": "direct",
       "category_seen": "Articles de sport, Sportwear",
       "link": null
-    },
-    {
-      "name": "Tommy Hilfiger",
-      "slug": "7032",
-      "rate_text": "Jusqu'à 4% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Accessoires de mode, Mode Femme, Mode Enfant, Mode Homme",
-      "link": "https://www.ebuyclub.com/reduction-tommy-hilfiger-7032"
     },
     {
       "name": "Toner Express",
@@ -13771,8 +13761,18 @@
       "percent": 4.1,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Mode Enfant, Mode Homme, Chaussures, Mode Femme, Parfums, Cosmétiques",
+      "category_seen": "Mode Enfant, Mode Homme, Chaussures, Mode Femme, Cosmétiques, Parfums",
       "link": "https://www.ebuyclub.com/reduction-trenfit-13188"
+    },
+    {
+      "name": "Trip.com",
+      "slug": "7327",
+      "rate_text": "Jusqu'à 7,5% remboursés",
+      "percent": null,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Vols, Voyagistes, Location de voiture, Transports, Hotels",
+      "link": "https://www.ebuyclub.com/reduction-trip-7327"
     },
     {
       "name": "Tripper Belgique",
@@ -14081,7 +14081,7 @@
       "percent": 3.3,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Jardin et Extérieur, Electromenager, Cuisine et Art de la table, Bricolage, Mobilier, Déco",
+      "category_seen": "Jardin et Extérieur, Electromenager, Bricolage, Cuisine et Art de la table, Mobilier, Déco",
       "link": null
     },
     {
@@ -14131,7 +14131,7 @@
       "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Régime et Minceur, Cosmétiques, Santé et Bien-être",
+      "category_seen": "Cosmétiques, Régime et Minceur, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-valebio-19243"
     },
     {
@@ -14191,7 +14191,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Livres, Fournitures & Mobilier, Cuisine et Art de la table, Divertissement, Déco",
+      "category_seen": "Livres, Fournitures & Mobilier, Cuisine et Art de la table, Déco, Divertissement",
       "link": "https://www.ebuyclub.com/reduction-vbs-hobby-5765"
     },
     {
@@ -14281,7 +14281,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Pièces & Réparation, Mobilier, Bricolage, Animaux, Articles de sport, Puériculture, Jardin et Extérieur, Jouets",
+      "category_seen": "Mobilier, Pièces & Réparation, Bricolage, Animaux, Articles de sport, Puériculture, Jardin et Extérieur, Jouets",
       "link": "https://www.ebuyclub.com/reduction-vidaxl-3863"
     },
     {
@@ -14571,7 +14571,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Accessoires de mode, Luxe",
+      "category_seen": "Luxe, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-watches2u-10806"
     },
     {
@@ -14661,7 +14661,7 @@
       "percent": 3.3,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Santé et Bien-être, Cosmétiques",
+      "category_seen": "Cosmétiques, Santé et Bien-être",
       "link": "https://www.ebuyclub.com/reduction-weleda-13962"
     },
     {
@@ -14911,7 +14911,7 @@
       "percent": 2.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Articles de sport, GPS & Accessoires, Pièces & Réparation",
+      "category_seen": "Articles de sport, Pièces & Réparation, GPS & Accessoires",
       "link": "https://www.ebuyclub.com/reduction-yose-power-19373"
     },
     {
@@ -14941,7 +14941,7 @@
       "percent": 5.8,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Livres, Confiseries & Chocolats, Vins & Alcool, Linge de Maison, Coffrets Cadeaux, Puériculture, Mode Bébé, Gadgets, Vêtements personnalisés, Mode Homme, Mode Enfant, Bijoux, Mode Femme, Accessoires de mode, Cuisine et Art de la table, Déco",
+      "category_seen": "Livres, Confiseries & Chocolats, Vins & Alcool, Linge de Maison, Coffrets Cadeaux, Puériculture, Mode Bébé, Gadgets, Vêtements personnalisés, Mode Homme, Mode Enfant, Bijoux, Mode Femme, Cuisine et Art de la table, Accessoires de mode, Déco",
       "link": "https://www.ebuyclub.com/reduction-yoursurprise-3875"
     },
     {
@@ -14967,8 +14967,8 @@
     {
       "name": "YSL beauty",
       "slug": "9631",
-      "rate_text": "7,5% remboursés",
-      "percent": 7.5,
+      "rate_text": "4,5% remboursés",
+      "percent": 4.5,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Coffrets Cadeaux, Parfums, Santé et Bien-être, Cosmétiques",
@@ -14981,7 +14981,7 @@
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
-      "category_seen": "Cosmétiques, Parfums",
+      "category_seen": "Parfums, Cosmétiques",
       "link": "https://www.ebuyclub.com/reduction-yves-rocher-263"
     },
     {
