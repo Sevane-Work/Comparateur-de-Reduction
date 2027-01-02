@@ -1,15 +1,8 @@
 {
   "platform": "Boursorama Shopping (The Corner)",
-  "captured_at": "2026-11-25",
-  "note": "Capture manuelle apres connexion personnelle de l'utilisatrice - a rafraichir periodiquement a la main (pas d'API publique disponible). type_detail_fr = libelle exact affiche sur la fiche produit (Bon d'achat / Cashback / Remise immediate). type = mapping vers le schema du comparateur (direct / carte_cadeau). Rafraichissement du 2026-09-17 : taux relus en direct sur la page 'Toutes les enseignes' (175 marchands, identiques a la capture du 2026-09-15) ; le type de chaque marchand est repris de la capture precedente (l'ecran de liste n'affiche pas le type, seule la fiche produit individuelle le fait). Aucun nouveau marchand, aucun disparu. Mise a jour 2026-09-17 (suite a la demande de l'utilisatrice) : les offres marquees 'Indisponible' (aucune reduction active actuellement) ont ete retirees du fichier - le comparateur ne doit lister que des offres avec une reduction reelle et actuellement valable. 1 offre(s) retiree(s) : La Grande Récré. Mise a jour 2026-09-19 : les 6 offres cinema (category='cinema') sont desormais forcees en type='direct' (decision utilisatrice : dans l'onglet Loisirs, un billet/pass a prix reduit n'est pas presente comme une 'carte cadeau', meme quand il s'agit techniquement d'un achat de bon a l'avance - exception a la regle generale, reservee aux offres category-taguees, voir doc de suivi). | Rafraichissement du 2026-10-14 (session autonome) : re-capture complete via la page 'Toutes les enseignes' (catalogue complet sur une seule page, 176 marchands uniques, connexion personnelle de l'utilisatrice). Safe-merge applique : taux/texte mis a jour uniquement si different de la valeur existante. 1 nouveaux marchands ajoutes avec type_detail_fr='A verifier'. | Rafraichissement du 2026-11-25 (gros check general) : re-capture complete via la page 'Toutes les enseignes' (186 entrees brutes). Safe-merge applique.",
+  "captured_at": "2027-01-02",
+  "note": "Capture manuelle apres connexion personnelle de l'utilisatrice - a rafraichir periodiquement a la main (pas d'API publique disponible). type_detail_fr = libelle exact affiche sur la fiche produit (Bon d'achat / Cashback / Remise immediate). type = mapping vers le schema du comparateur (direct / carte_cadeau). Rafraichissement du 2026-09-17 : taux relus en direct sur la page 'Toutes les enseignes' (175 marchands, identiques a la capture du 2026-09-15) ; le type de chaque marchand est repris de la capture precedente (l'ecran de liste n'affiche pas le type, seule la fiche produit individuelle le fait). Aucun nouveau marchand, aucun disparu. Mise a jour 2026-09-17 (suite a la demande de l'utilisatrice) : les offres marquees 'Indisponible' (aucune reduction active actuellement) ont ete retirees du fichier - le comparateur ne doit lister que des offres avec une reduction reelle et actuellement valable. 1 offre(s) retiree(s) : La Grande Récré. Mise a jour 2026-09-19 : les 6 offres cinema (category='cinema') sont desormais forcees en type='direct' (decision utilisatrice : dans l'onglet Loisirs, un billet/pass a prix reduit n'est pas presente comme une 'carte cadeau', meme quand il s'agit techniquement d'un achat de bon a l'avance - exception a la regle generale, reservee aux offres category-taguees, voir doc de suivi). | Rafraichissement du 2026-10-14 (session autonome) : re-capture complete via la page 'Toutes les enseignes' (catalogue complet sur une seule page, 176 marchands uniques, connexion personnelle de l'utilisatrice). Safe-merge applique : taux/texte mis a jour uniquement si different de la valeur existante. 1 nouveaux marchands ajoutes avec type_detail_fr='A verifier'. | Rafraichissement du 2026-11-25 (gros check general) : re-capture complete via la page 'Toutes les enseignes' (186 entrees brutes). Safe-merge applique. | Re-verification complete du 2027-01-02 via la page 'Toutes les enseignes' (meme methode que d'habitude, 5 enseignes retirees car non retrouvees - suppression immediate sur demande explicite de l'utilisatrice : Abritel, Bricorama, Cobac Parc, Cobac Parc + Aqua'Fun Park, HP ; 2 nouvelles enseignes ajoutees (Ticket Master, Treatwell).",
   "offers": [
-    {
-      "name": "Abritel",
-      "rate_text": "-4%",
-      "percent": 4.0,
-      "type_detail_fr": "Cashback",
-      "type": "direct"
-    },
     {
       "name": "adidas",
       "rate_text": "-10%",
@@ -123,13 +116,6 @@
       "type": "carte_cadeau"
     },
     {
-      "name": "Bricorama",
-      "rate_text": "-5%",
-      "percent": 5.0,
-      "type_detail_fr": "Bon d'achat",
-      "type": "carte_cadeau"
-    },
-    {
       "name": "C&A",
       "rate_text": "-11%",
       "percent": 11.0,
@@ -226,20 +212,6 @@
       "name": "Cité du vin",
       "rate_text": "-22% et -43%",
       "percent": 22.0,
-      "type_detail_fr": "Bon d'achat",
-      "type": "carte_cadeau"
-    },
-    {
-      "name": "Cobac Parc",
-      "rate_text": "-8% et -9%",
-      "percent": 8.0,
-      "type_detail_fr": "Bon d'achat",
-      "type": "carte_cadeau"
-    },
-    {
-      "name": "Cobac Parc + Aqua'Fun Park",
-      "rate_text": "-9% et -11%",
-      "percent": 9.0,
       "type_detail_fr": "Bon d'achat",
       "type": "carte_cadeau"
     },
@@ -521,13 +493,6 @@
       "rate_text": "-6%",
       "percent": 6.0,
       "type_detail_fr": "Cashback",
-      "type": "direct"
-    },
-    {
-      "name": "HP",
-      "rate_text": "-5% à -30%",
-      "percent": 5.0,
-      "type_detail_fr": "Remise immédiate",
       "type": "direct"
     },
     {
@@ -1399,6 +1364,20 @@
       "name": "Withings",
       "rate_text": "-20%",
       "percent": 20.0,
+      "type_detail_fr": "A verifier (detecte via le catalogue 'Toutes les enseignes', type non confirme)",
+      "type": "direct"
+    },
+    {
+      "name": "Ticket Master",
+      "rate_text": "-5%",
+      "percent": 5.0,
+      "type_detail_fr": "A verifier (detecte via le catalogue 'Toutes les enseignes', type non confirme)",
+      "type": "direct"
+    },
+    {
+      "name": "Treatwell",
+      "rate_text": "-8%",
+      "percent": 8.0,
       "type_detail_fr": "A verifier (detecte via le catalogue 'Toutes les enseignes', type non confirme)",
       "type": "direct"
     }
