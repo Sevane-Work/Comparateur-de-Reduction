@@ -1,7 +1,7 @@
 {
   "platform": "eBuyClub",
   "platform_url": "https://www.ebuyclub.com/cashback",
-  "generated_at": "2027-01-01T03:38:29.216853+00:00",
+  "generated_at": "2027-01-02T03:13:22.159530+00:00",
   "note": "Catalogue public ebuyclub.com/cashback, filtre data-cashbacktype='En ligne' uniquement (aucune carte a acheter, cashback credite sur le solde eBuyClub apres achat direct chez le marchand). Distinct de ebuyclub.json (catalogue 'Bon d'achat', data-cashbacktype='Magasin', achat reel d'un bon/carte). Offres 'Pas de CashBack en ce moment' exclues.",
   "offers": [
     {
@@ -227,8 +227,8 @@
     {
       "name": "adidas",
       "slug": "1356",
-      "rate_text": "4,5% remboursés",
-      "percent": 4.5,
+      "rate_text": "5% remboursés",
+      "percent": 5.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Mode Femme, Chaussures, Mode Homme, Mode Enfant, Articles de sport",
@@ -1707,7 +1707,7 @@
     {
       "name": "boohoo",
       "slug": "6778",
-      "rate_text": "Jusqu'à 5% remboursés",
+      "rate_text": "Jusqu'à 6% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -4157,7 +4157,7 @@
     {
       "name": "ENGIE",
       "slug": "16499",
-      "rate_text": "Jusqu'à 49€ remboursés",
+      "rate_text": "Jusqu'à 60€ remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -7317,7 +7317,7 @@
     {
       "name": "L'Occitane",
       "slug": "2064",
-      "rate_text": "Jusqu'à 4,5% remboursés",
+      "rate_text": "Jusqu'à 5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -7787,7 +7787,7 @@
     {
       "name": "LEGO",
       "slug": "5933",
-      "rate_text": "Jusqu'à 3,5% remboursés",
+      "rate_text": "Jusqu'à 1,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
@@ -7977,8 +7977,8 @@
     {
       "name": "Levi's®",
       "slug": "3658",
-      "rate_text": "Jusqu'à 3% remboursés",
-      "percent": null,
+      "rate_text": "3% remboursés",
+      "percent": 3.0,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
       "category_seen": "Mode Homme, Mode Enfant, Mode Femme, Chaussures, Accessoires de mode",
@@ -8523,16 +8523,6 @@
       "type": "direct",
       "category_seen": "Déco, Mobilier",
       "link": "https://www.ebuyclub.com/reduction-maisons-du-monde-5141"
-    },
-    {
-      "name": "Maisons du Monde Belgique",
-      "slug": "13502",
-      "rate_text": "Jusqu'à 2,5% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Déco, Mobilier, Linge de Maison",
-      "link": "https://www.ebuyclub.com/reduction-maisons-du-monde-belgique-13502"
     },
     {
       "name": "Maje",
@@ -10155,16 +10145,6 @@
       "link": "https://www.ebuyclub.com/reduction-nutrimea-18059"
     },
     {
-      "name": "NUXE",
-      "slug": "8192",
-      "rate_text": "Jusqu'à 3,7% remboursés",
-      "percent": null,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Cosmétiques",
-      "link": "https://www.ebuyclub.com/reduction-nuxe-8192"
-    },
-    {
       "name": "NYX Professional Makeup",
       "slug": "8662",
       "rate_text": "Jusqu'à 2,5% remboursés",
@@ -11073,16 +11053,6 @@
       "type": "direct",
       "category_seen": "Gadgets, Son Vidéo & Photo, Accessoires de mode",
       "link": "https://www.ebuyclub.com/reduction-polaroid-13409"
-    },
-    {
-      "name": "Polin et moi",
-      "slug": "18515",
-      "rate_text": "2,9% remboursés",
-      "percent": 2.9,
-      "type_detail_fr": "Cashback en ligne",
-      "type": "direct",
-      "category_seen": "Chaussures, Mode Femme, Accessoires de mode",
-      "link": null
     },
     {
       "name": "Polo Club",
@@ -13555,6 +13525,16 @@
       "link": null
     },
     {
+      "name": "Tommy Hilfiger",
+      "slug": "7032",
+      "rate_text": "4% remboursés",
+      "percent": 4.0,
+      "type_detail_fr": "Cashback en ligne",
+      "type": "direct",
+      "category_seen": "Accessoires de mode, Mode Femme, Mode Enfant, Mode Homme",
+      "link": "https://www.ebuyclub.com/reduction-tommy-hilfiger-7032"
+    },
+    {
       "name": "Toner Express",
       "slug": "1342",
       "rate_text": "2,9% remboursés",
@@ -14577,7 +14557,7 @@
     {
       "name": "Weekday",
       "slug": "18500",
-      "rate_text": "Jusqu'à 4% remboursés",
+      "rate_text": "Jusqu'à 2,5% remboursés",
       "percent": null,
       "type_detail_fr": "Cashback en ligne",
       "type": "direct",
